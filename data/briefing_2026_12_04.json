@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-04",
+  "lead": {
+    "title": "Two wild wheat stem rust genes turn out to be one ancient kinase fused to a transcription factor",
+    "url": "https://doi.org/10.1038/s41588-026-02850-1",
+    "summary": "Using whole genome sequencing, mutagenesis and transgenic complementation, the authors cloned the stem rust resistance genes <i>Sr39</i> and <i>Sr32</i>, both introgressed into wheat from the wild goatgrass <i>Aegilops speltoides</i>, and found they are allelic variants of a single gene, <i>PKCL1</i>. It encodes an ancient fusion of a protein kinase with a CBP60-like transcription factor domain, the kinase activity is essential for resistance, and the protein moves into the nucleus after infection and works through salicylic acid dependent defence. <i>PKCL1</i> gave broad spectrum resistance to multiple stem rust isolates, which adds a new architecture to the short list of immune genes that are not classic NLRs. The isolates tested are not itemised in the abstract and the study is greenhouse and laboratory work, so how it holds against current field races and how much linkage drag the alien segments carry still has to be shown in breeding material.",
+    "notes": [
+      {
+        "label": "Plant science",
+        "text": "Nitrogen ran through the plant section. In <i>Nature</i>, the root endophyte <i>Colletotrichum tofieldiae</i> passed nitrate directly to <i>Arabidopsis</i> and used its hyphae as a highway for a <i>Paraburkholderia</i> bacterium, with each partner restraining the other; a rice MADS box heterodimer was shown to sit where gibberellin and auxin meet to set nitrogen use efficiency; and a soybean micropeptide read from an upstream open reading frame turned up nodule glycolysis and nitrogen assimilation together."
+      },
+      {
+        "label": "Biotech",
+        "text": "Structure guided receptor engineering had a strong two days. Cryo-EM of the <i>Arabidopsis</i> NLR WRR4A showed it recognises unrelated white rust effectors by their shared backbone fold rather than their side chains, and the authors used that to re-engineer its specificity, while a cross species study of LysM chitin receptors laid out design rules for adding symbiotic recognition to non legumes. On the trait side, a South Asian rice <i>OsZIP10</i> allele raised grain zinc by about 25% and lowered cadmium, and fruit specific carotenoid rewiring more than doubled tomato &beta;-ionone."
+      },
+      {
+        "label": "Prairies",
+        "text": "Several items speak to Prairie crops. Beyond the stem rust lead, an Ethiopian spring wheat landrace yielded two stripe rust QTL with KASP markers from Washington State field trials, a <i>Nature Communications</i> paper cloned the powdery mildew gene <i>Pm7C</i> from <i>Aegilops caudata</i>, and a review of pulse rotations asks whether legume nitrogen improves wheat gluten as well as grain protein, finding the direct baking evidence thin. A Quebec study of trembling aspen, the dominant Prairie parkland tree, found 70% of stems linked by root grafts that keep otherwise vanished genotypes alive underground."
+      }
+    ]
+  },
+  "sections": {
+    "plant": [
+      {
+        "date": "2026-12-02",
+        "source": "Nature",
+        "url": "https://doi.org/10.1038/s41586-026-11358-x",
+        "title": "A root fungus feeds plants nitrate and ferries a helper bacterium along its hyphae",
+        "summary": "The endophyte <i>Colletotrichum tofieldiae</i> promoted growth of several plant species under nitrogen poor field and laboratory conditions, and isotope tracing in <i>Arabidopsis</i> showed it transfers nitrogen directly through a pathway that needs its regulator <i>CtAREA</i>, on top of boosting the plant's own <i>NRT2</i> uptake. Its hyphae carry <i>Paraburkholderia monticola</i>, which breaks down amino acids for an additive growth gain and also limits fungal overgrowth in hosts lacking Brassicaceae defences, while the fungus in turn limits the bacterium. The mechanism is worked out mainly in <i>Arabidopsis</i>, and the abstract gives no yield figures for crops."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Nature Plants",
+        "url": "https://doi.org/10.1038/s41477-026-02476-5",
+        "title": "Barley spikes initiate fast and die young, and one MADS box gene sets the pace",
+        "summary": "In indeterminate barley inflorescences, the MADS box gene <i>SIF</i> both terminates the inflorescence meristem through <i>WUSCHEL</i> and activates floral meristems through <i>Vrn-H1</i>, so it sets how many florets start and how many survive. The ancestral slow allele commits florets to maturation on time while a derived fast allele allows more initiations, and selection on these alleles after domestication gives barley populations different routes to the same yield traits. A Triticeae specific duplication of <i>SIF</i> is also linked to cold adaptation of inflorescence form."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Science Advances",
+        "url": "https://doi.org/10.1126/sciadv.aeh1492",
+        "title": "A rice MADS box pair links gibberellin and auxin to nitrogen use efficiency",
+        "summary": "<i>OsMADS2</i> forms a heterodimer with <i>OsMADS16</i> that switches on nitrogen metabolism and auxin biosynthesis genes, and the DELLA protein SLR1 breaks the pair apart unless gibberellin removes it. Allelic variation in <i>OsMADS2</i> contributes to the nitrogen use efficiency gap between <i>indica</i> and <i>japonica</i>, and introgressing an elite <i>indica</i> haplotype into <i>japonica</i> raised both nitrogen use efficiency and grain yield. The abstract does not give the size of the yield gain."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Molecular Plant",
+        "url": "https://doi.org/10.1016/j.molp.2026.12.001",
+        "title": "A soybean micropeptide makes nodules burn more sugar and fix more nitrogen",
+        "summary": "NPE1, a micropeptide encoded in an upstream open reading frame of the nodule specific transcript of <i>GmFRS13a</i>, is stabilised by phosphorylation at Ser16 and then activates glycolytic enzymes and the nitrogen assimilation enzymes <i>GmGS1&gamma;1</i> and <i>GmPGD2a</i>. Driving carbon breakdown and fixed nitrogen assimilation together improved nodule performance, growth and grain yield in soybean, and the peptide also improved nodules in common bean. Phylogenetic analysis suggests the gene is soybean specific and may have come from rhizobia."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Science Advances",
+        "url": "https://doi.org/10.1126/sciadv.aei3782",
+        "title": "Drought hormone made in the veins has to travel to guard cells to close stomata",
+        "summary": "Mapping abscisic acid synthesis cell by cell in <i>Arabidopsis</i>, the authors found that adaptive responses to water stress in roots and shoots require ABA and its precursor abscisic aldehyde to move out of vascular tissue. They propose two routes, one making ABA in the vasculature and moving it to guard cells and another converting phloem derived abscisic aldehyde to ABA in epidermis or bundle sheath, and suggest tightly packed cells under leaf veins speed delivery. The work is <i>Arabidopsis</i> only."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Science Advances",
+        "url": "https://doi.org/10.1126/sciadv.aei0163",
+        "title": "The enzyme that builds cutin has done the same job for 500 million years",
+        "summary": "Phylogenetics places genuine CUTIN SYNTHASE homologs only in bryophytes and vascular plants, and knocking out the genes in the moss <i>Physcomitrium patens</i> disrupted gametophore development and cuticle integrity. The moss enzymes sit in the apoplast and polymerise a 10,16-dihydroxyhexadecanoic acid polyester from its monoacylglycerol, the same chemistry seen in flowering plants. The authors argue the enzyme family was a key step in plants colonising land."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Plant Physiology",
+        "url": "https://doi.org/10.1093/plphys/kiag890",
+        "title": "Cold responsive genes come pre-marked, and H2A.Z moves before transcription does",
+        "summary": "ChIP-seq for H3K27me3 and H2A.Z combined with plaNET-seq in <i>Arabidopsis</i> showed cold regulated genes already share high levels of both marks before any cold cue. Keeping H3K27me3 low at these genes through <i>REF6</i> was needed for proper induction, while H2A.Z occupancy shifted ahead of transcriptional changes and correlated with RNA polymerase II stalling, pointing to H2A.Z as the cold switch. Results are <i>Arabidopsis</i> only and from short term cold."
+      },
+      {
+        "date": "2026-12-03",
+        "source": "The Plant Journal",
+        "url": "https://doi.org/10.1111/tpj.71276",
+        "title": "A three gene module sets rice panicle branching and grain number",
+        "summary": "LAX1 directly activates <i>RGN1</i> to control panicle branching and grain number, and Gnp4 binds LAX1 and raises its protein level to boost that transcription. <i>RGN1</i> also has a conserved role in inflorescence development in wheat and foxtail millet. The abstract reports the module and its conservation but not grain number effect sizes. The date shown is the PubMed entry date, as the journal lists only the month."
+      },
+      {
+        "date": "2026-12-04",
+        "source": "The Plant Journal",
+        "url": "https://doi.org/10.1111/tpj.71277",
+        "title": "A 220,000 nucleus grapevine atlas finds organ matters more than cell type",
+        "summary": "A single nucleus atlas of the dwarf grapevine cultivar Pixie covered more than 220,000 nuclei from nine organs in two replicates and annotated 46 cell types and structures. Organ identity explained 65% of regulon activity variance against 17% for cell type, so epidermis and xylem parenchyma were heavily reprogrammed from organ to organ, while companion cells kept the same regulatory programme in all nine organs. The resource is aimed at cell resolved functional genomics in woody perennials. Date shown is the PubMed entry date."
+      },
+      {
+        "date": "2026-12-03",
+        "source": "New Phytologist",
+        "url": "https://doi.org/10.1111/nph.71802",
+        "title": "Aspen keeps a genotype bank underground, wired together by root grafts",
+        "summary": "In three natural trembling aspen (<i>Populus tremuloides</i>) stands in Quebec's boreal forest, dendrochronology, root excavation and 49,000 SNP markers from 421 samples showed 70% of sampled trees were joined by root grafts, including grafts to the living roots of dead stumps. Of 33 genets identified, 15 were missing from the sampled trees before disturbance but reappeared in suckers afterwards. The authors call this a subterranean genotype bank that helps explain high clonal diversity in a species that rarely reproduces from seed."
+      }
+    ],
+    "biotech": [
+      {
+        "date": "2026-12-02",
+        "source": "Cell",
+        "url": "https://doi.org/10.1016/j.cell.2026.11.005",
+        "title": "An immune receptor reads its targets by shape, and that let the authors rewire it",
+        "summary": "Cryo-EM structures of the <i>Arabidopsis</i> TIR-NLR WRR4A assembled with two sequence distinct <i>Albugo candida</i> effectors showed it engages the backbone of a shared ferredoxin-like fold largely independent of side chains, explaining how one receptor recognises many divergent white rust effectors. Guided by the structures and AlphaFold models, the authors engineered WRR4A with altered recognition specificity, and the resting monomer structure informs how C-JID containing TIR-NLRs are activated. The engineering is shown in <i>Arabidopsis</i> and test systems, not yet in a crop."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Plant Communications",
+        "url": "https://doi.org/10.1016/j.xplc.2026.102209",
+        "title": "One amino acid change in a rice transporter favours zinc over cadmium",
+        "summary": "A GWAS found <i>OsZIP10</i> drives natural variation in rice grain zinc, and the rare <i>OsZIP10</i> HAP3 allele, mostly confined to South Asian rice, carries a D186E substitution that increases selectivity for zinc over cadmium in yeast assays and structural models. Introgressing HAP3 into a Chinese local variety raised grain zinc by about 25% and lowered cadmium without obvious agronomic penalty under the tested conditions. Knockout and overexpression lines showed the transporter works in both root uptake and shoot translocation."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Journal of Integrative Plant Biology",
+        "url": "https://doi.org/10.1111/jipb.70464",
+        "title": "Rerouting tomato carotenoids lifted &beta;-ionone 120% and added a week of shelf life",
+        "summary": "Explainable machine learning picked out <i>SlCCD1B</i> as a key gene for the flavour volatile &beta;-ionone, and marker free transgenic tomatoes were built with Cre/loxP that express <i>SlCCD1B</i> only in fruit and the lycopene &beta;-cyclase <i>SlCYC-B</i> throughout the plant. Fruit &beta;-ionone rose 120% and shelf life by seven days without loss of fruit weight or sugar, and seedlings were more drought and heat tolerant despite lower ABA. These are transgenic lines tested under controlled conditions."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Plant Communications",
+        "url": "https://doi.org/10.1016/j.xplc.2026.102211",
+        "title": "A telomere to telomere walnut genome and 18 genome pangenome map oil quality loci",
+        "summary": "The authors assembled a T2T <i>Juglans regia</i> genome and a genus level pangenome from 18 assemblies and 1,517 accessions, including a 3.3 Mb inversion on chromosome 10. Graph based GWAS on 386 accessions found 196 SNP and 31 structural variant hotspots for seven fatty acid traits, including a cluster of three tandem <i>MYB35</i> copies and <i>bHLH79</i> tied to palmitic acid. Spatial and single nucleus transcriptomics localised the regulators of unsaturated fatty acid synthesis in the developing seed."
+      },
+      {
+        "date": "2026-12-04",
+        "source": "The Plant Journal",
+        "url": "https://doi.org/10.1111/tpj.71273",
+        "title": "Short native enhancer motifs could let prime editing boost Calvin cycle genes without transgenes",
+        "summary": "Scanning several model and crop genomes for short motifs resembling the octopine synthase enhancer, the authors found hits in every genome, including in promoters, and showed in a transient fluorescence assay that several derivatives from cowpea and soybean raised expression in different promoter contexts. The insertions created binding sites for TGA, NAC and bZIP factors. The proposal is cisgenic promoter engineering of RuBP regeneration genes by prime editing, but evidence so far is transient expression only, with no edited plants. Date shown is the PubMed entry date."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Journal of Integrative Plant Biology",
+        "url": "https://doi.org/10.1111/jipb.70455",
+        "title": "A seed production system frees two line hybrid rice from the weather",
+        "summary": "Two line hybrid rice depends on thermo sensitive genic male sterile lines whose fertility flips with temperature, which makes propagating them and producing hybrid seed risky. The iSPT system converts elite TGMS lines into stable genic male sterile lines while keeping their agronomic traits, so seed production no longer depends on temperature windows. The PubMed abstract is brief and gives no seed yield or purity figures."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Molecular Plant",
+        "url": "https://doi.org/10.1016/j.molp.2026.11.016",
+        "title": "DeepTAN: a graph deep learning tool that builds trait aware gene networks",
+        "summary": "DeepTAN combines guidance graph initialisation, multi scale representation learning and multi task optimisation to infer context specific gene networks, and was evaluated on <i>Arabidopsis</i>, rice and maize data. Fine tuned on flowering time, it recovered flowering modules and prioritised <i>PRK1</i> and <i>ECT5</i>, whose link through protein phosphorylation and m6A associated RNA regulation was then supported experimentally. The functional validation is in <i>Arabidopsis</i>."
+      },
+      {
+        "date": "2026-12-03",
+        "source": "New Phytologist",
+        "url": "https://doi.org/10.1111/nph.71793",
+        "title": "Chitin receptors that look alike read chitin differently, and that gives engineering rules",
+        "summary": "Complementation assays in <i>Lotus japonicus</i> combined with structural modelling compared LysM chitin receptor ectodomains from <i>Lotus</i>, <i>Parasponia andersonii</i>, barley, <i>Arabidopsis</i> and cassava. The authors mapped the functions of the LysM1 and LysM2 domains and set out design principles for engineering new recognition capacities into receptors of non legumes, a step toward transferring symbiotic signalling. The work is a framework rather than an engineered crop."
+      },
+      {
+        "date": "2026-12-03",
+        "source": "New Phytologist",
+        "url": "https://doi.org/10.1111/nph.71797",
+        "title": "Knocking out a poplar DNA methylase raises syringyl lignin",
+        "summary": "In <i>Populus trichocarpa</i>, only the promoters of <i>PtrCAld5H1</i> and <i>PtrCAld5H2</i> among lignin pathway genes are targeted by RNA directed DNA methylation at CHH sites, through <i>PtrDRM2</i> working with AGO4/6 and RDM1. CRISPR knockout of <i>PtrDRM2</i> reduced CHH methylation, derepressed the two genes and increased syringyl lignin, while overexpression of RdDM components did the reverse. That gives an epigenetic handle on wood composition for pulping and biorefining."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Pest Management Science",
+        "url": "https://doi.org/10.1002/ps.71546",
+        "title": "A drone that makes nanopesticide in flight, on demand",
+        "summary": "The platform pairs flash nanoformation in a roughly 30 &micro;L confined impinging jet mixer with a drone mounted dispersal unit, producing up to 20 L per minute in the circulation tank (about 0.5 L per minute through the mixer). Co-precipitating chlorantraniliprole and emamectin benzoate gave composite nanoparticles of about 200 nm that stayed stable for a day with only 0.020 g/L Tween 80. The abstract reports formulation and engineering results, not field efficacy or dose reduction figures."
+      }
+    ],
+    "ag": [
+      {
+        "date": "2026-12-03",
+        "source": "Nature Plants",
+        "url": "https://doi.org/10.1038/s41477-026-02457-8",
+        "title": "A maize lipid kinase allele speeds grain dry down without costing yield",
+        "summary": "A favourable natural allele of <i>ZmDGK4</i>, an endoplasmic reticulum diacylglycerol kinase, makes unsaturated phosphatidic acid that sustains ABA signalling and moves the kernel from filling to desiccation on time, combining higher expression with higher catalytic activity. Loss of the gene delayed maturation and raised grain water content, and introgressing the good allele consistently reduced grain water content across diverse hybrid backgrounds without hurting yield related traits. For short season maize, lower harvest moisture means lower drying costs."
+      },
+      {
+        "date": "2026-12-04",
+        "source": "Theoretical and Applied Genetics",
+        "url": "https://doi.org/10.1007/s00122-026-05454-9",
+        "title": "An Ethiopian landrace gives spring wheat two stripe rust QTL, with markers",
+        "summary": "In 156 recombinant inbred lines from AvS by PI 195097, tested with four predominant <i>Puccinia striiformis</i> f. sp. <i>tritici</i> races as seedlings and under natural infection at Mount Vernon and Pullman, Washington over two years, a 3AS QTL explained 7.6 to 46.9% of variation in every test, giving all stage resistance. A 3BL QTL acted only in adult plants in the field, explaining up to 13.7%. KASP markers were developed for both."
+      },
+      {
+        "date": "2026-11-02",
+        "source": "Nature Communications",
+        "url": "https://doi.org/10.1038/s41467-026-79327-6",
+        "title": "A goatgrass powdery mildew gene with two LRR domains is cloned and ready for breeders",
+        "summary": "<i>Pm7C</i> from <i>Aegilops caudata</i> was cloned by map based cloning, collinearity and donor transcriptomics despite structural variation and no reference genome for the species, and encodes an NLR carrying two distinct LRR domains. Mutagenesis, silencing and transgenic assays confirmed its function, and its coiled coil domain self associates and triggers cell death. The team also released introgression lines and a diagnostic marker. Electronically published 2 November; it entered PubMed inside this window."
+      },
+      {
+        "date": "2026-12-04",
+        "source": "Theoretical and Applied Genetics",
+        "url": "https://doi.org/10.1007/s00122-026-05456-7",
+        "title": "A tandem kinase is the leading candidate for sunflower resistance to broomrape race G",
+        "summary": "Fine mapping narrowed <i>Or<sub>Deb2</sub></i>, which gives resistance to <i>Orobanche cumana</i> race G, from 1.38 Mb to a 219.4 kb interval holding three small heat shock protein genes and three receptor like kinases. Two of the kinases are truncated, leaving RLK-2, a root expressed full length kinase pseudokinase of the tandem kinase family with variants unique to the resistant line. The gene is a candidate, not yet validated by transformation or mutants."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "Pest Management Science",
+        "url": "https://doi.org/10.1002/ps.71535",
+        "title": "Pooled amplicon sequencing finds SDHI resistance widespread in Irish Septoria",
+        "summary": "Pooled sequencing of <i>SdhB</i>, <i>SdhC</i> and <i>SdhD</i> from Septoria tritici blotch lesions in commercial Irish winter wheat, with haplotypes called directly from reads, worked best at a 1.0% read frequency threshold and agreed largely with digital PCR and Sanger checks. Resistance associated changes, notably C-T79N and C-N86S, were widespread, often stacked within single isolates. The authors recommend routine pooled monitoring backed by targeted isolations, because some low frequency variants appeared only in isolate sequencing."
+      },
+      {
+        "date": "2026-12-03",
+        "source": "Pest Management Science",
+        "url": "https://doi.org/10.1002/ps.71527",
+        "title": "Fall armyworm feeding arms maize against corn borer but not bollworm",
+        "summary": "In field plots, prior fall armyworm infestation reduced populations of Asian corn borer (<i>Ostrinia furnacalis</i>) and <i>Mythimna loreyi</i> but did not affect <i>Helicoverpa armigera</i>, and lab assays matched. Of 115 metabolites that shifted after armyworm feeding, methyl nicotinate rose more than tenfold and 6-methoxy-2-benzoxazolinone more than sevenfold, and several induced compounds were antifeedant or toxic to fall armyworm or <i>M. loreyi</i>. The invasion may be reshaping the rest of the maize pest community through the plant."
+      },
+      {
+        "date": "2026-12-03",
+        "source": "The ISME Journal",
+        "url": "https://doi.org/10.1093/ismejo/wrag300",
+        "title": "A maize ear rot fungus lures moths to lay eggs, then pushes the larvae to healthy plants",
+        "summary": "In a four species system, <i>Fusarium verticillioides</i> infection in maize was associated with attracting egg laying by <i>Ostrinia furnacalis</i> while repelling the egg parasitoid <i>Trichogramma dendrolimi</i>. Infected plants accumulated fumonisin, lost stem nutrition and raised defences, which deterred larval feeding and drove larvae to move to healthy plants, spreading the fungus. The authors describe the pattern as consistent with, rather than proof of, an active transmission strategy."
+      },
+      {
+        "date": "2026-11-17",
+        "source": "Journal of Experimental Botany",
+        "url": "https://doi.org/10.1093/jxb/erag581",
+        "title": "Anther extrusion explains only half of hybrid wheat seed set, and flower architecture fills the gap",
+        "summary": "Across 24 elite winter wheat genotypes, the authors measured anther extrusion kinetics, pollen release and floral bract architecture, all heritable and variable. Visual anther extrusion alone explained about 49% of variation in hybrid grain set, while the combined traits explained up to 77%, giving breeders a fuller way to pick male parents for hybrid seed production. Electronically published 17 November; it entered PubMed on 2 December."
+      },
+      {
+        "date": "2026-12-02",
+        "source": "The Plant Genome",
+        "url": "https://doi.org/10.1002/tpg2.70351",
+        "title": "Soybean may have far fewer <i>Rps</i> genes than the 40 on paper",
+        "summary": "Close to 40 <i>Rps</i> genes or loci against <i>Phytophthora sojae</i> have been reported, but only the original set, minus <i>Rps2</i> and <i>Rps7</i>, has been matched to pathogen avirulence genes, and recent work found <i>Rps3b</i> and <i>Rps11</i> redundant. This review of 70 years of the pathosystem argues many names may describe the same genes, while pathogen populations now defeat most deployed resistance, and proposes a path to identify and deploy genuinely distinct genes. Date shown is the PubMed entry date."
+      },
+      {
+        "date": "2026-12-03",
+        "source": "Journal of Food Science",
+        "url": "https://doi.org/10.1111/1750-3841.71684",
+        "title": "Review: pulses raise the next wheat crop's protein, but evidence on gluten quality is thin",
+        "summary": "Across rotation and intercropping studies, legumes generally raise or maintain wheat grain protein versus non legume baselines, though the response depends on legume species, residue, timing of nitrogen release, genotype and environment. Direct measurements of gliadin to glutenin balance, polymeric protein, dough rheology and baking performance after legumes remain scarce. The authors suggest quality gains are likeliest when legume nitrogen is still available from anthesis into early grain fill, and call for multiyear, multisite trials that follow the nitrogen through to the loaf. Date shown is the PubMed entry date."
+      }
+    ]
+  },
+  "methods": "Coverage window: 2 to 4 December 2026, America/Regina. The previous issue was 2026-12-02, and no issue ran on 3 December, so the window was widened to run from the close of that issue through today. Items were found through PubMed searches filtered on entry date across plant science, biotechnology, genomics, pathology, entomology, food and general science journals, and every DOI, journal and date was checked against the PubMed record. doi.org, publisher sites, Statistics Canada and US Senate pages do not resolve from this session's network, so source pages could not be opened and dates rest on PubMed metadata. Dates shown are electronic publication dates where PubMed gives one; where a journal records only a month, the PubMed entry date is shown, which applies to the two <i>Plant Journal</i> items, the grapevine atlas and the enhancer motif study, the <i>Plant Genome</i> <i>Rps</i> review and the <i>Journal of Food Science</i> rotation review. Two items carry earlier electronic dates but entered PubMed inside the window: <i>Pm7C</i> (2 November) and the hybrid wheat cross pollination study (17 November). Flags: <i>Arabidopsis</i>-only or mainly <i>Arabidopsis</i> results are the ABA transport map, the H2A.Z cold priming study and the mechanistic part of the <i>Colletotrichum tofieldiae</i> nitrogen work; the WRR4A re-engineering, the DeepTAN validation and the chitin receptor rules are not yet shown in a crop; the carotenoid tomatoes are transgenic and tested under controlled conditions; the enhancer motifs rest on transient assays only; <i>Or<sub>Deb2</sub></i> is a candidate gene without functional validation; the drone nanopesticide paper reports engineering and formulation results without field efficacy. Two items are reviews (soybean <i>Rps</i> genes and legume rotations). No preprints and no company claims are carried. Items from the 23 November to 2 December issues were not repeated, which excluded the AGC1 root hair kinases, the <i>ROS1</i> immune memory paper, the rice salt tolerance microbiome study and the Oat2035 roadmap, all of which reappeared in this window's searches. No agricultural trade, regulatory or Prairie news could be verified inside the window: a US Senate bill on EPA review of biotech crop protection products was reported on 2 December but its page could not be opened or corroborated, and the Statistics Canada November field crop release had not been found, so today's briefing is journal-only."
+}
