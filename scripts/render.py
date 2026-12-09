@@ -250,20 +250,20 @@ TAG_RULES = [
      ["crispr", "base edit", "base-edit", "prime edit", "gene edit", "genome edit",
       "edited", "editor", "nuclease", "transposase", "cas9", "cas12", "cast",
       "deaminase", "multiplex", "transgenic", "knockout", "knock-out"]),
-    ("immunity", "Immunity", "Disease &amp; Immunity",
+    ("immunity", "Immunity", "Disease & Immunity",
      ["resistance", "resistant", "immune", "immunity", "pathogen", "blight", "rust",
       "fungus", "fungal", "effector", "defence", "defense", "disease", "bacteri",
       "virus", "viral", "nematode", "mildew", "wilt", "fusarium", "blackleg", "nlr"]),
     ("cereals", "Cereals", "Cereals",
      ["wheat", "rice", "maize", "corn", "barley", "sorghum", " oat", "cereal",
       "rye", "millet", "hordeum"]),
-    ("brassica", "Canola", "Brassica &amp; Canola",
+    ("brassica", "Canola", "Brassica & Canola",
      ["canola", "brassica", "rapeseed", "oilseed rape", "mustard", "cabbage",
       "radish", "blackleg", "clubroot"]),
-    ("stress", "Stress", "Drought &amp; Stress",
+    ("stress", "Stress", "Drought & Stress",
      ["drought", " heat ", "salt", "saline", " cold ", "frost", "water stress",
       "abiotic", "aluminium", "aluminum", "flood", "climate"]),
-    ("policy", "Policy", "Policy &amp; Ag",
+    ("policy", "Policy", "Policy & Ag",
      ["usda", "policy", "regulation", "regulatory", "tariff", "approval", "approved",
       "trade", "statistics canada", "cfia", "wasde", " eu ", "european"]),
 ]
@@ -287,250 +287,418 @@ def issue_tags(issue):
 
 
 INDEX_CSS = r"""
-:root{--bg:#f8f7f3;--surface:#f2f0e8;--surface-hover:#ece9de;--card:#fdfcf9;--ink:#1a1a18;--ink-soft:#31312d;--muted:#626058;--rule:#d9d5c8;--rule-strong:#1a1a18;--accent:#1f5638;--accent-soft:#e6efe9;--warn-bg:#f6efe0;--warn-border:#d5bf90;--warn-ink:#6a4c13;--pill-bg:rgba(255,255,255,.72);--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--max-w:1120px}
-[data-theme="dark"]{--bg:#141412;--surface:#1c1c19;--surface-hover:#23231f;--card:#191916;--ink:#efede6;--ink-soft:#d2cfc4;--muted:#98958a;--rule:#2e2d28;--rule-strong:#d8d4c8;--accent:#59a87a;--accent-soft:#1a2d22;--warn-bg:#2a2417;--warn-border:#5a4923;--warn-ink:#e5c37b;--pill-bg:rgba(255,255,255,.04)}
-*,*::before,*::after{box-sizing:border-box}
+:root{--bg:#0d1114;--surface:#141a1f;--surface-2:#1a2229;--surface-hover:#202a33;--border:#25303a;--border-strong:#344351;--text:#e9eef2;--text-soft:#b9c5cf;--muted:#8694a2;--accent:#34d399;--accent-soft:rgba(52,211,153,.12);--accent-border:rgba(52,211,153,.35);--warn-bg:rgba(245,158,11,.12);--warn-border:rgba(245,158,11,.42);--warn-text:#fbbf24;--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--radius-lg:12px;--radius-md:8px;--radius-sm:5px}
+[data-theme="light"]{--bg:#f6f7f4;--surface:#fff;--surface-2:#eef1ec;--surface-hover:#e5eae2;--border:#d9dfd7;--border-strong:#bcc6b9;--text:#151c17;--text-soft:#37433b;--muted:#5d6a61;--accent:#0f766e;--accent-soft:rgba(15,118,110,.09);--accent-border:rgba(15,118,110,.32);--warn-bg:#fef3c7;--warn-border:#d97706;--warn-text:#92400e}
+*{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.container{width:100%;max-width:var(--max-w);margin:0 auto;padding:0 1.5rem}
-.topbar{border-bottom:1px solid var(--rule);font-family:var(--sans);font-size:.78rem;letter-spacing:.04em}
-.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:46px}
-.brand-mini{font-family:var(--serif);font-weight:600;font-size:.95rem;letter-spacing:0;text-decoration:none}
-.topbar-actions{display:flex;align-items:center;gap:1.15rem}
-.topbar-link{text-decoration:none;text-transform:uppercase;font-weight:500;color:var(--muted);transition:color .15s ease}
-.topbar-link:hover{color:var(--ink)}
-.theme-btn{display:inline-flex;align-items:center;gap:.35rem;background:transparent;border:1px solid var(--rule);border-radius:999px;padding:.25rem .65rem;font-family:var(--sans);font-size:.72rem;font-weight:500;color:var(--muted);cursor:pointer;transition:border-color .15s ease,color .15s ease}
-.theme-btn:hover{border-color:var(--ink);color:var(--ink)}
-.masthead{padding:2rem 0 0;text-align:center}
-.masthead-title{margin:0;font-size:clamp(2.1rem,4.4vw,3.25rem);font-weight:600;letter-spacing:-.02em;line-height:1.08}
-.masthead-title a{text-decoration:none}
-.masthead-tagline{margin:.45rem 0 1.25rem;font-style:italic;font-size:1.02rem;color:var(--muted)}
-.masthead-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.5rem;padding:.55rem 0;border-top:2px solid var(--rule-strong);border-bottom:1px solid var(--rule-strong);font-family:var(--sans);font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
-.masthead-stats{display:flex;flex-wrap:wrap;gap:.9rem}
-.masthead-stats strong{color:var(--ink);font-weight:600}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:2.5rem;padding:2rem 0 2.4rem;border-bottom:1px solid var(--rule);align-items:start}
-.hero-kicker{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:0 0 .7rem;font-family:var(--sans);font-size:.73rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
-.hero-kicker .sep{color:var(--rule)}
-.hero-kicker .muted-meta{color:var(--muted);font-weight:500;letter-spacing:.03em}
-.hero-headline{margin:0 0 .85rem;font-size:clamp(1.65rem,3vw,2.35rem);font-weight:600;line-height:1.16;letter-spacing:-.015em}
-.hero-headline a{text-decoration:none}
-.hero-headline a:hover{color:var(--accent)}
-.hero-deck{margin:0 0 1.1rem;max-width:60ch;font-size:1.06rem;line-height:1.58;color:var(--ink-soft)}
-.meta-pills{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1.4rem}
-.pill{display:inline-flex;align-items:center;font-family:var(--sans);font-size:.72rem;font-weight:500;line-height:1;letter-spacing:.01em;padding:.34rem .65rem;border-radius:999px;border:1px solid var(--rule);background:var(--pill-bg);color:var(--muted)}
-.pill--accent{border-color:transparent;background:var(--accent-soft);color:var(--accent)}
-.pill--warn{border-color:var(--warn-border);background:var(--warn-bg);color:var(--warn-ink)}
-.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
-.btn-primary{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.25rem;border-radius:4px;background:var(--ink);color:var(--bg);font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:background .15s ease,transform .15s ease}
-.btn-primary:hover{background:var(--accent);color:#fff}
-.btn-primary .arrow{transition:transform .15s ease}
-.btn-primary:hover .arrow{transform:translateX(3px)}
-.btn-ghost{font-family:var(--sans);font-size:.78rem;font-weight:500;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:2px;transition:color .15s ease,border-color .15s ease}
-.btn-ghost:hover{color:var(--ink);border-color:var(--ink)}
-.rail{border-left:1px solid var(--rule);padding-left:2rem}
-.rail-heading{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 1rem;padding-bottom:.5rem;border-bottom:1px solid var(--rule);font-family:var(--sans);font-size:.73rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.rail-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
-.rail-item{padding-bottom:.95rem;border-bottom:1px dotted var(--rule)}
-.rail-item:last-child{border-bottom:none;padding-bottom:0}
-.rail-section-label{display:inline-block;margin-bottom:.2rem;font-family:var(--sans);font-size:.69rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
-.rail-title{margin:0 0 .25rem;font-size:.98rem;font-weight:600;line-height:1.3}
-.rail-title a{text-decoration:none}
-.rail-title a:hover{color:var(--accent)}
-.rail-note{margin:0;font-family:var(--sans);font-size:.78rem;line-height:1.48;color:var(--muted)}
-.rail-footer-link{display:inline-block;margin-top:.9rem;font-family:var(--sans);font-size:.76rem;font-weight:600;color:var(--accent);text-decoration:none}
-.rail-footer-link:hover{text-decoration:underline}
-.archive-section{padding:2.25rem 0 3.5rem}
-.archive-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.9rem 1.25rem;margin-bottom:1.75rem;padding-bottom:1.1rem;border-bottom:1px solid var(--rule)}
-.archive-title-wrap{display:flex;align-items:baseline;gap:.7rem}
-.archive-heading{margin:0;font-family:var(--sans);font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
-.archive-count{font-family:var(--sans);font-size:.76rem;color:var(--muted);font-variant-numeric:tabular-nums}
-.search-box{width:min(100%,320px);padding:.48rem .75rem;border:1px solid var(--rule);border-radius:4px;background:var(--card);color:var(--ink);font-family:var(--sans);font-size:.82rem;transition:border-color .15s ease}
-.search-box::placeholder{color:var(--muted)}
-.search-box:focus{border-color:var(--accent);outline:none}
-.filter-chips{display:flex;flex-wrap:wrap;gap:.4rem;width:100%}
-.chip{border:1px solid var(--rule);background:transparent;color:var(--muted);border-radius:999px;padding:.3rem .72rem;font-family:var(--sans);font-size:.74rem;font-weight:500;cursor:pointer;transition:all .15s ease}
-.chip:hover{border-color:var(--ink);color:var(--ink)}
-.chip.is-active{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.month-group{margin-bottom:2.25rem}
-.month-group[hidden]{display:none}
-.month-heading{margin:0 0 .4rem;padding-bottom:.45rem;border-bottom:1.5px solid var(--rule-strong);font-family:var(--sans);font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.archive-list{list-style:none;margin:0;padding:0}
-.archive-item[hidden]{display:none}
-.archive-row{display:grid;grid-template-columns:9.25rem minmax(0,1fr) 1.5rem;gap:.35rem 1.25rem;align-items:baseline;padding:.9rem .65rem;border-bottom:1px solid var(--rule);text-decoration:none;border-radius:4px;transition:background .15s ease}
-.archive-row:hover{background:var(--surface-hover)}
-.archive-meta{display:flex;align-items:baseline;gap:.55rem;font-family:var(--sans);font-size:.76rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
-.issue-num{display:inline-block;min-width:3.1rem;font-weight:600;color:var(--ink)}
-.archive-body{min-width:0}
-.archive-headline{margin:0 0 .4rem;font-size:1.07rem;font-weight:500;line-height:1.32;color:var(--ink)}
-.archive-row:hover .archive-headline{color:var(--accent)}
-.tag-row{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem}
-.tag{font-family:var(--sans);font-size:.69rem;font-weight:500;padding:.16rem .5rem;border-radius:999px;border:1px solid var(--rule);background:var(--pill-bg);color:var(--muted)}
-.tag--short{border-style:dashed;color:var(--muted)}
-.archive-arrow{font-family:var(--sans);font-size:.9rem;color:var(--muted);text-align:right;transition:transform .15s ease,color .15s ease}
-.archive-row:hover .archive-arrow{transform:translateX(3px);color:var(--accent)}
-.empty-state{display:none;padding:2rem 1rem;text-align:center;font-family:var(--sans);font-size:.88rem;color:var(--muted);border:1px dashed var(--rule);border-radius:6px}
-.site-footer{border-top:2px solid var(--rule-strong);padding:2rem 0 3rem;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
-.footer-grid{display:grid;grid-template-columns:minmax(0,1.8fr) auto;gap:1.5rem 2.5rem;align-items:start}
-.footer-label{margin:0 0 .4rem;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
-.footer-about{margin:0;max-width:66ch;line-height:1.6}
-.footer-latest{text-align:right}
-.footer-latest a{font-weight:600;color:var(--ink);text-decoration:none}
-.footer-latest a:hover{color:var(--accent)}
-@media (max-width:880px){.hero-grid{grid-template-columns:1fr;gap:2rem}.rail{border-left:none;border-top:1px solid var(--rule);padding-left:0;padding-top:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-latest{text-align:left}}
-@media (max-width:640px){.container{padding:0 1rem}.masthead{padding-top:1.4rem}.masthead-bar{justify-content:center;text-align:center}.archive-row{grid-template-columns:minmax(0,1fr) 1.25rem;padding:.85rem .35rem}.archive-meta{grid-column:1 / -1}.search-box{width:100%}}
+.app-shell{max-width:1360px;margin:0 auto;padding:24px 28px 72px;display:grid;grid-template-columns:268px minmax(0,1fr);gap:32px;align-items:start}
+.rail{position:sticky;top:24px;max-height:calc(100vh - 48px);overflow-y:auto;display:flex;flex-direction:column;gap:18px;padding-right:6px;scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+.brand-card{display:flex;flex-direction:column;gap:10px;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.brand-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.brand-title{font-family:var(--serif);font-size:1.45rem;font-weight:600;line-height:1.12;letter-spacing:-.015em;margin:0;text-decoration:none}
+.brand-tagline{font-size:.81rem;color:var(--muted);margin:0;line-height:1.4}
+.theme-btn{flex-shrink:0;background:var(--surface);border:1px solid var(--border);color:var(--text-soft);border-radius:var(--radius-md);padding:6px 10px;font-family:var(--mono);font-size:.72rem;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.theme-btn:hover{background:var(--surface-hover);border-color:var(--border-strong);color:var(--text)}
+.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.stat-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:9px 11px}
+.stat-num{display:block;font-family:var(--mono);font-size:1rem;font-weight:600;color:var(--text);line-height:1.2}
+.stat-label{display:block;font-size:.71rem;color:var(--muted);margin-top:2px}
+.stat-meta{grid-column:1 / -1;font-family:var(--mono);font-size:.7rem;color:var(--muted);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:7px 11px;display:flex;justify-content:space-between}
+.search-wrap{position:relative}
+.rail-search{width:100%;background:var(--surface);border:1px solid var(--border);color:var(--text);border-radius:var(--radius-md);padding:9px 32px 9px 12px;font-family:var(--sans);font-size:.84rem;outline:none;transition:border-color .15s ease}
+.rail-search::placeholder{color:var(--muted)}
+.rail-search:focus{border-color:var(--accent)}
+.search-kbd{position:absolute;right:9px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:.68rem;color:var(--muted);border:1px solid var(--border);border-radius:4px;padding:1px 5px;pointer-events:none}
+.rail-section{display:flex;flex-direction:column;gap:6px}
+.rail-heading{font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.nav-list{display:flex;flex-direction:column;gap:2px}
+.rail-btn{display:flex;justify-content:space-between;align-items:center;width:100%;background:transparent;border:1px solid transparent;color:var(--text-soft);padding:6px 10px;border-radius:6px;font-family:var(--sans);font-size:.84rem;text-decoration:none;cursor:pointer;text-align:left;transition:background .12s ease,color .12s ease}
+.rail-btn:hover{background:var(--surface);color:var(--text)}
+.rail-btn.active{background:var(--accent-soft);border-color:var(--accent-border);color:var(--text);font-weight:500}
+.rail-count{font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.rail-btn.active .rail-count{color:var(--accent);font-weight:600}
+.rail-about{border-top:1px solid var(--border);padding-top:14px;font-size:.76rem;line-height:1.5;color:var(--muted)}
+.rail-about strong{color:var(--text-soft);font-weight:500}
+.stage{display:flex;flex-direction:column;gap:32px;min-width:0}
+.hero-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);display:grid;grid-template-columns:1.42fr 1fr;overflow:hidden}
+.hero-lead{padding:28px 30px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.hero-eyebrow{font-family:var(--mono);font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.hero-title{font-family:var(--serif);font-size:clamp(1.55rem,2.2vw,2.05rem);font-weight:600;line-height:1.18;letter-spacing:-.015em;margin:10px 0 12px}
+.hero-title a{text-decoration:none}
+.hero-title a:hover{color:var(--accent)}
+.hero-summary{margin:0;color:var(--text-soft);font-size:.94rem;line-height:1.6}
+.hero-metrics{display:flex;flex-wrap:wrap;gap:8px}
+.metric-pill{font-family:var(--mono);font-size:.74rem;padding:5px 10px;border-radius:var(--radius-sm);background:var(--surface-2);border:1px solid var(--border);color:var(--text-soft)}
+.metric-pill.caveat{background:var(--warn-bg);border-color:var(--warn-border);color:var(--warn-text);font-weight:500}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding-top:4px}
+.btn-primary{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#07130d;font-family:var(--mono);font-size:.78rem;font-weight:600;letter-spacing:.03em;text-decoration:none;padding:10px 16px;border-radius:var(--radius-md);transition:opacity .15s ease}
+[data-theme="light"] .btn-primary{color:#fff}
+.btn-primary:hover{opacity:.9}
+.btn-ghost{font-family:var(--mono);font-size:.76rem;color:var(--muted);text-decoration:none;padding:9px 12px;border-radius:var(--radius-md);border:1px solid var(--border);transition:border-color .15s ease,color .15s ease}
+.btn-ghost:hover{border-color:var(--border-strong);color:var(--text)}
+.hero-also{background:var(--surface-2);border-left:1px solid var(--border);padding:24px 24px 20px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.also-header{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.also-item{border-top:1px solid var(--border);padding-top:12px;margin-top:12px}
+.also-item:first-of-type{border-top:none;padding-top:0;margin-top:0}
+.also-kicker{display:inline-block;font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.08em;color:var(--accent);margin-bottom:4px}
+.also-item h3{margin:0 0 5px;font-size:.92rem;font-weight:600;line-height:1.35}
+.also-item h3 a{text-decoration:none}
+.also-item h3 a:hover{color:var(--accent)}
+.also-item p{margin:0;font-size:.79rem;color:var(--muted);line-height:1.45}
+.also-footer-link{font-family:var(--mono);font-size:.76rem;font-weight:500;color:var(--accent);text-decoration:none;padding-top:12px;border-top:1px solid var(--border)}
+.also-footer-link:hover{text-decoration:underline}
+.archive-toolbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--border)}
+.archive-title-group{display:flex;align-items:baseline;gap:12px}
+.archive-heading{font-family:var(--mono);font-size:.82rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;margin:0}
+.archive-status{font-family:var(--mono);font-size:.76rem;color:var(--muted)}
+.toolbar-controls{display:flex;align-items:center;gap:8px}
+.view-toggle{display:inline-flex;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:2px}
+.view-btn{background:transparent;border:none;color:var(--muted);font-family:var(--mono);font-size:.72rem;padding:5px 10px;border-radius:6px;cursor:pointer}
+.view-btn.active{background:var(--surface-2);color:var(--text);font-weight:600}
+.clear-btn{background:transparent;border:1px solid var(--border);color:var(--text-soft);font-family:var(--mono);font-size:.72rem;padding:6px 10px;border-radius:var(--radius-md);cursor:pointer}
+.clear-btn:hover{border-color:var(--accent);color:var(--accent)}
+.clear-btn[hidden]{display:none}
+.months-container{display:flex;flex-direction:column;gap:30px;margin-top:20px}
+.month-block{scroll-margin-top:24px}
+.month-header{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--mono);font-size:.76rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);padding-bottom:8px;margin:0 0 14px;border-bottom:1px solid var(--border)}
+.issue-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.issue-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px 18px;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;gap:12px;transition:border-color .15s ease,background .15s ease,transform .15s ease}
+.issue-card:hover{border-color:var(--accent);background:var(--surface-hover);transform:translateY(-1px)}
+.issue-meta{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.issue-num{color:var(--accent);font-weight:600}
+.issue-headline{font-family:var(--serif);font-size:1.08rem;font-weight:500;line-height:1.32;margin:0;color:var(--text)}
+.issue-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-family:var(--mono);font-size:.67rem;color:var(--text-soft);background:var(--surface-2);border:1px solid var(--border);padding:2px 7px;border-radius:4px}
+.item-count{font-family:var(--mono);font-size:.71rem;color:var(--muted);margin-left:auto;white-space:nowrap}
+.months-container.compact-view .issue-grid{grid-template-columns:1fr;gap:6px}
+.months-container.compact-view .issue-card{flex-direction:row;align-items:center;padding:11px 15px;gap:16px}
+.months-container.compact-view .issue-meta{flex-direction:column;align-items:flex-start;min-width:96px;flex-shrink:0}
+.months-container.compact-view .issue-headline{font-size:.98rem;flex:1}
+.months-container.compact-view .issue-footer{flex-shrink:0;justify-content:flex-end}
+.empty-state{background:var(--surface);border:1px dashed var(--border-strong);border-radius:var(--radius-lg);padding:36px 24px;text-align:center;color:var(--muted)}
+.empty-state p{margin:0 0 14px}
+@media (max-width:1024px){
+ .app-shell{grid-template-columns:1fr;gap:24px;padding:18px 18px 56px}
+ .rail{position:static;max-height:none;overflow:visible;padding-right:0}
+ .nav-list{flex-direction:row;flex-wrap:wrap;gap:6px}
+ .rail-btn{width:auto;background:var(--surface);border-color:var(--border);gap:8px}
+ .hero-card{grid-template-columns:1fr}
+ .hero-also{border-left:none;border-top:1px solid var(--border)}
+}
+@media (max-width:680px){
+ .issue-grid{grid-template-columns:1fr}
+ .months-container.compact-view .issue-card{flex-direction:column;align-items:flex-start}
+ .months-container.compact-view .issue-footer{width:100%;justify-content:space-between}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 """
 
 INDEX_FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
                '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-               '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">')
+               '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">')
 
 INDEX_HEAD_JS = r"""
-(function(){try{var s=localStorage.getItem('abt-theme');var pd=window.matchMedia('(prefers-color-scheme: dark)').matches;if(s==='dark'||(!s&&pd)){document.documentElement.setAttribute('data-theme','dark')}else if(s==='light'){document.documentElement.setAttribute('data-theme','light')}}catch(e){}})();
+(function(){try{var s=localStorage.getItem('abt-theme');var t=s||(window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
 """
 
-INDEX_THEME_JS = r"""
-(function(){var btn=document.getElementById('themeToggle'),ic=document.getElementById('themeIcon'),lb=document.getElementById('themeLabel');
-function sync(){var dark=document.documentElement.getAttribute('data-theme')==='dark';if(ic)ic.textContent=dark?'☀':'☾';if(lb)lb.textContent=dark?'Light':'Dark';if(btn)btn.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme')}
-sync();if(btn)btn.addEventListener('click',function(){var dark=document.documentElement.getAttribute('data-theme')==='dark';document.documentElement.setAttribute('data-theme',dark?'light':'dark');try{localStorage.setItem('abt-theme',dark?'light':'dark')}catch(e){}sync()});})();
+INDEX_APP_JS = r"""
+const ISSUES = __ISSUES__;
+const TOPICS = __TOPICS__;
+const issueUrl = (issue) => `briefings/briefing_${issue.iso.replaceAll("-", "_")}.html`;
+const state = {topic: "All", query: "", view: "grid"};
+
+const topicListEl = document.getElementById("topicList");
+const monthJumpEl = document.getElementById("monthJumpList");
+const monthsContainerEl = document.getElementById("monthsContainer");
+const archiveStatusEl = document.getElementById("archiveStatus");
+const searchInputEl = document.getElementById("searchInput");
+const clearFiltersEl = document.getElementById("clearFilters");
+const themeToggleEl = document.getElementById("themeToggle");
+
+function applyTheme(theme){
+  document.documentElement.setAttribute("data-theme", theme);
+  themeToggleEl.textContent = theme === "dark" ? "☀ Light" : "☾ Dark";
+  try{localStorage.setItem("abt-theme", theme)}catch(e){}
+}
+applyTheme(document.documentElement.getAttribute("data-theme") || "dark");
+themeToggleEl.addEventListener("click", () => {
+  applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
+});
+
+function escapeHtml(str){
+  return String(str).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+}
+
+function getFilteredIssues(){
+  const topicObj = TOPICS.find((t) => t.key === state.topic);
+  const q = state.query.trim().toLowerCase();
+  return ISSUES.filter((issue) => {
+    const matchesTopic = !topicObj || !topicObj.tag || issue.tags.includes(topicObj.tag);
+    if (!matchesTopic) return false;
+    if (!q) return true;
+    const haystack = `no ${issue.no} ${issue.date} ${issue.month} ${issue.title} ${issue.tags.join(" ")}`.toLowerCase();
+    return haystack.includes(q);
+  });
+}
+
+function renderTopics(){
+  topicListEl.innerHTML = TOPICS.map((topic) => {
+    const count = topic.tag ? ISSUES.filter((i) => i.tags.includes(topic.tag)).length : ISSUES.length;
+    const activeClass = state.topic === topic.key ? " active" : "";
+    return `<button class="rail-btn${activeClass}" type="button" data-topic="${escapeHtml(topic.key)}"><span>${escapeHtml(topic.label)}</span><span class="rail-count">${count}</span></button>`;
+  }).join("");
+}
+
+function renderArchive(){
+  const filtered = getFilteredIssues();
+  const hasFilters = state.topic !== "All" || state.query.trim() !== "";
+  clearFiltersEl.hidden = !hasFilters;
+  archiveStatusEl.textContent = `${filtered.length} of ${ISSUES.length} issues`;
+
+  const groups = [];
+  const seen = new Map();
+  for (const issue of filtered){
+    if (!seen.has(issue.monthId)){
+      const group = {id: issue.monthId, label: issue.month, issues: []};
+      seen.set(issue.monthId, group);
+      groups.push(group);
+    }
+    seen.get(issue.monthId).issues.push(issue);
+  }
+
+  monthJumpEl.innerHTML = groups.length
+    ? groups.map((g) => `<a class="rail-btn" href="#${g.id}"><span>${escapeHtml(g.label)}</span><span class="rail-count">${g.issues.length}</span></a>`).join("")
+    : `<span class="rail-count" style="padding:6px 10px">No matching months</span>`;
+
+  if (!groups.length){
+    monthsContainerEl.innerHTML = `<div class="empty-state"><p>No issues match <strong>${escapeHtml(state.query || state.topic)}</strong>.</p><button class="clear-btn" type="button" id="emptyReset">Reset search &amp; topic</button></div>`;
+    document.getElementById("emptyReset").addEventListener("click", resetFilters);
+    return;
+  }
+
+  monthsContainerEl.innerHTML = groups.map((group) => `<section id="${group.id}" class="month-block"><div class="month-header"><span>${escapeHtml(group.label)}</span><span>${group.issues.length} ${group.issues.length === 1 ? "issue" : "issues"}</span></div><div class="issue-grid">${group.issues.map((issue) => `<a class="issue-card" href="${issueUrl(issue)}"><div class="issue-meta"><span class="issue-num">NO. ${issue.no}</span><span>${escapeHtml(issue.date)}</span></div><h3 class="issue-headline">${issue.html}</h3><div class="issue-footer"><div class="tag-row">${issue.tags.map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join("")}</div><span class="item-count">${issue.items} items →</span></div></a>`).join("")}</div></section>`).join("");
+}
+
+function resetFilters(){
+  state.topic = "All";
+  state.query = "";
+  searchInputEl.value = "";
+  renderTopics();
+  renderArchive();
+}
+
+topicListEl.addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-topic]");
+  if (!btn) return;
+  state.topic = btn.dataset.topic;
+  renderTopics();
+  renderArchive();
+});
+searchInputEl.addEventListener("input", (e) => {state.query = e.target.value; renderArchive()});
+clearFiltersEl.addEventListener("click", resetFilters);
+document.querySelectorAll(".view-btn").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    state.view = btn.dataset.view;
+    document.querySelectorAll(".view-btn").forEach((b) => b.classList.toggle("active", b === btn));
+    monthsContainerEl.classList.toggle("compact-view", state.view === "compact");
+    try{localStorage.setItem("abt-view", state.view)}catch(e){}
+  });
+});
+try{
+  const savedView = localStorage.getItem("abt-view");
+  if (savedView === "compact") document.querySelector('.view-btn[data-view="compact"]').click();
+}catch(e){}
+document.addEventListener("keydown", (e) => {
+  if (e.key === "/" && document.activeElement !== searchInputEl){
+    e.preventDefault();
+    searchInputEl.focus();
+  } else if (e.key === "Escape" && document.activeElement === searchInputEl){
+    searchInputEl.value = "";
+    state.query = "";
+    searchInputEl.blur();
+    renderArchive();
+  }
+});
+renderTopics();
+renderArchive();
 """
 
-INDEX_FILTER_JS = r"""
-(function(){var searchInput=document.getElementById('archiveSearch'),chips=document.querySelectorAll('.chip'),items=document.querySelectorAll('.archive-item'),monthGroups=document.querySelectorAll('.month-group'),countLabel=document.getElementById('visibleCount'),emptyState=document.getElementById('emptyState');
-if(!items.length)return;var activeFilter='all';
-function run(){var q=(searchInput.value||'').trim().toLowerCase(),shown=0;
-items.forEach(function(item){var tags=(item.dataset.tags||'').split(' ');var text=item.textContent.toLowerCase();var mt=activeFilter==='all'||tags.indexOf(activeFilter)>-1;var mq=!q||text.indexOf(q)>-1;var vis=mt&&mq;item.hidden=!vis;if(vis)shown++});
-monthGroups.forEach(function(g){g.hidden=!g.querySelector('.archive-item:not([hidden])')});
-if(countLabel)countLabel.textContent=shown+' of '+items.length+' issues';if(emptyState)emptyState.style.display=shown===0?'block':'none'}
-chips.forEach(function(chip){chip.addEventListener('click',function(){chips.forEach(function(c){c.classList.remove('is-active')});chip.classList.add('is-active');activeFilter=chip.dataset.filter;run()})});
-if(searchInput)searchInput.addEventListener('input',run);})();
-"""
 
-THEME_BTN_INDEX = ('<button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">'
-                   '<span id="themeIcon" aria-hidden="true">☾</span><span id="themeLabel">Dark</span></button>')
+def month_slug(d):
+    return d.strftime("%b-%Y").lower()
+
+
+def issue_card(no, di, issue, labels):
+    tags = "".join(f'<span class="tag">{html.escape(t)}</span>' for t in labels)
+    n = sum(len(v) for v in issue["sections"].values())
+    return (f'<a class="issue-card" href="briefings/briefing_{di:%Y_%m_%d}.html">'
+            f'<div class="issue-meta"><span class="issue-num">NO. {no}</span><span>{di:%a %-d %b}</span></div>'
+            f'<h3 class="issue-headline">{issue["lead"]["title"]}</h3>'
+            f'<div class="issue-footer"><div class="tag-row">{tags}</div>'
+            f'<span class="item-count">{n} items &#8594;</span></div></a>')
 
 
 def render_index(issues):
     latest = issues[-1]
     d = dt.date.fromisoformat(latest["date"])
+    first = dt.date.fromisoformat(issues[0]["date"])
     total_items = sum(sum(len(v) for v in i["sections"].values()) for i in issues)
     latest_items = sum(len(v) for v in latest["sections"].values())
     mins = max(1, round(words(latest) / 230))
     lp = f"briefings/briefing_{d:%Y_%m_%d}.html"
-    first = dt.date.fromisoformat(issues[0]["date"])
 
-    # Hero pills: optional lead.pills (list of strings or {text, kind}); omitted if absent.
-    pills = ""
+    # Newest first, grouped by month.
+    ordered = list(reversed(list(enumerate(issues, 1))))
+    rows, groups = [], []
+    for no, issue in ordered:
+        di = dt.date.fromisoformat(issue["date"])
+        keys, labels = issue_tags(issue)
+        rows.append({
+            "no": no,
+            "date": f"{di:%a %-d %b}",
+            "iso": issue["date"],
+            "month": di.strftime("%B %Y"),
+            "monthId": month_slug(di),
+            "items": sum(len(v) for v in issue["sections"].values()),
+            "tags": labels,
+            "title": plain(issue["lead"]["title"]),
+            "html": issue["lead"]["title"],
+        })
+        if not groups or groups[-1]["id"] != month_slug(di):
+            groups.append({"id": month_slug(di), "label": di.strftime("%B %Y"), "cards": [], "n": 0})
+        groups[-1]["cards"].append(issue_card(no, di, issue, labels))
+        groups[-1]["n"] += 1
+
+    topics = [{"key": "All", "label": "All Issues", "tag": None}]
+    for _key, short, chip, _kw in TAG_RULES:
+        topics.append({"key": chip, "label": chip, "tag": short})
+
+    counts = {t["tag"]: sum(1 for r in rows if t["tag"] in r["tags"]) for t in topics if t["tag"]}
+    topic_html = ""
+    for t in topics:
+        n = len(rows) if t["tag"] is None else counts[t["tag"]]
+        active = " active" if t["key"] == "All" else ""
+        topic_html += (f'<button class="rail-btn{active}" type="button" data-topic="{html.escape(t["key"], quote=True)}">'
+                       f'<span>{html.escape(t["label"])}</span><span class="rail-count">{n}</span></button>')
+
+    jump_html = "".join(f'<a class="rail-btn" href="#{g["id"]}"><span>{g["label"]}</span>'
+                        f'<span class="rail-count">{g["n"]}</span></a>' for g in groups)
+
+    months_html = "".join(
+        f'<section id="{g["id"]}" class="month-block"><div class="month-header"><span>{g["label"]}</span>'
+        f'<span>{g["n"]} {"issue" if g["n"] == 1 else "issues"}</span></div>'
+        f'<div class="issue-grid">{"".join(g["cards"])}</div></section>' for g in groups)
+
+    metrics = ""
     for p in latest["lead"].get("pills", []):
         if isinstance(p, dict):
             text, kind = p.get("text", ""), p.get("kind", "plain")
         else:
             text, kind = p, "plain"
-        cls = {"accent": "pill pill--accent", "warn": "pill pill--warn"}.get(kind, "pill")
-        pills += f'<span class="{cls}">{text}</span>'
-    pills_html = f'<div class="meta-pills" aria-label="Key findings and study limits">{pills}</div>' if pills else ""
+        cls = "metric-pill caveat" if kind == "warn" else "metric-pill"
+        metrics += f'<span class="{cls}">{text}</span>'
+    metrics_html = f'<div class="hero-metrics">{metrics}</div>' if metrics else ""
 
-    hero = f"""<article class="hero-main">
-        <p class="hero-kicker"><span>Latest Issue &middot; No. {len(issues)}</span><span class="sep" aria-hidden="true">&middot;</span><span class="muted-meta">{d:%a %-d %b %Y} &middot; {latest_items} items &middot; {mins} min read</span></p>
-        <h2 class="hero-headline"><a href="{lp}">{latest['lead']['title']}</a></h2>
-        <p class="hero-deck">{clip(latest['lead']['summary'], 320)}</p>
-        {pills_html}
-        <div class="hero-actions"><a class="btn-primary" href="{lp}">Read Issue No. {len(issues)} <span class="arrow" aria-hidden="true">&#8594;</span></a><a class="btn-ghost" href="#archive">Browse {len(issues)} past issues &#8595;</a></div>
-      </article>"""
-
-    rail_items = ""
+    also = ""
     for k, name, _sub in SECTIONS:
         its = latest["sections"].get(k, [])
         if not its:
             continue
         top = its[0]
-        rail_items += (f'<li class="rail-item"><span class="rail-section-label">{name}</span>'
-                       f'<h3 class="rail-title"><a href="{lp}">{top["title"]}</a></h3>'
-                       f'<p class="rail-note">{clip(top["summary"], 150)}</p></li>')
-    rail = f"""<aside class="rail" aria-label="Highlights inside Issue No. {len(issues)}">
-        <div class="rail-heading"><span>Also in Issue No. {len(issues)}</span><span>{len(SECTIONS)} sections</span></div>
-        <ul class="rail-list">{rail_items}</ul>
-        <a class="rail-footer-link" href="{lp}">See all {latest_items} items in Issue No. {len(issues)} &#8594;</a>
-      </aside>"""
+        also += (f'<article class="also-item"><span class="also-kicker">{name.upper()}</span>'
+                 f'<h3><a href="{lp}">{top["title"]}</a></h3>'
+                 f'<p>{clip(top["summary"], 150)}</p></article>')
 
-    chips = '<button class="chip is-active" type="button" data-filter="all">All</button>' + "".join(
-        f'<button class="chip" type="button" data-filter="{key}">{chip}</button>' for key, _lbl, chip, _kw in TAG_RULES)
+    data_js = (INDEX_APP_JS
+               .replace("__ISSUES__", json.dumps(rows, ensure_ascii=False).replace("</", "<\\/"))
+               .replace("__TOPICS__", json.dumps(topics, ensure_ascii=False).replace("</", "<\\/")))
 
-    months = {}
-    for no, i in reversed(list(enumerate(issues, 1))):
-        di = dt.date.fromisoformat(i["date"])
-        months.setdefault(di.strftime("%B %Y"), []).append((no, di, i))
-    groups = []
-    for m, lst in months.items():
-        rows = ""
-        for no, di, i in lst:
-            keys, labels = issue_tags(i)
-            n_items = sum(len(v) for v in i["sections"].values())
-            tagrow = "".join(f'<span class="tag">{lbl}</span>' for lbl in labels)
-            tagrow += f'<span class="tag tag--short">{n_items} items</span>'
-            rows += (f'<li class="archive-item" data-tags="{" ".join(keys)}">'
-                     f'<a class="archive-row" href="briefings/briefing_{di:%Y_%m_%d}.html">'
-                     f'<div class="archive-meta"><span class="issue-num">No. {no}</span><span>{di:%a %-d %b}</span></div>'
-                     f'<div class="archive-body"><h4 class="archive-headline">{i["lead"]["title"]}</h4>'
-                     f'<div class="tag-row">{tagrow}</div></div>'
-                     f'<span class="archive-arrow" aria-hidden="true">&#8594;</span></a></li>')
-        slug = dt.datetime.strptime(m, "%B %Y").strftime("%Y-%m")
-        groups.append(f'<div class="month-group" data-month="{slug}"><h3 class="month-heading">{m}</h3><ol class="archive-list">{rows}</ol></div>')
-
-    body = f"""  <nav class="topbar" aria-label="Primary navigation">
-    <div class="container topbar-inner">
-      <a class="brand-mini" href="index.html">The AgBioTech Briefing</a>
-      <div class="topbar-actions"><a class="topbar-link" href="#archive">Archive</a><a class="topbar-link" href="#about">About</a>{THEME_BTN_INDEX}</div>
-    </div>
-  </nav>
-  <header class="masthead">
-    <div class="container">
-      <h1 class="masthead-title"><a href="index.html">The AgBioTech Briefing</a></h1>
-      <p class="masthead-tagline">Plant sciences, biotechnology and agriculture, read daily</p>
-      <div class="masthead-bar">
-        <span>Updated {fmt(d)} &middot; Published daily at 9:00 CST</span>
-        <div class="masthead-stats" aria-label="Publication totals"><span><strong>{len(issues)}</strong> issues</span><span><strong>{total_items}</strong> items reviewed</span><span>First issue <strong>{fmt(first, False)}</strong></span></div>
+    body = f"""<div class="app-shell">
+  <aside class="rail" aria-label="Briefing navigation and filters">
+    <div class="brand-card">
+      <div class="brand-top">
+        <a href="index.html" class="brand-title">The AgBioTech Briefing</a>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle color theme">&#9728; Light</button>
       </div>
+      <p class="brand-tagline">Plant sciences, biotechnology and agriculture, read daily</p>
     </div>
-  </header>
-  <main class="container">
-    <section class="hero-grid" aria-label="Latest issue">
-      {hero}
-      {rail}
+    <div class="stats-grid" aria-label="Archive statistics">
+      <div class="stat-box"><span class="stat-num">{len(issues)}</span><span class="stat-label">Issues published</span></div>
+      <div class="stat-box"><span class="stat-num">{total_items}</span><span class="stat-label">Items reviewed</span></div>
+      <div class="stat-meta"><span>Daily &middot; 9:00 CST</span><span>Since {fmt(first, False)}</span></div>
+    </div>
+    <div class="search-wrap">
+      <input id="searchInput" class="rail-search" type="search" placeholder="Filter by crop, gene, or topic&hellip;" autocomplete="off" aria-label="Filter issues by crop, gene, or topic">
+      <span class="search-kbd" aria-hidden="true">/</span>
+    </div>
+    <nav class="rail-section" aria-label="Topic filters">
+      <h2 class="rail-heading">Topics</h2>
+      <div id="topicList" class="nav-list">{topic_html}</div>
+    </nav>
+    <nav class="rail-section" aria-label="Jump to month">
+      <h2 class="rail-heading">Archive Jump</h2>
+      <div id="monthJumpList" class="nav-list">{jump_html}</div>
+    </nav>
+    <footer id="about" class="rail-about"><strong>About:</strong> A daily reading list of new research and news in plant sciences, biotechnology and agriculture, with an emphasis on crop genomics and the Canadian prairies. Each source is opened and dated when compiled; summaries flag preprints, company-reported figures and model-system limits. Compiled automatically by Claude.</footer>
+  </aside>
+  <main class="stage">
+    <section class="hero-card" aria-label="Latest issue">
+      <div class="hero-lead">
+        <div>
+          <div class="hero-eyebrow">Latest Issue &middot; No. {len(issues)} &middot; {d:%a %-d %b %Y} &middot; {latest_items} items &middot; {mins} min read</div>
+          <h1 class="hero-title"><a href="{lp}">{latest['lead']['title']}</a></h1>
+          <p class="hero-summary">{clip(latest['lead']['summary'], 320)}</p>
+        </div>
+        {metrics_html}
+        <div class="hero-actions">
+          <a class="btn-primary" href="{lp}">Read Issue No. {len(issues)} &#8594;</a>
+          <a class="btn-ghost" href="#archive">Browse {len(issues)} past issues &#8595;</a>
+        </div>
+      </div>
+      <div class="hero-also">
+        <div>
+          <div class="also-header"><span>Also in Issue No. {len(issues)}</span><span>{len(SECTIONS)} Sections</span></div>
+          {also}
+        </div>
+        <a class="also-footer-link" href="{lp}">See all {latest_items} items in Issue No. {len(issues)} &#8594;</a>
+      </div>
     </section>
-    <section class="archive-section" id="archive" aria-label="Issue archive">
-      <div class="archive-controls">
-        <div class="archive-title-wrap"><h2 class="archive-heading">Archive</h2><span class="archive-count" id="visibleCount">{len(issues)} of {len(issues)} issues</span></div>
-        <input type="search" id="archiveSearch" class="search-box" placeholder="Filter issues by crop, gene, or topic…" aria-label="Filter archive issues">
-        <div class="filter-chips" role="group" aria-label="Filter by topic">{chips}</div>
+    <section id="archive" aria-label="Past issues archive">
+      <div class="archive-toolbar">
+        <div class="archive-title-group">
+          <h2 class="archive-heading">Archive</h2>
+          <span id="archiveStatus" class="archive-status">{len(issues)} of {len(issues)} issues</span>
+        </div>
+        <div class="toolbar-controls">
+          <button id="clearFilters" class="clear-btn" type="button" hidden>Clear filters</button>
+          <div class="view-toggle" role="group" aria-label="Archive layout">
+            <button class="view-btn active" type="button" data-view="grid">Grid</button>
+            <button class="view-btn" type="button" data-view="compact">Compact</button>
+          </div>
+        </div>
       </div>
-      {''.join(groups)}
-      <div class="empty-state" id="emptyState">No issues match that filter. Try clearing the search box or switching back to <strong>All</strong>.</div>
+      <div id="monthsContainer" class="months-container">{months_html}</div>
     </section>
   </main>
-  <footer class="site-footer" id="about">
-    <div class="container footer-grid">
-      <div><h2 class="footer-label">About</h2><p class="footer-about">A daily reading list of new research and news in plant sciences, biotechnology and agriculture, with an emphasis on crop genomics and the Canadian prairies. Each source is opened and dated when compiled; summaries flag preprints, company-reported figures and model-system limits. Compiled automatically by Claude.</p></div>
-      <div class="footer-latest"><p class="footer-label">Latest Issue</p><a href="{lp}">No. {len(issues)} &middot; {fmt(d)} &#8594;</a></div>
-    </div>
-  </footer>"""
+</div>"""
 
     return f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The AgBioTech Briefing &mdash; Plant sciences, biotechnology and agriculture, read daily</title>
 <meta name="description" content="A daily reading list of new research and news in plant sciences, biotechnology and agriculture, with an emphasis on crop genomics and the Canadian prairies.">
 <link rel="canonical" href="{SITE}"><meta property="og:title" content="The AgBioTech Briefing"><meta property="og:description" content="Daily briefings on plant sciences, biotechnology and agriculture."><meta property="og:type" content="website">
-<meta name="theme-color" content="#f8f7f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f5638'/%3E%3Cpath d='M16 25c0-7 2-12 8-15-7 0-11 4-12 9-1-3-3-5-6-6 2 3 4 7 4 12z' fill='%23f8f7f3'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#f6f7f4" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1114" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2334d399'/%3E%3Cpath d='M16 25c0-7 2-12 8-15-7 0-11 4-12 9-1-3-3-5-6-6 2 3 4 7 4 12z' fill='%230d1114'/%3E%3C/svg%3E">
 {INDEX_FONTS}
 <script>{INDEX_HEAD_JS}</script>
 <style>{INDEX_CSS}</style></head><body>
 {body}
-<script>{INDEX_THEME_JS}{INDEX_FILTER_JS}</script>
+<script>{data_js}</script>
 </body></html>"""
-
 
 def main():
     files = sorted(DATA.glob("briefing_*.json"))
