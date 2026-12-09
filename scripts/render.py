@@ -229,10 +229,7 @@ CSS_ISSUE = r"""
 .item-src{align-self:flex-start;font-family:var(--mono);font-size:.73rem;color:var(--leaf);text-decoration:none}
 .item-src:hover{text-decoration:underline}
 .panel-empty{margin:0;padding:40px 24px;text-align:center;color:var(--muted);font-size:.875rem;background:var(--surface);border:1px dashed var(--border);border-radius:var(--r-lg)}
-.methods{margin:44px 0 56px;padding:24px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r-lg)}
-.methods h2{font-family:var(--mono);font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:0 0 10px}
-.methods p{margin:0;font-size:.84rem;line-height:1.7;color:var(--muted)}
-.issuenav{display:grid;grid-template-columns:1fr;gap:12px;margin-bottom:56px}
+.issuenav{display:grid;grid-template-columns:1fr;gap:12px;margin:44px 0 56px}
 @media (min-width:640px){.issuenav{grid-template-columns:repeat(3,1fr)}}
 .navcard{display:flex;flex-direction:column;gap:3px;padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);text-decoration:none;transition:border-color .15s ease}
 .navcard:hover{border-color:var(--leaf)}
@@ -242,7 +239,7 @@ CSS_ISSUE = r"""
  .site-header,.tabstrip,.issuenav,.icon-btn{display:none!important}
  [role=tabpanel][hidden]{display:block!important}
  body{background:#fff;color:#000}
- .item,.lead-card,.note,.methods{break-inside:avoid;border-color:#ccc;box-shadow:none}
+ .item,.lead-card,.note{break-inside:avoid;border-color:#ccc;box-shadow:none}
  .item-title a::after{content:" (" attr(href) ")";font:8pt var(--mono);color:#555;word-break:break-all}
 }
 """
@@ -647,7 +644,6 @@ def render_issue(data, no, total, prev, nxt, first_date, total_items_all):
   <div class="tabstrip"><div class="wrap"><div class="tabstrip-inner" role="tablist" aria-label="Briefing sections">{''.join(tabs)}</div></div></div>
   <div class="wrap">
     {''.join(panels)}
-    <section class="methods"><h2>Methods</h2><p>{data.get('methods', '')} Keys 1, 2 and 3 switch sections.</p></section>
     <nav class="issuenav" aria-label="Issues">{nav}</nav>
   </div>
 </main>
