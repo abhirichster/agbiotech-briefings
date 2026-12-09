@@ -1,136 +1,175 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plant roots carry a hidden &quot;environmental mode&quot; that drought switches on in more cells | The AgBioTech Briefing, 27 Oct 2026</title><meta name="description" content="A Nature study led by the University of Western Australia sequenced gene activity in hundreds of thousands of Arabidopsis root-tip cells and found that nearly every cell type splits into a group that ">
 <link rel="canonical" href="https://abhirichster.github.io/agbiotech-briefings/briefings/briefing_2026_10_27.html"><meta property="og:title" content="Plant roots carry a hidden &quot;environmental mode&quot; that drought switches on in more cells | The AgBioTech Briefing, 27 Oct 2026"><meta property="og:description" content="A Nature study led by the University of Western Australia sequenced gene activity in hundreds of thousands of Arabidopsis root-tip cells and found that nearly every cell type splits into a group that "><meta property="og:type" content="website">
-<meta name="theme-color" content="#f7f5ef" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141613" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232f5d3a'/%3E%3Cpath d='M16 25c0-7 2-12 8-15-7 0-11 4-12 9-1-3-3-5-6-6 2 3 4 7 4 12z' fill='%23f7f5ef'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#f6f7f4" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1114" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2334d399'/%3E%3Cpath d='M16 25c0-7 2-12 8-15-7 0-11 4-12 9-1-3-3-5-6-6 2 3 4 7 4 12z' fill='%230d1114'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<script>
+(function(){try{var s=localStorage.getItem('abt-theme');var t=s||(window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
+</script>
 <style>
-:root{--paper:#f7f5ef;--paper-2:#efece3;--ink:#1c1e1a;--ink-2:#3b3f38;--muted:#6b7066;--rule:#d9d5c9;--rule-strong:#1c1e1a;--accent:#2f5d3a;--accent-ink:#244a2e;--accent-wash:#e4ebe1;--focus:#2f5d3a;
---serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#141613;--paper-2:#1b1e1a;--ink:#ecebe4;--ink-2:#c9c9c0;--muted:#979b91;--rule:#30342e;--rule-strong:#ecebe4;--accent:#8fc39a;--accent-ink:#a9d4b2;--accent-wash:#1f2b21;--focus:#8fc39a}}
-:root[data-theme="dark"]{--paper:#141613;--paper-2:#1b1e1a;--ink:#ecebe4;--ink-2:#c9c9c0;--muted:#979b91;--rule:#30342e;--rule-strong:#ecebe4;--accent:#8fc39a;--accent-ink:#a9d4b2;--accent-wash:#1f2b21;--focus:#8fc39a}
+:root{--bg:#0d1114;--surface:#141a1f;--surface-2:#1a2229;--surface-hover:#202a33;--border:#25303a;--border-strong:#344351;--text:#e9eef2;--text-soft:#b9c5cf;--muted:#8694a2;--accent:#34d399;--accent-soft:rgba(52,211,153,.12);--accent-border:rgba(52,211,153,.35);--warn-bg:rgba(245,158,11,.12);--warn-border:rgba(245,158,11,.42);--warn-text:#fbbf24;--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--radius-lg:12px;--radius-md:8px;--radius-sm:5px}
+[data-theme="light"]{--bg:#f6f7f4;--surface:#fff;--surface-2:#eef1ec;--surface-hover:#e5eae2;--border:#d9dfd7;--border-strong:#bcc6b9;--text:#151c17;--text-soft:#37433b;--muted:#5d6a61;--accent:#0f766e;--accent-soft:rgba(15,118,110,.09);--accent-border:rgba(15,118,110,.32);--warn-bg:#fef3c7;--warn-border:#d97706;--warn-text:#92400e}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
-body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 var(--serif);font-optical-sizing:auto;text-rendering:optimizeLegibility}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:2px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
-.sc{font:600 .72rem/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase}
-.topbar{border-bottom:1px solid var(--rule)}
-.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:48px}
-.topbar a{text-decoration:none;color:var(--muted)} .topbar a:hover{color:var(--ink)}
-.topbar nav{display:flex;align-items:center;gap:18px}
-.theme{appearance:none;border:1px solid var(--rule);background:none;color:var(--muted);border-radius:999px;width:32px;height:32px;display:grid;place-items:center;cursor:pointer}
-.theme:hover{color:var(--ink);border-color:var(--ink-2)}
-.theme svg{width:16px;height:16px}
-.mast{text-align:center;padding:36px 0 18px;border-bottom:3px double var(--rule-strong)}
-.mast .name{margin:0;font:500 clamp(2.1rem,6vw,3.6rem)/1 var(--serif);letter-spacing:-.02em}
-.mast .name a{text-decoration:none}
-.mast .tag{margin:10px 0 0;font-style:italic;color:var(--muted);font-size:1rem}
-.dateline{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;padding:10px 0;border-bottom:1px solid var(--rule);color:var(--muted)}
-.lead{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:40px;padding:40px 0 36px;border-bottom:1px solid var(--rule)}
-.kicker{color:var(--accent)}
-.lead h2{margin:10px 0 14px;font:500 clamp(1.8rem,4.2vw,2.9rem)/1.08 var(--serif);letter-spacing:-.015em;text-wrap:balance}
-.lead h2 a{text-decoration:none} .lead h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
-.lead .dek{margin:0;font-size:1.15rem;line-height:1.55;color:var(--ink-2)}
-.lead .more{display:inline-block;margin-top:16px;color:var(--accent-ink);text-decoration:none}
-.lead .more:hover{text-decoration:underline}
-.also{border-left:1px solid var(--rule);padding-left:28px}
-.also h3{margin:4px 0 14px;color:var(--muted)}
-.also ul{list-style:none;margin:0;padding:0}
-.also li{padding:12px 0;border-top:1px solid var(--rule);font-size:.98rem;line-height:1.5}
-.also li:first-child{border-top:0;padding-top:0}
-.also b{display:block;margin-bottom:3px;color:var(--accent);font:600 .7rem/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase}
-.tabs{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:saturate(1.2) blur(8px);-webkit-backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--rule)}
-.tabs [role=tablist]{display:flex;gap:28px;overflow-x:auto;scrollbar-width:none}
-.tabs [role=tablist]::-webkit-scrollbar{display:none}
-[role=tab]{appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:16px 0 13px;font:500 1.08rem/1 var(--serif);color:var(--muted);cursor:pointer;white-space:nowrap}
-[role=tab]:hover{color:var(--ink)}
-[role=tab][aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
-[role=tab] .n{margin-left:7px;font:600 .68rem/1 var(--sans);color:var(--accent);vertical-align:2px}
-.panel{padding:30px 0 10px}
-.panel>header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;padding-bottom:14px;border-bottom:1px solid var(--rule-strong)}
-.panel>header h2{margin:0;font:400 italic 1.9rem/1.1 var(--serif)}
-.panel>header p{margin:0;color:var(--muted);font-size:.95rem}
-.items{list-style:none;margin:0;padding:0}
-.item{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 20px;padding:26px 0;border-bottom:1px solid var(--rule)}
-.item .no{font:400 2rem/1 var(--serif);color:var(--accent);font-variant-numeric:oldstyle-nums;padding-top:4px}
-.item .meta{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--muted)}
-.item .meta time{font-variant-numeric:tabular-nums}
-.item h3{margin:8px 0 8px;font:500 1.38rem/1.25 var(--serif);letter-spacing:-.005em;text-wrap:pretty;max-width:46ch}
-.item h3 a{text-decoration:none;background-image:linear-gradient(currentColor,currentColor);background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .2s}
-.item h3 a:hover{background-size:100% 1px}
-.item p{margin:0;max-width:68ch;color:var(--ink-2)}
-.item .src{display:inline-block;margin-top:10px;color:var(--accent-ink);text-decoration:none;font:500 .8rem/1.2 var(--sans)}
-.item .src:hover{text-decoration:underline}
-.colophon{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;margin:40px 0 0;padding:26px 0 56px;border-top:3px double var(--rule-strong);color:var(--muted);font-size:.95rem}
-.colophon h4{margin:0 0 8px;color:var(--ink)}
-.colophon p{margin:0}
-.issuenav{display:flex;flex-direction:column;gap:10px}
-.issuenav a{display:block;padding:12px 14px;border:1px solid var(--rule);border-radius:6px;text-decoration:none;color:var(--ink)}
-.issuenav a:hover{border-color:var(--accent);background:var(--accent-wash)}
-.issuenav span{display:block;color:var(--muted)}
-.feature{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:40px;padding:40px 0;border-bottom:1px solid var(--rule)}
-.feature .stats{border-left:1px solid var(--rule);padding-left:28px;display:grid;gap:14px;align-content:start}
-.feature .stats div{border-top:1px solid var(--rule);padding-top:12px}
-.feature .stats div:first-child{border-top:0;padding-top:0}
-.feature .stats strong{display:block;font:500 1.9rem/1 var(--serif);letter-spacing:0;text-transform:none;color:var(--ink)}
-.month{padding:30px 0 0}
-.month>h2{margin:0;padding-bottom:12px;border-bottom:1px solid var(--rule-strong);font:400 italic 1.6rem/1.1 var(--serif)}
-.issue{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;padding:20px 0;border-bottom:1px solid var(--rule)}
-.issue .when{color:var(--muted)}
-.issue .when strong{display:block;margin-top:4px;font:500 1.05rem/1.2 var(--serif);letter-spacing:0;text-transform:none;color:var(--ink)}
-.issue h3{margin:0;font:500 1.3rem/1.28 var(--serif);text-wrap:pretty}
-.issue h3 a{text-decoration:none} .issue h3 a:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-.issue p{margin:6px 0 0;color:var(--muted);font-size:.95rem}
-@media (max-width:760px){
- body{font-size:17px}
- .lead,.feature,.colophon{grid-template-columns:1fr;gap:26px}
- .also,.feature .stats{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:20px}
- .item{grid-template-columns:34px minmax(0,1fr);gap:0 12px}
- .item .no{font-size:1.5rem}
- .issue{grid-template-columns:1fr}
- .tabs [role=tablist]{gap:18px}
- [role=tab]{font-size:.98rem}
- [role=tab] .n{margin-left:5px}
-}
-@media print{
- .tabs,.topbar,.issuenav,.theme{display:none!important}
- [role=tabpanel][hidden]{display:block!important}
- body{background:#fff;color:#000;font-size:11pt}
- .item{break-inside:avoid}
- .item h3 a::after{content:" (" attr(href) ")";font:8pt var(--sans);color:#555;word-break:break-all}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.app-shell{max-width:1360px;margin:0 auto;padding:24px 28px 72px;display:grid;grid-template-columns:268px minmax(0,1fr);gap:32px;align-items:start}
+.rail{position:sticky;top:24px;max-height:calc(100vh - 48px);overflow-y:auto;display:flex;flex-direction:column;gap:18px;padding-right:6px;scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+.brand-card{display:flex;flex-direction:column;gap:10px;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.brand-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.brand-title{font-family:var(--serif);font-size:1.45rem;font-weight:600;line-height:1.12;letter-spacing:-.015em;margin:0;text-decoration:none}
+.brand-tagline{font-size:.81rem;color:var(--muted);margin:0;line-height:1.4}
+.theme-btn{flex-shrink:0;background:var(--surface);border:1px solid var(--border);color:var(--text-soft);border-radius:var(--radius-md);padding:6px 10px;font-family:var(--mono);font-size:.72rem;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.theme-btn:hover{background:var(--surface-hover);border-color:var(--border-strong);color:var(--text)}
+.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.stat-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:9px 11px}
+.stat-num{display:block;font-family:var(--mono);font-size:1rem;font-weight:600;color:var(--text);line-height:1.2}
+.stat-label{display:block;font-size:.71rem;color:var(--muted);margin-top:2px}
+.stat-meta{grid-column:1 / -1;font-family:var(--mono);font-size:.7rem;color:var(--muted);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:7px 11px;display:flex;justify-content:space-between;gap:8px}
+.rail-section{display:flex;flex-direction:column;gap:6px}
+.rail-heading{font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.nav-list{display:flex;flex-direction:column;gap:2px}
+.rail-btn{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;background:transparent;border:1px solid transparent;color:var(--text-soft);padding:6px 10px;border-radius:6px;font-family:var(--sans);font-size:.84rem;text-decoration:none;cursor:pointer;text-align:left;transition:background .12s ease,color .12s ease}
+.rail-btn:hover{background:var(--surface);color:var(--text)}
+.rail-btn.active{background:var(--accent-soft);border-color:var(--accent-border);color:var(--text);font-weight:500}
+.rail-count{font-family:var(--mono);font-size:.72rem;color:var(--muted);white-space:nowrap}
+.rail-btn.active .rail-count{color:var(--accent);font-weight:600}
+.rail-about{border-top:1px solid var(--border);padding-top:14px;font-size:.76rem;line-height:1.5;color:var(--muted)}
+.rail-about strong{color:var(--text-soft);font-weight:500}
+.stage{display:flex;flex-direction:column;gap:32px;min-width:0}
+.btn-primary{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#07130d;font-family:var(--mono);font-size:.78rem;font-weight:600;letter-spacing:.03em;text-decoration:none;padding:10px 16px;border-radius:var(--radius-md);transition:opacity .15s ease}
+[data-theme="light"] .btn-primary{color:#fff}
+.btn-primary:hover{opacity:.9}
+.btn-ghost{font-family:var(--mono);font-size:.76rem;color:var(--muted);text-decoration:none;padding:9px 12px;border-radius:var(--radius-md);border:1px solid var(--border);transition:border-color .15s ease,color .15s ease}
+.btn-ghost:hover{border-color:var(--border-strong);color:var(--text)}
+.metric-pill{font-family:var(--mono);font-size:.74rem;padding:5px 10px;border-radius:var(--radius-sm);background:var(--surface-2);border:1px solid var(--border);color:var(--text-soft)}
+.metric-pill.caveat{background:var(--warn-bg);border-color:var(--warn-border);color:var(--warn-text);font-weight:500}
+.hero-metrics{display:flex;flex-wrap:wrap;gap:8px}
+.block-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-family:var(--mono);font-size:.76rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);padding-bottom:8px;margin:0 0 14px;border-bottom:1px solid var(--border)}
+@media (max-width:1024px){
+ .app-shell{grid-template-columns:1fr;gap:24px;padding:18px 18px 56px}
+ .rail{position:static;max-height:none;overflow:visible;padding-right:0}
+ .nav-list{flex-direction:row;flex-wrap:wrap;gap:6px}
+ .rail-btn{width:auto;background:var(--surface);border-color:var(--border)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-</style></head><body>
-<div class="topbar"><div class="wrap"><a class="sc" href="../index.html">The AgBioTech Briefing</a><nav><a class="sc" href="../index.html#archive">Archive</a><button class="theme" type="button" aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></nav></div></div>
-<div class="wrap">
-<header class="mast"><p class="name"><a href="../index.html">The AgBioTech Briefing</a></p><p class="tag">Plant sciences, biotechnology and agriculture, read daily</p></header>
-<div class="dateline sc"><span>No. 3</span><span>Tuesday, 27 October 2026</span><span>9 items</span><span>2 min read</span></div>
-<article class="lead"><div><span class="kicker sc">Lead story</span>
-<h2><a href="https://www.uwa.edu.au/news/article/2026/october/plant-roots-hide-a-second-identity-to-help-respond-to-drought" target="_blank" rel="noopener">Plant roots carry a hidden "environmental mode" that drought switches on in more cells</a></h2>
-<p class="dek">A Nature study led by the University of Western Australia sequenced gene activity in hundreds of thousands of <i>Arabidopsis</i> root-tip cells and found that nearly every cell type splits into a group that switches on a shared set of environmental-response genes and a group that does not. Under water scarcity the share of cells in this mode rose from about 40% to about two thirds, and the shift depends on abscisic acid. Averaging methods had hidden the effect. This is <i>Arabidopsis</i> work, reported here from the university press release, not yet shown in crops.</p>
-<a class="more sc" href="https://www.uwa.edu.au/news/article/2026/october/plant-roots-hide-a-second-identity-to-help-respond-to-drought" target="_blank" rel="noopener">Read at uwa.edu.au &#8599;</a></div>
-<aside class="also" aria-label="Also in this issue"><h3 class="sc">Also in this issue</h3><ul><li><b>Plant science</b>the root single-cell result above (<i>Arabidopsis</i>); IIT Guwahati reports narrower xylem and shrunken pits in Indian mustard under severe water shortage.</li><li><b>Biotech</b>Pairwise licenses its Fulcrum gene-editing platform to Kaveri Seed in India (company announcement); India's Supreme Court is asked to hear a contempt plea against gene-edited rice release; Pakistan defers GM crop decisions.</li><li><b>Prairies</b>Saskatchewan harvest reported 97% complete and canola 96% for 13 to 19 October; canola yield estimates remain around 40 bu/ac in the province.</li></ul></aside></article>
-</div>
-<nav class="tabs" aria-label="Sections"><div class="wrap"><div role="tablist" aria-label="Briefing sections"><button role="tab" id="t-plant" aria-controls="p-plant" aria-selected="true" data-k="plant">Plant Sciences<span class="n">2</span></button><button role="tab" id="t-biotech" aria-controls="p-biotech" aria-selected="false" tabindex="-1" data-k="biotech">Biotechnology<span class="n">4</span></button><button role="tab" id="t-ag" aria-controls="p-ag" aria-selected="false" tabindex="-1" data-k="ag">Agriculture<span class="n">3</span></button></div></div></nav>
-<main class="wrap"><section class="panel" role="tabpanel" id="p-plant" aria-labelledby="t-plant"><header><h2>Plant Sciences</h2><p>Physiology, genomics, pathology and development</p></header><ol class="items"><li class="item"><div class="no" aria-hidden="true">1</div><div><div class="meta sc"><span>University of Western Australia (Nature)</span><time datetime="2026-10-22">22 Oct 2026</time></div><h3><a href="https://www.uwa.edu.au/news/article/2026/october/plant-roots-hide-a-second-identity-to-help-respond-to-drought" target="_blank" rel="noopener">Plant roots hide a second identity to help respond to drought</a></h3><p>Single-cell sequencing of hundreds of thousands of <i>Arabidopsis</i> root-tip cells shows most cell types contain two states, one of which expresses shared environmental-response genes. Water scarcity raised the share of cells in that state from about 40% to about 67%, and plants unable to make or sense abscisic acid had far fewer. <i>Arabidopsis</i> only; from the press release.</p><a class="src" href="https://www.uwa.edu.au/news/article/2026/october/plant-roots-hide-a-second-identity-to-help-respond-to-drought" target="_blank" rel="noopener">Read at uwa.edu.au &#8599;</a></div></li><li class="item"><div class="no" aria-hidden="true">2</div><div><div class="meta sc"><span>EastMojo (Applied Physics Reviews, IIT Guwahati)</span><time datetime="2026-10-26">26 Oct 2026</time></div><h3><a href="https://eastmojo.com/assam/2026/10/26/iit-guwahati-study-reveals-how-plants-adapt-to-drought/" target="_blank" rel="noopener">IIT Guwahati study reveals how plants adapt their water transport system during drought</a></h3><p>In Indian mustard under severe water shortage, xylem tubes narrow and pits shrink, raising resistance to flow, while sideways flow through the pits helps keep water balance. The authors suggest the findings could inform drought-tolerant breeding. Reported second hand via regional news.</p><a class="src" href="https://eastmojo.com/assam/2026/10/26/iit-guwahati-study-reveals-how-plants-adapt-to-drought/" target="_blank" rel="noopener">Read at eastmojo.com &#8599;</a></div></li></ol></section><section class="panel" role="tabpanel" id="p-biotech" aria-labelledby="t-biotech" hidden><header><h2>Biotechnology</h2><p>Gene editing, biologicals, regulation and industry</p></header><ol class="items"><li class="item"><div class="no" aria-hidden="true">1</div><div><div class="meta sc"><span>GlobeNewswire via Manila Times</span><time datetime="2026-10-27">27 Oct 2026</time></div><h3><a href="https://manilatimes.net/2026/10/27/tmt-newswire/globenewswire/pairwise-licenses-fulcrum-platform-to-kaveri-seeds-its-first-partner-in-india/2455183" target="_blank" rel="noopener">Pairwise licenses Fulcrum platform to Kaveri Seeds, its first partner in India</a></h3><p>Kaveri Seed Company, a leading Indian seed firm, will use Pairwise's Fulcrum gene-editing platform to develop improved crops for Indian conditions. Company announcement; no crops, traits or financial terms confirmed in the sources found.</p><a class="src" href="https://manilatimes.net/2026/10/27/tmt-newswire/globenewswire/pairwise-licenses-fulcrum-platform-to-kaveri-seeds-its-first-partner-in-india/2455183" target="_blank" rel="noopener">Read at manilatimes.net &#8599;</a></div></li><li class="item"><div class="no" aria-hidden="true">2</div><div><div class="meta sc"><span>Genetic Literacy Project</span><time datetime="2026-10-21">21 Oct 2026</time></div><h3><a href="https://geneticliteracyproject.org/2026/10/21/as-europe-inches-forward-in-its-embrace-of-gene-edited-crops-hopes-abound-that-opposition-to-gmos-might-fade/" target="_blank" rel="noopener">As Europe inches forward in its embrace of gene-edited crops, hopes abound that opposition to GMOs might fade</a></h3><p>Industry voices, including Bayer's Matthias Berninger, frame the EU's relaxed gene-editing rules as a compromise that could ease access for some GMOs. The law was approved in June 2026 with a two-year period to build the system before first applications. Commentary from a pro-biotech outlet.</p><a class="src" href="https://geneticliteracyproject.org/2026/10/21/as-europe-inches-forward-in-its-embrace-of-gene-edited-crops-hopes-abound-that-opposition-to-gmos-might-fade/" target="_blank" rel="noopener">Read at geneticliteracyproject.org &#8599;</a></div></li><li class="item"><div class="no" aria-hidden="true">3</div><div><div class="meta sc"><span>Countercurrents</span><time datetime="2026-10-12">12 Oct 2026</time></div><h3><a href="https://countercurrents.org/2026/10/contempt-petition-in-supreme-court-conserve-indias-rice-injunct-gene-editing-and-gm-ht-crops" target="_blank" rel="noopener">Contempt petition in Supreme Court: conserve India's rice, injunct gene-editing and GM HT crops</a></h3><p>Lawyer Prashant Bhushan sought an urgent hearing on 12 October of a contempt plea against the planned release of gene-edited rice, arguing the 2022 SDN1 and SDN2 exemption risks contamination of rice diversity. Advocacy opinion piece; the filing predates the coverage window and is included for context.</p><a class="src" href="https://countercurrents.org/2026/10/contempt-petition-in-supreme-court-conserve-indias-rice-injunct-gene-editing-and-gm-ht-crops" target="_blank" rel="noopener">Read at countercurrents.org &#8599;</a></div></li><li class="item"><div class="no" aria-hidden="true">4</div><div><div class="meta sc"><span>ProPakistani</span><time datetime="2026-10-23">23 Oct 2026</time></div><h3><a href="https://propakistani.pk/2026/10/23/govt-delays-genetically-modified-food-imports" target="_blank" rel="noopener">Govt delays genetically modified food imports</a></h3><p>Pakistani regulators deferred decisions on GM soybean imports, corn biosafety licences and cotton cases because the 45th Technical Advisory Committee recommendations lacked clear conclusions.</p><a class="src" href="https://propakistani.pk/2026/10/23/govt-delays-genetically-modified-food-imports" target="_blank" rel="noopener">Read at propakistani.pk &#8599;</a></div></li></ol></section><section class="panel" role="tabpanel" id="p-ag" aria-labelledby="t-ag" hidden><header><h2>Agriculture</h2><p>Crops, markets, policy and the prairie harvest</p></header><ol class="items"><li class="item"><div class="no" aria-hidden="true">1</div><div><div class="meta sc"><span>Government of Saskatchewan</span><time datetime="2026-10-22">22 Oct 2026</time></div><h3><a href="https://www.saskatchewan.ca/government/news-and-media/2026/october/22/crop-report-for-the-period-october-13-to-october-19-2026" target="_blank" rel="noopener">Crop report for the period October 13 to 19, 2026</a></h3><p>Provincial harvest is 97% complete and canola 96%, with only some later-seeded acres left in the field. The provincial canola yield was pegged at 40 bu/ac in the 12 October report. Figures taken from search-result excerpts.</p><a class="src" href="https://www.saskatchewan.ca/government/news-and-media/2026/october/22/crop-report-for-the-period-october-13-to-october-19-2026" target="_blank" rel="noopener">Read at saskatchewan.ca &#8599;</a></div></li><li class="item"><div class="no" aria-hidden="true">2</div><div><div class="meta sc"><span>FarmingUK</span><time datetime="2026-10-27">27 Oct 2026</time></div><h3><a href="https://farminguk.com/news/fertiliser-tariffs-cut-but-nfu-doubts-farmers-will-see-savings_69374.html" target="_blank" rel="noopener">Fertiliser tariffs cut but NFU doubts farmers will see savings</a></h3><p>The UK Treasury plans to remove tariffs of 2% to 6.5% on selected fertiliser products, but the NFU doubts cheaper imports will lower farm costs.</p><a class="src" href="https://farminguk.com/news/fertiliser-tariffs-cut-but-nfu-doubts-farmers-will-see-savings_69374.html" target="_blank" rel="noopener">Read at farminguk.com &#8599;</a></div></li><li class="item"><div class="no" aria-hidden="true">3</div><div><div class="meta sc"><span>KATV</span><time datetime="2026-10-22">22 Oct 2026</time></div><h3><a href="https://katv.com/news/local/arkansas-farmers-pushed-to-the-brink-as-senate-hopefuls-clash-over-tariffs" target="_blank" rel="noopener">Arkansas farmers pushed 'to the brink' as Senate hopefuls clash over tariffs</a></h3><p>Farmers facing high input costs, low crop prices and narrowing markets are caught in a tariff and farm aid dispute between Senate candidates. Local political coverage.</p><a class="src" href="https://katv.com/news/local/arkansas-farmers-pushed-to-the-brink-as-senate-hopefuls-clash-over-tariffs" target="_blank" rel="noopener">Read at katv.com &#8599;</a></div></li></ol></section>
-<footer class="colophon"><div><h4 class="sc">Methods</h4><p>Last issue was 2026-10-20 (the 2026-10-23 issue is not on main), so coverage widens to 21 to 27 October 2026. Web fetch was unavailable in this run (DNS failures), so source pages could not be opened and dates come from search-result metadata and snippets only. Search returned too few verifiable items, so this issue has 2 plant, 4 biotech and 3 ag items instead of 10 each; nothing was padded or invented. One biotech item (12 October) predates the window and is flagged. Company claims and Arabidopsis-only results are flagged in the summaries. Compiled automatically by Claude. Keys 1, 2 and 3 switch sections.</p></div>
-<nav class="issuenav" aria-label="Issues"><a href="briefing_2026_10_28.html"><span class="sc">Next issue</span>No. 4, 28 Oct 2026</a><a href="briefing_2026_10_20.html"><span class="sc">Previous issue</span>No. 2, 20 Oct 2026</a><a href="../index.html#archive"><span class="sc">Archive</span>All briefings</a></nav></footer>
-</main>
-<script>
-(function(){var r=document.documentElement,b=document.querySelector('.theme');
-try{var t=localStorage.getItem('abt-theme');if(t)r.dataset.theme=t}catch(e){}
-function dark(){return r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
-function label(){if(b)b.setAttribute('aria-label',dark()?'Switch to light theme':'Switch to dark theme')}
-label();if(b)b.addEventListener('click',function(){r.dataset.theme=dark()?'light':'dark';try{localStorage.setItem('abt-theme',r.dataset.theme)}catch(e){}label()});})();
 
-(function(){var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));if(!tabs.length)return;
-function show(t,focus){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById('p-'+x.dataset.k).hidden=!on});
-if(focus)t.focus();try{history.replaceState(null,'','#'+t.dataset.k)}catch(e){}}
-tabs.forEach(function(t,i){t.addEventListener('click',function(){show(t);var bar=document.querySelector('.tabs');if(bar&&bar.getBoundingClientRect().top<=0)bar.scrollIntoView()});
-t.addEventListener('keydown',function(e){var j={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];if(j===undefined)return;e.preventDefault();show(tabs[(j+tabs.length)%tabs.length],true)})});
-document.addEventListener('keydown',function(e){if(e.metaKey||e.ctrlKey||e.altKey||/input|textarea/i.test(e.target.tagName))return;var n=+e.key;if(n>=1&&n<=tabs.length)show(tabs[n-1])});
-var h=(location.hash||'').slice(1);tabs.forEach(function(t){if(t.dataset.k===h)show(t)})})();
-</script></body></html>
+.lead-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px 30px;display:flex;flex-direction:column;gap:16px}
+.lead-eyebrow{font-family:var(--mono);font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.lead-title{font-family:var(--serif);font-size:clamp(1.6rem,2.6vw,2.3rem);font-weight:600;line-height:1.16;letter-spacing:-.015em;margin:0}
+.lead-title a{text-decoration:none}
+.lead-title a:hover{color:var(--accent)}
+.lead-summary{margin:0;color:var(--text-soft);font-size:1rem;line-height:1.65;max-width:82ch}
+.notes-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.note-card{background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:16px 18px}
+.note-kicker{display:block;font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.note-card p{margin:0;font-size:.84rem;color:var(--text-soft);line-height:1.58}
+.panel{scroll-margin-top:24px}
+.panel-sub{font-family:var(--sans);font-size:.76rem;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.items-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.item-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px 20px;display:flex;flex-direction:column;gap:9px;transition:border-color .15s ease}
+.item-card:hover{border-color:var(--border-strong)}
+.item-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-family:var(--mono);font-size:.71rem;color:var(--muted)}
+.item-num{color:var(--accent);font-weight:600}
+.item-headline{font-family:var(--serif);font-size:1.18rem;font-weight:500;line-height:1.3;margin:0;max-width:62ch}
+.item-headline a{text-decoration:none}
+.item-headline a:hover{color:var(--accent)}
+.item-summary{margin:0;color:var(--text-soft);font-size:.92rem;line-height:1.62;max-width:82ch}
+.item-src{align-self:flex-start;font-family:var(--mono);font-size:.73rem;color:var(--accent);text-decoration:none}
+.item-src:hover{text-decoration:underline}
+.panel-empty{margin:0;padding:24px;text-align:center;color:var(--muted);font-size:.86rem;background:var(--surface);border:1px dashed var(--border-strong);border-radius:10px}
+.methods-card{background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:20px 22px}
+.methods-card h2{font-family:var(--mono);font-size:.74rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.methods-card p{margin:0;font-size:.83rem;line-height:1.65;color:var(--muted)}
+@media (max-width:900px){.notes-grid{grid-template-columns:1fr}}
+@media (max-width:680px){.lead-card{padding:22px 20px}.item-card{padding:16px 16px}}
+@media print{
+ .rail,.theme-btn{display:none!important}
+ .app-shell{display:block;max-width:none;padding:0}
+ [role=tabpanel][hidden]{display:block!important}
+ body{background:#fff;color:#000}
+ .item-card,.lead-card,.note-card,.methods-card{break-inside:avoid;border-color:#ccc}
+ .item-headline a::after{content:" (" attr(href) ")";font:8pt var(--mono);color:#555;word-break:break-all}
+}
+</style></head><body>
+<div class="app-shell">
+  <aside class="rail" aria-label="Issue navigation">
+    <div class="brand-card"><div class="brand-top"><a href="../index.html" class="brand-title">The AgBioTech Briefing</a><button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle color theme">&#9728; Light</button></div><p class="brand-tagline">Plant sciences, biotechnology and agriculture, read daily</p></div>
+    <div class="stats-grid" aria-label="Issue at a glance">
+      <div class="stat-box"><span class="stat-num">No. 3</span><span class="stat-label">Tue 27 Oct 2026</span></div>
+      <div class="stat-box"><span class="stat-num">9</span><span class="stat-label">Items reviewed</span></div>
+      <div class="stat-meta"><span>2 min read</span><span>Daily &middot; 9:00 CST</span></div>
+    </div>
+    <nav class="rail-section" aria-label="Sections">
+      <h2 class="rail-heading">Sections</h2>
+      <div class="nav-list" role="tablist" aria-label="Briefing sections"><button class="rail-btn active" role="tab" id="t-plant" aria-controls="p-plant" aria-selected="true" data-k="plant"><span>Plant Sciences</span><span class="rail-count">2</span></button><button class="rail-btn" role="tab" id="t-biotech" aria-controls="p-biotech" aria-selected="false" tabindex=-1 data-k="biotech"><span>Biotechnology</span><span class="rail-count">4</span></button><button class="rail-btn" role="tab" id="t-ag" aria-controls="p-ag" aria-selected="false" tabindex=-1 data-k="ag"><span>Agriculture</span><span class="rail-count">3</span></button></div>
+    </nav>
+    <nav class="rail-section" aria-label="Other issues">
+      <h2 class="rail-heading">Issues</h2>
+      <div class="nav-list"><a class="rail-btn" href="briefing_2026_10_28.html"><span>Next issue</span><span class="rail-count">No. 4</span></a><a class="rail-btn" href="briefing_2026_10_20.html"><span>Previous issue</span><span class="rail-count">No. 2</span></a><a class="rail-btn" href="../index.html#archive"><span>All briefings</span><span class="rail-count">32</span></a></div>
+    </nav>
+    <p class="rail-about"><strong>Keys 1, 2 and 3</strong> switch sections. Summaries flag preprints, company-reported figures and model-system limits. Compiled automatically by Claude.</p>
+  </aside>
+  <main class="stage">
+    <article class="lead-card">
+      <div>
+        <div class="lead-eyebrow">Lead story &middot; No. 3 &middot; Tue 27 Oct 2026</div>
+        <h1 class="lead-title"><a href="https://www.uwa.edu.au/news/article/2026/october/plant-roots-hide-a-second-identity-to-help-respond-to-drought" target="_blank" rel="noopener">Plant roots carry a hidden "environmental mode" that drought switches on in more cells</a></h1>
+      </div>
+      <p class="lead-summary">A Nature study led by the University of Western Australia sequenced gene activity in hundreds of thousands of <i>Arabidopsis</i> root-tip cells and found that nearly every cell type splits into a group that switches on a shared set of environmental-response genes and a group that does not. Under water scarcity the share of cells in this mode rose from about 40% to about two thirds, and the shift depends on abscisic acid. Averaging methods had hidden the effect. This is <i>Arabidopsis</i> work, reported here from the university press release, not yet shown in crops.</p>
+      
+      <div class="hero-actions">
+        <a class="btn-primary" href="https://www.uwa.edu.au/news/article/2026/october/plant-roots-hide-a-second-identity-to-help-respond-to-drought" target="_blank" rel="noopener">Read at uwa.edu.au &#8599;</a>
+        <a class="btn-ghost" href="#p-plant">Jump to the 9 items &#8595;</a>
+      </div>
+    </article>
+    <section aria-label="Also in this issue"><div class="block-head"><span>Also in this issue</span><span>3 notes</span></div><div class="notes-grid"><article class="note-card"><span class="note-kicker">Plant science</span><p>the root single-cell result above (<i>Arabidopsis</i>); IIT Guwahati reports narrower xylem and shrunken pits in Indian mustard under severe water shortage.</p></article><article class="note-card"><span class="note-kicker">Biotech</span><p>Pairwise licenses its Fulcrum gene-editing platform to Kaveri Seed in India (company announcement); India's Supreme Court is asked to hear a contempt plea against gene-edited rice release; Pakistan defers GM crop decisions.</p></article><article class="note-card"><span class="note-kicker">Prairies</span><p>Saskatchewan harvest reported 97% complete and canola 96% for 13 to 19 October; canola yield estimates remain around 40 bu/ac in the province.</p></article></div></section>
+    <section class="panel" role="tabpanel" id="p-plant" aria-labelledby="t-plant"><div class="block-head"><span>Plant Sciences</span><span class="panel-sub">Physiology, genomics, pathology and development</span></div><ol class="items-list"><li class="item-card"><div class="item-meta"><span class="item-num">01</span><span>University of Western Australia (Nature)</span><time datetime="2026-10-22">22 Oct 2026</time></div><h3 class="item-headline"><a href="https://www.uwa.edu.au/news/article/2026/october/plant-roots-hide-a-second-identity-to-help-respond-to-drought" target="_blank" rel="noopener">Plant roots hide a second identity to help respond to drought</a></h3><p class="item-summary">Single-cell sequencing of hundreds of thousands of <i>Arabidopsis</i> root-tip cells shows most cell types contain two states, one of which expresses shared environmental-response genes. Water scarcity raised the share of cells in that state from about 40% to about 67%, and plants unable to make or sense abscisic acid had far fewer. <i>Arabidopsis</i> only; from the press release.</p><a class="item-src" href="https://www.uwa.edu.au/news/article/2026/october/plant-roots-hide-a-second-identity-to-help-respond-to-drought" target="_blank" rel="noopener">Read at uwa.edu.au &#8599;</a></li><li class="item-card"><div class="item-meta"><span class="item-num">02</span><span>EastMojo (Applied Physics Reviews, IIT Guwahati)</span><time datetime="2026-10-26">26 Oct 2026</time></div><h3 class="item-headline"><a href="https://eastmojo.com/assam/2026/10/26/iit-guwahati-study-reveals-how-plants-adapt-to-drought/" target="_blank" rel="noopener">IIT Guwahati study reveals how plants adapt their water transport system during drought</a></h3><p class="item-summary">In Indian mustard under severe water shortage, xylem tubes narrow and pits shrink, raising resistance to flow, while sideways flow through the pits helps keep water balance. The authors suggest the findings could inform drought-tolerant breeding. Reported second hand via regional news.</p><a class="item-src" href="https://eastmojo.com/assam/2026/10/26/iit-guwahati-study-reveals-how-plants-adapt-to-drought/" target="_blank" rel="noopener">Read at eastmojo.com &#8599;</a></li></ol></section><section class="panel" role="tabpanel" id="p-biotech" aria-labelledby="t-biotech" hidden><div class="block-head"><span>Biotechnology</span><span class="panel-sub">Gene editing, biologicals, regulation and industry</span></div><ol class="items-list"><li class="item-card"><div class="item-meta"><span class="item-num">01</span><span>GlobeNewswire via Manila Times</span><time datetime="2026-10-27">27 Oct 2026</time></div><h3 class="item-headline"><a href="https://manilatimes.net/2026/10/27/tmt-newswire/globenewswire/pairwise-licenses-fulcrum-platform-to-kaveri-seeds-its-first-partner-in-india/2455183" target="_blank" rel="noopener">Pairwise licenses Fulcrum platform to Kaveri Seeds, its first partner in India</a></h3><p class="item-summary">Kaveri Seed Company, a leading Indian seed firm, will use Pairwise's Fulcrum gene-editing platform to develop improved crops for Indian conditions. Company announcement; no crops, traits or financial terms confirmed in the sources found.</p><a class="item-src" href="https://manilatimes.net/2026/10/27/tmt-newswire/globenewswire/pairwise-licenses-fulcrum-platform-to-kaveri-seeds-its-first-partner-in-india/2455183" target="_blank" rel="noopener">Read at manilatimes.net &#8599;</a></li><li class="item-card"><div class="item-meta"><span class="item-num">02</span><span>Genetic Literacy Project</span><time datetime="2026-10-21">21 Oct 2026</time></div><h3 class="item-headline"><a href="https://geneticliteracyproject.org/2026/10/21/as-europe-inches-forward-in-its-embrace-of-gene-edited-crops-hopes-abound-that-opposition-to-gmos-might-fade/" target="_blank" rel="noopener">As Europe inches forward in its embrace of gene-edited crops, hopes abound that opposition to GMOs might fade</a></h3><p class="item-summary">Industry voices, including Bayer's Matthias Berninger, frame the EU's relaxed gene-editing rules as a compromise that could ease access for some GMOs. The law was approved in June 2026 with a two-year period to build the system before first applications. Commentary from a pro-biotech outlet.</p><a class="item-src" href="https://geneticliteracyproject.org/2026/10/21/as-europe-inches-forward-in-its-embrace-of-gene-edited-crops-hopes-abound-that-opposition-to-gmos-might-fade/" target="_blank" rel="noopener">Read at geneticliteracyproject.org &#8599;</a></li><li class="item-card"><div class="item-meta"><span class="item-num">03</span><span>Countercurrents</span><time datetime="2026-10-12">12 Oct 2026</time></div><h3 class="item-headline"><a href="https://countercurrents.org/2026/10/contempt-petition-in-supreme-court-conserve-indias-rice-injunct-gene-editing-and-gm-ht-crops" target="_blank" rel="noopener">Contempt petition in Supreme Court: conserve India's rice, injunct gene-editing and GM HT crops</a></h3><p class="item-summary">Lawyer Prashant Bhushan sought an urgent hearing on 12 October of a contempt plea against the planned release of gene-edited rice, arguing the 2022 SDN1 and SDN2 exemption risks contamination of rice diversity. Advocacy opinion piece; the filing predates the coverage window and is included for context.</p><a class="item-src" href="https://countercurrents.org/2026/10/contempt-petition-in-supreme-court-conserve-indias-rice-injunct-gene-editing-and-gm-ht-crops" target="_blank" rel="noopener">Read at countercurrents.org &#8599;</a></li><li class="item-card"><div class="item-meta"><span class="item-num">04</span><span>ProPakistani</span><time datetime="2026-10-23">23 Oct 2026</time></div><h3 class="item-headline"><a href="https://propakistani.pk/2026/10/23/govt-delays-genetically-modified-food-imports" target="_blank" rel="noopener">Govt delays genetically modified food imports</a></h3><p class="item-summary">Pakistani regulators deferred decisions on GM soybean imports, corn biosafety licences and cotton cases because the 45th Technical Advisory Committee recommendations lacked clear conclusions.</p><a class="item-src" href="https://propakistani.pk/2026/10/23/govt-delays-genetically-modified-food-imports" target="_blank" rel="noopener">Read at propakistani.pk &#8599;</a></li></ol></section><section class="panel" role="tabpanel" id="p-ag" aria-labelledby="t-ag" hidden><div class="block-head"><span>Agriculture</span><span class="panel-sub">Crops, markets, policy and the prairie harvest</span></div><ol class="items-list"><li class="item-card"><div class="item-meta"><span class="item-num">01</span><span>Government of Saskatchewan</span><time datetime="2026-10-22">22 Oct 2026</time></div><h3 class="item-headline"><a href="https://www.saskatchewan.ca/government/news-and-media/2026/october/22/crop-report-for-the-period-october-13-to-october-19-2026" target="_blank" rel="noopener">Crop report for the period October 13 to 19, 2026</a></h3><p class="item-summary">Provincial harvest is 97% complete and canola 96%, with only some later-seeded acres left in the field. The provincial canola yield was pegged at 40 bu/ac in the 12 October report. Figures taken from search-result excerpts.</p><a class="item-src" href="https://www.saskatchewan.ca/government/news-and-media/2026/october/22/crop-report-for-the-period-october-13-to-october-19-2026" target="_blank" rel="noopener">Read at saskatchewan.ca &#8599;</a></li><li class="item-card"><div class="item-meta"><span class="item-num">02</span><span>FarmingUK</span><time datetime="2026-10-27">27 Oct 2026</time></div><h3 class="item-headline"><a href="https://farminguk.com/news/fertiliser-tariffs-cut-but-nfu-doubts-farmers-will-see-savings_69374.html" target="_blank" rel="noopener">Fertiliser tariffs cut but NFU doubts farmers will see savings</a></h3><p class="item-summary">The UK Treasury plans to remove tariffs of 2% to 6.5% on selected fertiliser products, but the NFU doubts cheaper imports will lower farm costs.</p><a class="item-src" href="https://farminguk.com/news/fertiliser-tariffs-cut-but-nfu-doubts-farmers-will-see-savings_69374.html" target="_blank" rel="noopener">Read at farminguk.com &#8599;</a></li><li class="item-card"><div class="item-meta"><span class="item-num">03</span><span>KATV</span><time datetime="2026-10-22">22 Oct 2026</time></div><h3 class="item-headline"><a href="https://katv.com/news/local/arkansas-farmers-pushed-to-the-brink-as-senate-hopefuls-clash-over-tariffs" target="_blank" rel="noopener">Arkansas farmers pushed 'to the brink' as Senate hopefuls clash over tariffs</a></h3><p class="item-summary">Farmers facing high input costs, low crop prices and narrowing markets are caught in a tariff and farm aid dispute between Senate candidates. Local political coverage.</p><a class="item-src" href="https://katv.com/news/local/arkansas-farmers-pushed-to-the-brink-as-senate-hopefuls-clash-over-tariffs" target="_blank" rel="noopener">Read at katv.com &#8599;</a></li></ol></section>
+    <footer class="methods-card">
+      <h2>Methods</h2>
+      <p>Last issue was 2026-10-20 (the 2026-10-23 issue is not on main), so coverage widens to 21 to 27 October 2026. Web fetch was unavailable in this run (DNS failures), so source pages could not be opened and dates come from search-result metadata and snippets only. Search returned too few verifiable items, so this issue has 2 plant, 4 biotech and 3 ag items instead of 10 each; nothing was padded or invented. One biotech item (12 October) predates the window and is flagged. Company claims and Arabidopsis-only results are flagged in the summaries.</p>
+    </footer>
+  </main>
+</div>
+<script>
+(function(){var btn=document.getElementById('themeToggle');if(!btn)return;
+function apply(t){document.documentElement.setAttribute('data-theme',t);btn.textContent=t==='dark'?'☀ Light':'☾ Dark';btn.setAttribute('aria-label',t==='dark'?'Switch to light theme':'Switch to dark theme');try{localStorage.setItem('abt-theme',t)}catch(e){}}
+apply(document.documentElement.getAttribute('data-theme')||'dark');
+btn.addEventListener('click',function(){apply(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark')});})();
+
+(function(){
+var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+if(!tabs.length)return;
+function show(t,focus){
+  tabs.forEach(function(x){
+    var on=x===t;
+    x.setAttribute('aria-selected',on);
+    x.classList.toggle('active',on);
+    x.tabIndex=on?0:-1;
+    document.getElementById('p-'+x.dataset.k).hidden=!on;
+  });
+  if(focus)t.focus();
+  try{history.replaceState(null,'','#'+t.dataset.k)}catch(e){}
+}
+tabs.forEach(function(t,i){
+  t.addEventListener('click',function(){show(t)});
+  t.addEventListener('keydown',function(e){
+    var j={ArrowDown:i+1,ArrowRight:i+1,ArrowUp:i-1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
+    if(j===undefined)return;
+    e.preventDefault();
+    show(tabs[(j+tabs.length)%tabs.length],true);
+  });
+});
+document.addEventListener('keydown',function(e){
+  if(e.metaKey||e.ctrlKey||e.altKey||/input|textarea/i.test(e.target.tagName))return;
+  var n=+e.key;
+  if(n>=1&&n<=tabs.length)show(tabs[n-1]);
+});
+var h=(location.hash||'').slice(1);
+tabs.forEach(function(t){if(t.dataset.k===h)show(t)});
+})();
+</script>
+</body></html>
