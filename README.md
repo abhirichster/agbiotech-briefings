@@ -16,14 +16,20 @@ Live site: https://abhirichster.github.io/agbiotech-briefings/
 {
   "date": "2026-10-20",
   "lead": {"title": "...", "url": "...", "summary": "...",
+           "pills": [{"text": "Up to 32.9% efficiency", "kind": "accent"}],
            "notes": [{"label": "Plant science", "text": "..."}]},
   "sections": {
     "plant":   [{"date": "2026-10-20", "source": "Nature Plants", "url": "...", "title": "...", "summary": "..."}],
     "biotech": [],
     "ag":      []
-  },
-  "methods": "Coverage window and verification notes."
+  }
 }
 ```
 
 Text fields may contain inline HTML (`<i>` for species and gene names, entities such as `&amp;`). Use 10 items per section, three `notes`, and no em or en dashes in summaries.
+
+`lead.pills` is optional: two or three short key figures shown under the lead headline, each
+`{"text": "...", "kind": "accent" | "warn" | "plain"}`. Use `warn` for a caveat such as a model-system limit.
+
+Do not add a `methods` field. Notes on the coverage window and verification are working notes for
+whoever compiles the issue; they are not published and are not kept in this repository.

@@ -1,241 +1,240 @@
 {
-  "date": "2026-12-02",
-  "lead": {
-    "title": "A rice gene recruits one soil bacterium, and the molecule it makes is what makes the plant salt tolerant",
+ "date": "2026-12-02",
+ "lead": {
+  "title": "A rice gene recruits one soil bacterium, and the molecule it makes is what makes the plant salt tolerant",
+  "url": "https://doi.org/10.1038/s41588-026-02847-w",
+  "summary": "Working across rice cultivars with contrasting salt tolerance, the authors found heritable groups of root bacteria linked to plant performance under stress, then ran a microbiome genome wide association study to tie host genomic regions to specific microbial taxa. The rice gene <i>OsLEA12</i> turned out to drive recruitment of the rhizobacterium <i>Pannonibacter phragmitetus</i> P5 through abscisic acid secreted by the root under salt stress, and the bacterium makes a metabolite the authors name pannoniphragmitoside A, which improves salt tolerance by acting on <i>OsHKT1;4</i> mediated sodium and potassium balance. That is an unusually complete chain for microbiome work: host allele, recruited strain, purified compound, and the ion transport mechanism it works through. The paper is mechanistic rather than agronomic, with no field yield figures reported here, so the breeding or inoculant value remains to be shown outside controlled conditions.",
+  "notes": [
+   {
+    "label": "Plant science",
+    "text": "Kinase cascades and phosphorylation switches dominated the day. A maize cell wall kinase and a cytoplasmic kinase were shown to activate each other and then feed a MAPK cascade that is required for head smut resistance, the abscisic acid kinases SnRK2.2 and SnRK2.3 were caught phosphorylating a heat shock factor to drive drought tolerance, and two <i>Arabidopsis</i> AGC1 kinases were shown to steer root hairs around obstacles, with optogenetic inactivation redirecting growth."
+   },
+   {
+    "label": "Biotech",
+    "text": "Editing and detection tools moved in step. A CRISPR-Cas3 platform made scarless deletions of up to roughly 293 kb in <i>Sinorhizobium meliloti</i> and could eject the whole symbiotic megaplasmid pSymA, an amplification free Cas13a assay read viroids straight from plant RNA extracts, and CRISPR knockouts of all three <i>TaMAPK1</i> homoeologs in wheat showed they suppress growth and yield traits by dosage, with the 6B copy the strongest."
+   },
+   {
+    "label": "Prairies",
+    "text": "Three items sit close to Prairie ground. Six wetlands in the Prairie Pothole Region of North America were profiled for methane cycling, and expression of denitrification and sulfate reduction genes tracked with lower methanogenesis while methanogenic activity did not predict surface flux at all. Prairie strips cut into US corn and soybean fields raised predatory ground beetle species richness by 70%, and a <i>Mol Plant</i> roadmap argues oat genomics has caught up enough to restart yield gains in a crop the Prairies grow a lot of."
+   }
+  ]
+ },
+ "sections": {
+  "plant": [
+   {
+    "date": "2026-12-01",
+    "source": "Nature Genetics",
     "url": "https://doi.org/10.1038/s41588-026-02847-w",
-    "summary": "Working across rice cultivars with contrasting salt tolerance, the authors found heritable groups of root bacteria linked to plant performance under stress, then ran a microbiome genome wide association study to tie host genomic regions to specific microbial taxa. The rice gene <i>OsLEA12</i> turned out to drive recruitment of the rhizobacterium <i>Pannonibacter phragmitetus</i> P5 through abscisic acid secreted by the root under salt stress, and the bacterium makes a metabolite the authors name pannoniphragmitoside A, which improves salt tolerance by acting on <i>OsHKT1;4</i> mediated sodium and potassium balance. That is an unusually complete chain for microbiome work: host allele, recruited strain, purified compound, and the ion transport mechanism it works through. The paper is mechanistic rather than agronomic, with no field yield figures reported here, so the breeding or inoculant value remains to be shown outside controlled conditions.",
-    "notes": [
-      {
-        "label": "Plant science",
-        "text": "Kinase cascades and phosphorylation switches dominated the day. A maize cell wall kinase and a cytoplasmic kinase were shown to activate each other and then feed a MAPK cascade that is required for head smut resistance, the abscisic acid kinases SnRK2.2 and SnRK2.3 were caught phosphorylating a heat shock factor to drive drought tolerance, and two <i>Arabidopsis</i> AGC1 kinases were shown to steer root hairs around obstacles, with optogenetic inactivation redirecting growth."
-      },
-      {
-        "label": "Biotech",
-        "text": "Editing and detection tools moved in step. A CRISPR-Cas3 platform made scarless deletions of up to roughly 293 kb in <i>Sinorhizobium meliloti</i> and could eject the whole symbiotic megaplasmid pSymA, an amplification free Cas13a assay read viroids straight from plant RNA extracts, and CRISPR knockouts of all three <i>TaMAPK1</i> homoeologs in wheat showed they suppress growth and yield traits by dosage, with the 6B copy the strongest."
-      },
-      {
-        "label": "Prairies",
-        "text": "Three items sit close to Prairie ground. Six wetlands in the Prairie Pothole Region of North America were profiled for methane cycling, and expression of denitrification and sulfate reduction genes tracked with lower methanogenesis while methanogenic activity did not predict surface flux at all. Prairie strips cut into US corn and soybean fields raised predatory ground beetle species richness by 70%, and a <i>Mol Plant</i> roadmap argues oat genomics has caught up enough to restart yield gains in a crop the Prairies grow a lot of."
-      }
-    ]
-  },
-  "sections": {
-    "plant": [
-      {
-        "date": "2026-12-01",
-        "source": "Nature Genetics",
-        "url": "https://doi.org/10.1038/s41588-026-02847-w",
-        "title": "Root microbes make a molecule that carries rice through salt stress, and the plant picks the strain",
-        "summary": "A microbiome genome wide association study across salt tolerant and salt sensitive rice cultivars linked host genomic regions to particular root bacteria, and pinned recruitment of <i>Pannonibacter phragmitetus</i> P5 on the rice gene <i>OsLEA12</i> acting through root secreted abscisic acid. The strain produces pannoniphragmitoside A, which improves salt tolerance by tuning <i>OsHKT1;4</i> mediated sodium and potassium homeostasis. The work shows plants actively assembling a functional microbiome under stress rather than passively hosting one, but the demonstration is mechanistic and does not yet include field yield data."
-      },
-      {
-        "date": "2026-11-30",
-        "source": "The Plant Cell",
-        "url": "https://doi.org/10.1093/plcell/koag370",
-        "title": "Jasmonate sets rice panicle branching by holding a cytokinin breakdown gene down",
-        "summary": "Jasmonate deficient and jasmonate insensitive rice mutants made more secondary branches and spikelets while lines expressing <i>OsCOI1A</i> made fewer, and jasmonate levels were lower in inflorescence and branch meristems than in spikelet meristems. At low jasmonate the repressor <i>OsJAZ1</i> accumulates, binds the zinc finger factor <i>DST</i> and blocks its activation of the cytokinin oxidase gene <i>OsCKX2</i>, which changes cytokinin supply to the meristem. Jasmonate signalling also shifted cytokinin profiles and flower number in <i>Arabidopsis</i>, so the pathway looks conserved. No yield figures from field plots are reported."
-      },
-      {
-        "date": "2026-12-01",
-        "source": "Plant Communications",
-        "url": "https://doi.org/10.1016/j.xplc.2026.102205",
-        "title": "A maize kinase pair activates each other, then hands the signal to a MAPK cascade for smut resistance",
-        "summary": "The cell wall associated kinase <i>ZmWAK</i> forms homo-oligomers through its extracellular and transmembrane domains and recruits the receptor like cytoplasmic kinase <i>ZmPLK1</i>, an interaction that strengthens sharply on infection by the head smut fungus <i>Sporisorium reilianum</i>. Each phosphorylates the other, <i>ZmWAK</i> on tyrosine residues of <i>ZmPLK1</i> and <i>ZmPLK1</i> at Thr404 of <i>ZmWAK</i>, giving a reciprocal loop that amplifies the signal into <i>ZmMAP3K14</i> and then <i>ZmMPK3</i> and <i>ZmMPK6</i>. Genetic tests showed every step is needed for resistance, which turns a known resistance gene into a defined signalling chain for engineering."
-      },
-      {
-        "date": "2026-11-29",
-        "source": "New Phytologist",
-        "url": "https://doi.org/10.1111/nph.71790",
-        "title": "The drought hormone's kinases work by stabilising a heat shock factor",
-        "summary": "<i>HSFA6b</i>, an <i>Arabidopsis</i> heat shock transcription factor induced by abscisic acid and drought, is a direct substrate of the abscisic acid activated kinases SnRK2.2 and SnRK2.3, which phosphorylate it at Ser154. That mark raises protein stability, pushes the factor into the nucleus and increases its transcriptional activity, switching on downstream genes including <i>DREB2A</i> and <i>APX2</i>. A phospho-mimetic version partly rescued the drought sensitivity of <i>snrk2.2/2.3</i> mutants, which closes the loop from hormone to heat shock factor. The work is <i>Arabidopsis</i>-only, so crop behaviour is untested."
-      },
-      {
-        "date": "2026-12-01",
-        "source": "Current Biology",
-        "url": "https://doi.org/10.1016/j.cub.2026.11.007",
-        "title": "Root hairs feel their way around obstacles using two kinases at the tip",
-        "summary": "The <i>Arabidopsis</i> kinases <i>AGC1.6</i> and <i>AGC1.7</i> control how much root hairs wander as they grow, with loss of function reducing meandering most strongly under raised mechanical impedance and overexpression increasing it. <i>AGC1.7</i> sat in a subapical patch of plasma membrane behind the growing tip and moved to the point of obstacle contact, or to the concave side of a bending hair, before the hair turned. Both kinases bound phosphatidylinositol 4-phosphate and phosphatidic acid, and optogenetic inactivation of <i>AGC1.7</i> redirected growth outright. This is <i>Arabidopsis</i>-only work in controlled media."
-      },
-      {
-        "date": "2026-10-31",
-        "source": "Nature Communications",
-        "url": "https://doi.org/10.1038/s41467-026-78905-y",
-        "title": "Immune memory and its erasure leave opposite epigenetic marks on arms and pericentromeres",
-        "summary": "Switching on the DNA demethylase <i>ROS1</i> with a chemical inducer gave <i>Arabidopsis</i> immune memory against biotrophic pathogens that lasted at least a week. Establishing that memory came with less small RNA and less DNA methylation along chromosome arms, including at promoters of salicylic acid dependent immunity and DNA damage repair genes, and all of it reversed as the memory was erased. Transposon rich pericentromeres did the opposite and held high small RNA and methylation, consistent with a <i>CLASSY3</i> associated redistribution of RNA directed DNA methylation. The study is <i>Arabidopsis</i>-only and entered the record in this window although it published online on 31 October."
-      },
-      {
-        "date": "2026-11-29",
-        "source": "New Phytologist",
-        "url": "https://doi.org/10.1111/nph.71753",
-        "title": "Far-red light makes tomato tougher in the cold by routing sugar through one enzyme",
-        "summary": "Chilling and a low red to far-red ratio together raised both transcript and protein levels of the tomato factor <i>BBX17</i>, and <i>bbx17</i> mutants lost most of the difference in cold response between low and high ratios while overexpression lines were more chilling tolerant. <i>BBX17</i> binds fructose-1,6-bisphosphate aldolase 8, raising its activity and stability so that sucrose and fructose build up under chilling, and genetic tests put the aldolase downstream. <i>PIF4</i> sits above the module and binds the <i>BBX17</i> promoter directly, which ties light quality management in protected cropping to a defined metabolic output."
-      },
-      {
-        "date": "2026-11-29",
-        "source": "New Phytologist",
-        "url": "https://doi.org/10.1111/nph.71792",
-        "title": "Protein turnover, not protein amount, shows where rice spends carbon and nitrogen under high light",
-        "summary": "Pairing <sup>13</sup>C labelling with label free proteomics in rice leaves let the authors measure how fast proteins are replaced rather than how much of each is present. About 98% of leaf proteins held steady in abundance under high light, yet more than 30% showed faster turnover, concentrated in primary carbon and nitrogen metabolism. Turnover rates correlated with modelled increases in metabolic flux, and catalytic cycles until replacement supported flux intensity as the main driver. The result argues that abundance based proteomics misses most of what high light does to a leaf."
-      },
-      {
-        "date": "2026-12-01",
-        "source": "Plant Physiology",
-        "url": "https://doi.org/10.1093/plphys/kiag863",
-        "title": "Catechin builds a sticky film on rice roots that holds ammonium in place",
-        "summary": "In hydroponics, catechin drove formation of an ammonium enriched film on rice roots, made mostly of oxidised and polymerised catechin derivatives, which the authors call a rhizosphere microzone expansion layer. Atomic force microscopy showed rougher, granular root surfaces, fluorescein labelled ammonium imaging showed a 1.2-fold rise in surface fluorescence, and elution assays confirmed more exchangeable ammonium held at the root. The mechanism is physicochemical, through added negative charge density and functional groups, rather than microbial. Everything here is hydroponic, so field nitrogen use efficiency gains are not demonstrated."
-      },
-      {
-        "date": "2026-12-01",
-        "source": "Plant Physiology",
-        "url": "https://doi.org/10.1093/plphys/kiag885",
-        "title": "A wild tomato's pest resistance traced to 31 terpene synthases working tissue by tissue",
-        "summary": "Volatile profiling across eight tissues of <i>Solanum pennellii</i>, a wild relative resistant to several arthropod pests, found 21 terpenes, 14 monoterpenes and 7 sesquiterpenes, distributed in a strongly organ dependent way. Co-expression analysis showed modular, tissue biased expression of the MEP and MVA pathways and prenyl diphosphate supply, and genome annotation identified 31 high confidence terpene synthases, of which 15 were characterised biochemically. Silencing <i>SpeCPT1</i> supported a role for neryl diphosphate supply in leaf monoterpene accumulation. The resistance link is correlative at this stage rather than tested by pest bioassay of individual genes."
-      }
-    ],
-    "biotech": [
-      {
-        "date": "2026-11-30",
-        "source": "Molecular Plant-Microbe Interactions",
-        "url": "https://doi.org/10.1094/MPMI-10-26-0110-TA",
-        "title": "CRISPR-Cas3 deletes up to 293 kb of a rhizobium genome, and can throw out the symbiosis plasmid",
-        "summary": "Rhizobial genomes carry symbiotic islands and large replicons that conventional editing struggles with, so the authors ported an all-in-one CRISPR-Cas3 system from <i>Pseudomonas aeruginosa</i> into <i>Sinorhizobium meliloti</i> by swapping its replication elements. Deletions ran from a few hundred base pairs to about 293 kb, and coupling Cas3 with double homology directed repair gave precisely sized deletions of up to 80 kb. Incompatible Cas3 plasmids with different resistance markers allowed iterative rounds without curing in between, and targeting the pSymA <i>repA</i> region eliminated the symbiotic megaplasmid outright."
-      },
-      {
-        "date": "2026-12-01",
-        "source": "Theoretical and Applied Genetics",
-        "url": "https://doi.org/10.1007/s00122-026-05438-9",
-        "title": "Knocking out all three copies of one wheat kinase shows the effect is a matter of dose",
-        "summary": "CRISPR/Cas9 in spring wheat 'Fielder' produced single, double and triple null mutants of the three <i>TaMAPK1</i> homoeologs, screened by Hi-TOM deep sequencing plus allele specific PCR and dCAPS assays developed for the purpose. Across multiple seasons and both normal and delayed sowing, all three homoeologs acted as negative regulators of growth and yield related traits in a dosage dependent way, with <i>TaMAPK1-6B</i> the strongest. Cytology showed the kinases suppress cell elongation and expansion in culms, and both proliferation and expansion in the outer pericarp epidermis. Yield gains themselves are described as trait improvements rather than quantified plot yields here."
-      },
-      {
-        "date": "2026-12-01",
-        "source": "The Plant Journal",
-        "url": "https://doi.org/10.1111/tpj.71270",
-        "title": "A Cas13a test reads viroids straight out of plant RNA, with no amplification step",
-        "summary": "Most CRISPR diagnostics still amplify the target first, and Cas13a systems usually need an extra in vitro transcription step, which keeps them in the laboratory. Using potato spindle tuber viroid as the model, the authors optimised guide RNA design, identified inhibition of the readout by plant total RNA and built simplified viroid RNA enrichment to get direct amplification free detection in plant samples. The platform ran in both a species specific and a broad pospiviroid mode and extended to avocado sunblotch viroid, in a different viroid family. Sensitivity comparisons against RT-PCR in field samples are not the focus, so this is a feasibility demonstration."
-      },
-      {
-        "date": "2026-11-30",
-        "source": "Plant Communications",
-        "url": "https://doi.org/10.1016/j.xplc.2026.102206",
-        "title": "A soybean transposon atlas from 53 genomes, and one transposon fragment that boosts a promoter",
-        "summary": "A pan-genome transposable element library built from 53 high quality <i>Glycine</i> genomes identified 18,797 families and extensive insertion and absence polymorphisms, with no sign of genome wide transposon bursts or large shifts in abundance during soybean evolution. Polymorphisms sat in both intergenic and gene associated regions, and a subset tracked with expression differences in embryo development and energy metabolism genes, some coinciding with changes in chromatin accessibility and DNA methylation. At the Rubisco activase locus <i>GmRCA</i>, a transposon derived sequence raised promoter activity and was then used to make glyphosate tolerant transgenic soybean lines."
-      },
-      {
-        "date": "2026-11-30",
-        "source": "Plant Disease",
-        "url": "https://doi.org/10.1094/PDIS-07-26-1329-RE",
-        "title": "An insect antimicrobial peptide, moved into wheat, holds off fusarium crown rot",
-        "summary": "Cecropin B stood out from six antimicrobial peptides for activity against <i>Fusarium pseudograminearum</i>, and wheat lines overexpressing it resisted fusarium crown rot at both seedling and adult stages. Combining RNA sequencing, a genome wide association study and virus induced gene silencing turned up a kinase family protein, <i>TaPK</i>, associated with resistance, and complementation and pull-down assays showed the peptide promotes <i>TaPK</i> accumulation in planta. Haplotype analysis found <i>TaPK-Hap4</i> more resistant among Chinese cultivars, which gives breeders a native target alongside the transgene. The peptide also worked against sharp eyespot."
-      },
-      {
-        "date": "2026-11-30",
-        "source": "Theoretical and Applied Genetics",
-        "url": "https://doi.org/10.1007/s00122-026-05450-z",
-        "title": "A wild cucumber segment shortens fruit reliably in five different cultivated backgrounds",
-        "summary": "Fruit length sets cucumber market class, and the wild progenitor <i>Cucumis sativus</i> var. <i>hardwickii</i> makes very short fruit. Population genomics around the known QTL fl6.1_2016 narrowed the signal to a 39.162 kb linkage disequilibrium block holding six genes, with <i>CsGy6G014610</i>, a RALF-like peptide gene, prioritised as a hypothetical candidate on sequence variation and expression. A promoter variant found only in the sampled <i>hardwickii</i> accessions was used as a tracking marker, and introgressing the donor segment into five diverse cultivated backgrounds cut fruit length significantly in all of them. The causal gene remains unproven."
-      },
-      {
-        "date": "2026-11-30",
-        "source": "Advanced Science",
-        "url": "https://doi.org/10.1002/advs.79033",
-        "title": "A deep learning screen picks an antifungal peptide, and it cuts rice lesions by 88%",
-        "summary": "A multimodal model combining protein language model embeddings, physicochemical properties and structural features was paired with peptidomics of <i>Bacillus siamensis</i> snpv-z6 to find SD37, an antifungal peptide against <i>Rhizoctonia solani</i> with an EC<sub>50</sub> of 18.2 micromolar. Mechanistic work showed membrane damage plus disruption of glycerophospholipid metabolism and the TCA cycle, and in vitro assays had SD37 binding and inhibiting a choline-phosphate transferase and a citrate synthase from the fungus at submicromolar IC<sub>50</sub> values. In rice it cut lesion area by 88.1% and lesion length by 78.1%, but under controlled conditions rather than in the field."
-      },
-      {
-        "date": "2026-12-01",
-        "source": "G3: Genes, Genomes, Genetics",
-        "url": "https://doi.org/10.1093/g3journal/jkag328",
-        "title": "Time-resolved phenotypes from wild barley sharpen genomic prediction of height and vigour",
-        "summary": "A genome wide association study of 121 time-resolved traits across 257 accessions of the Barley 1K collection, drawn from wild <i>Hordeum vulgare</i> subsp. <i>spontaneum</i>, found three broad effect markers each associated with at least 30 traits, consistent with strongly pleiotropic loci. Association patterns shifted over developmental time, with morphological traits the most consistent across the season. Using the multi-trait markers as extra covariates improved four established genomic prediction methods for plant height and NDVI score, and adding hyperspectral reflectance as secondary traits improved them further. The gains are within this wild panel, not yet in elite barley breeding material."
-      },
-      {
-        "date": "2026-12-02",
-        "source": "Molecular Plant",
-        "url": "https://doi.org/10.1016/j.molp.2026.11.015",
-        "title": "Oat2035: the genomics caught up, so the argument moves to breeding targets",
-        "summary": "Oat lost ground after the 1940s to mechanisation and higher margin crops, and global yields have stagnated in many regions on a mix of biological constraints, climate and thin research investment. This roadmap argues the past decade has moved oat from a genomically neglected crop to one with reference genomes, pangenomes and functional genomic resources, and sets out where functional genomics, targeted germplasm exploration and breeding technology should now be pointed. The framing matters for the Prairies, where oat is a real rotation crop. It is a perspective piece, so the goals it proposes are an agenda rather than results."
-      },
-      {
-        "date": "2026-10-30",
-        "source": "Nature Communications",
-        "url": "https://doi.org/10.1038/s41467-026-79035-1",
-        "title": "A display method plus protein language models retunes a compact Cas9 toward awkward PAMs",
-        "summary": "Protospacer adjacent motif requirements still limit where compact Cas9 nucleases can be placed, and the NNAN family has stayed difficult. The authors used Sequence Display to generate large multiplexed sequence-activity datasets for <i>Staphylococcus lugdunensis</i> Cas9 across NNAA, NNAT, NNAC and NNAG, then combined those with protein language models to map activity landscapes and pick variants with broader NNAN activity. The variants improved base editing at endogenous NNAN constrained sites, demonstrated in cultured mammalian cells rather than plants, so plant utility is inferred from the chassis rather than shown. It entered the record in this window after publishing online on 30 October."
-      }
-    ],
-    "ag": [
-      {
-        "date": "2026-11-30",
-        "source": "Plant Cell Reports",
-        "url": "https://doi.org/10.1007/s00299-026-04052-9",
-        "title": "A drought tolerance haplotype moved into a popular chickpea has been gazetted as a variety",
-        "summary": "Marker assisted selection on a superior haplotype of the ABC transporter gene <i>CaABCC3</i> put it into the popular desi chickpea JG 16, and the resulting line NC 7 raised yield and productivity under drought across multi-environment field trials. The line also resisted Fusarium wilt and showed moderate tolerance to other biotic stresses, with physiology pointing to glutathione mediated reactive oxygen species scavenging, higher abscisic acid and glutathione, and steadier stomatal regulation. NC 7 has been approved and Gazette-notified as ADVIKA for cultivation in the Central Zone of India, which makes this one of the few haplotype breeding stories to reach release. Trial yield percentages are not given in the abstract."
-      },
-      {
-        "date": "2026-11-30",
-        "source": "Environmental Pollution",
-        "url": "https://doi.org/10.1016/j.envpol.2026.129657",
-        "title": "Ground-level ozone cost China 199 million tonnes of grain in one season",
-        "summary": "Combining WRF-CMAQ ozone simulations with crop specific phenology and exposure-response relationships, the authors put 2023 growing season ozone losses for rice, wheat and maize at 199 million tonnes, 95% uncertainty interval 173.3 to 226.2, a production weighted relative yield loss of 25.7% and USD 79.39 billion in producer value at 2023 FAO prices. Losses concentrated in major grain provinces and were dominated by wheat. Deep nitrogen oxide cuts did most of the work in the mitigation scenarios, with volatile organic compound co-control adding pathway dependent benefits. These are modelled figures resting on exposure-response functions, not measured plot yields."
-      },
-      {
-        "date": "2026-11-29",
-        "source": "Ecology and Evolution",
-        "url": "https://doi.org/10.1002/ece3.74652",
-        "title": "Prairie strips lifted predatory beetle richness 70%, and some of it spilled into the crop",
-        "summary": "Paired corn and soybean fields with and without reconstructed native prairie strips were sampled for predatory ground beetles inside strips, in adjacent cropland at increasing distance, and in control fields. Strips raised species richness by 70%, supported 22 species absent from control fields, raised activity-density at seasonal peaks and restructured communities along vegetation lines, with prairie specialists tied to native forbs and flexible taxa to grasses and exotic weeds. Late season richness and activity rose in adjacent cropland, and diversity was higher within 15 m of strip edges, suggesting spillover. Benefits held across landscapes from 8% to 69% non-crop habitat."
-      },
-      {
-        "date": "2026-11-29",
-        "source": "Pest Management Science",
-        "url": "https://doi.org/10.1002/ps.71526",
-        "title": "Two-toxin Bt corn still killed corn earworm strains resistant to either toxin",
-        "summary": "Laboratory selected <i>Helicoverpa zea</i> strains resistant to Cry1Ac, to Vip3Aa, or to both were tested on corn producing Cry1Ab plus Vip3Aa. Survival from neonate to adult was 0.8% for the doubly resistant strain and 0% for strains resistant to one toxin, which the authors read as complete redundant killing. On non-Bt ears the resistant strains survived less well than the susceptible comparison strain, consistent with a fitness cost, and development time lengthened for one strain while pupal weight was unaffected. Vip3Aa binding to midgut membrane vesicles was not reduced in the resistant strain tested, so that resistance is not binding based."
-      },
-      {
-        "date": "2026-11-30",
-        "source": "Plant Disease",
-        "url": "https://doi.org/10.1094/PDIS-08-26-1587-RE",
-        "title": "159 Hebei wheat lines screened: stripe rust resistance is slipping and powdery mildew cover is thin",
-        "summary": "Multi-environment, multi-race inoculations of 110 commercial cultivars and 49 advanced breeding lines, paired with target sequencing of 21 known resistance loci, found seedling resistance to <i>Puccinia striiformis</i> races CYR31, CYR32 and CYR33 at 77.36 to 92.45% but only 46.54% against the now dominant race CYR34, declining further in the newest breeding lines. Resistance to four powdery mildew isolates ran 14.47 to 27.67%, and no entry carried <i>Pm2a</i>, <i>Pm21</i> or <i>PmV</i>, which the authors call a critically narrow background. Adult plant resistance to leaf rust was present in 46.98% of entries."
-      },
-      {
-        "date": "2026-11-30",
-        "source": "Plant Disease",
-        "url": "https://doi.org/10.1094/PDIS-07-26-1350-RE",
-        "title": "A powdery mildew resistance locus from a wild goatgrass maps to wheat chromosome 2B",
-        "summary": "Bulked segregant RNA sequencing on a population segregating for resistance from WL711-IL297, derived from a WL711 by <i>Aegilops triuncialis</i> cross, found variants with large bulk frequency differences and converted high confidence SNPs into gel based assays. Linkage and QTL analysis gave a single major effect locus, tentatively named <i>PmAt</i>, on chromosome 2B between markers 8.2 and 10.6 cM apart, about 0.88 Mb in the Chinese Spring reference. The authors are explicit that this is a reference genome distance between the two most associated markers and not a fine-mapped interval, so the locus still needs narrowing before marker deployment."
-      },
-      {
-        "date": "2026-11-30",
-        "source": "Plant Disease",
-        "url": "https://doi.org/10.1094/PDIS-04-26-0853-RE",
-        "title": "Six <i>Fusarium</i> species cause maize ear rot in Mexico's Bajío, and all of them are pathogenic",
-        "summary": "Surveys of 14 commercial maize fields over the 2023 and 2024 seasons, with isolates identified by morphology and multilocus phylogeny on TEF-1&alpha; and RPB2, found <i>Fusarium verticillioides</i>, <i>F. subglutinans</i>, <i>F. temperatum</i>, <i>F. andiyazi</i>, <i>F. sudanense</i> and <i>F. boothii</i>. Field inoculation in 2025 confirmed all six as pathogens. Grain from 11 naturally contaminated sites showed significant spatial variation in fumonisins, deoxynivalenol and zearalenone, differing among climatic categories during the reproductive stages at P of 0.01 or less, and inoculated strains differed in total mycotoxin produced."
-      },
-      {
-        "date": "2026-12-01",
-        "source": "Pest Management Science",
-        "url": "https://doi.org/10.1002/ps.71525",
-        "title": "A three-way soil fumigant mixture cut emissions 13 to 32% and still controlled pests",
-        "summary": "Column experiments across three contrasting soils tracked dissipation, vertical distribution, atmospheric emission and mass balance of a dimethyl disulfide, metam sodium and chloropicrin mixture. Soil organic matter strongly set chloropicrin persistence, with dissipation half-lives of 0.34 days in low organic matter silt loam and 4.28 days in high organic matter loam, and a surface area corrected partitioning approach lifted dimethyl disulfide mass recovery in fine textured soil from 42.7% to 71.52%, pointing to mineral phase sequestration as a real retention sink. Methyl isothiocyanate yield varied with pH dependent conversion, and the mixture cut cumulative emissions by 12.7 to 32% against the single agents while holding control efficacy."
-      },
-      {
-        "date": "2026-12-01",
-        "source": "Environmental Science &amp; Technology",
-        "url": "https://doi.org/10.1021/acs.est.6c09462",
-        "title": "In Prairie Pothole wetlands, methane production says little about what reaches the air",
-        "summary": "Six hydrologically and geochemically distinct wetlands in the Prairie Pothole Region of North America were studied by combining genome-resolved metatranscriptomics with porewater geochemistry, dissolved methane profiles and chamber flux measurements. Porewater methane rose later in the season under more reducing conditions, and wetlands expressing more denitrification and sulfate reduction genes showed less methanogenesis and lower porewater methane, while sites with high porewater methane expressed all three methanogenic pathways. Methanogenic activity did not predict surface flux, which puts the emphasis on transport and oxidation rather than production when estimating emissions from these landscapes."
-      },
-      {
-        "date": "2026-12-01",
-        "source": "Journal of Agricultural and Food Chemistry",
-        "url": "https://doi.org/10.1021/acs.jafc.6c10674",
-        "title": "A new PPO herbicide lead gave full control of two broadleaf weeds at 2.34 g/ha, and hurt the crop too",
-        "summary": "Side chain optimisation of the lead compound FM-604 produced 41 pyridine containing pyrimidinedione derivatives across four series, tested against protoporphyrinogen IX oxidase, a validated herbicide target. In greenhouse post-emergence assays at 28 days, compound A1 at 2.34 g a.i. per hectare gave 100% visual control of <i>Zinnia elegans</i> and <i>Abutilon theophrasti</i> and 95% of <i>Setaria pumila</i> and <i>Echinochloa crus-galli</i>, with at least 70% control in 11 of 14 weed-stage entries in a wider 10-day assay. Crop injury ratings at the same rate were 40 for maize and 50 for wheat, so the authors position A1 as a non-selective lead. Docking estimates did not reproduce the measured inhibition ranking, and all results are greenhouse."
-      }
-    ]
-  },
-  "methods": "Coverage window: 30 November to 2 December 2026, America/Regina. The previous issue was 2026-11-30, and no issue ran on 1 December, so the window was set to run from the close of that issue through today rather than a strict 24 hours, which is why two items whose PubMed entry date falls inside the window carry earlier electronic publication dates: the SlugCas9 Sequence Display paper (30 October) and the <i>ROS1</i> immune memory paper (31 October). Items were found through PubMed searches filtered on entry date across plant science, biotechnology, genomics, pathology, entomology, weed science, soil and general science journals, and every DOI, journal and date was checked against the PubMed record. doi.org, pubmed.ncbi.nlm.nih.gov and publisher sites do not resolve from this session's network, so source pages could not be opened and dates rest on PubMed metadata returned through the PubMed interface. Dates shown are electronic publication dates where PubMed gives one; where a journal records only a month, the entry date inside this window is shown instead, which applies to the <i>Plant Journal</i> Cas13a viroid item and the <i>Environmental Science &amp; Technology</i> Prairie Pothole item. Flags: <i>Arabidopsis</i>-only results are the SnRK2 to HSFA6b drought module, the AGC1 root hair kinases and the <i>ROS1</i> immune memory study; results resting on overexpression, heterologous or transient expression rather than native alleles are the Cecropin B wheat lines, the transposon-derived promoter in glyphosate tolerant soybean and the <i>BBX17</i> tomato lines; controlled environment, greenhouse, hydroponic or column only results are the catechin ammonium layer in rice, the SD37 antifungal peptide, the PPO herbicide leads and the fumigant mixture mass balance; the Chinese ozone loss figures are modelled from exposure-response functions rather than measured. The chickpea item reports a variety approved and Gazette-notified in India as ADVIKA, which is a regulatory record rather than a company claim, and no commercial product claims are carried in this issue. Items from the 21 to 30 November issues were not repeated, including the <i>Torreya</i> sciadonic acid stacking, the <i>TaNF-YC4</i> and <i>TaHSFC3B</i> wheat drought module, the cucumber waterlogging adventitious root work, the wheat <i>TaMKK6</i> pre-harvest sprouting cascade and the squash rind colour <i>APRR2</i> study, whose close companion on carotenoid epistasis in squash was set aside for that reason. No agricultural trade, regulatory or Prairie news could be dated inside the window: searches for gene editing approvals and for Saskatchewan and Prairie crop news returned only older or undated pages, the Saskatchewan crop report series closed for the season on 5 November, and the Statistics Canada November 2026 principal field crops release had not appeared, so today's briefing is journal-only."
+    "title": "Root microbes make a molecule that carries rice through salt stress, and the plant picks the strain",
+    "summary": "A microbiome genome wide association study across salt tolerant and salt sensitive rice cultivars linked host genomic regions to particular root bacteria, and pinned recruitment of <i>Pannonibacter phragmitetus</i> P5 on the rice gene <i>OsLEA12</i> acting through root secreted abscisic acid. The strain produces pannoniphragmitoside A, which improves salt tolerance by tuning <i>OsHKT1;4</i> mediated sodium and potassium homeostasis. The work shows plants actively assembling a functional microbiome under stress rather than passively hosting one, but the demonstration is mechanistic and does not yet include field yield data."
+   },
+   {
+    "date": "2026-11-30",
+    "source": "The Plant Cell",
+    "url": "https://doi.org/10.1093/plcell/koag370",
+    "title": "Jasmonate sets rice panicle branching by holding a cytokinin breakdown gene down",
+    "summary": "Jasmonate deficient and jasmonate insensitive rice mutants made more secondary branches and spikelets while lines expressing <i>OsCOI1A</i> made fewer, and jasmonate levels were lower in inflorescence and branch meristems than in spikelet meristems. At low jasmonate the repressor <i>OsJAZ1</i> accumulates, binds the zinc finger factor <i>DST</i> and blocks its activation of the cytokinin oxidase gene <i>OsCKX2</i>, which changes cytokinin supply to the meristem. Jasmonate signalling also shifted cytokinin profiles and flower number in <i>Arabidopsis</i>, so the pathway looks conserved. No yield figures from field plots are reported."
+   },
+   {
+    "date": "2026-12-01",
+    "source": "Plant Communications",
+    "url": "https://doi.org/10.1016/j.xplc.2026.102205",
+    "title": "A maize kinase pair activates each other, then hands the signal to a MAPK cascade for smut resistance",
+    "summary": "The cell wall associated kinase <i>ZmWAK</i> forms homo-oligomers through its extracellular and transmembrane domains and recruits the receptor like cytoplasmic kinase <i>ZmPLK1</i>, an interaction that strengthens sharply on infection by the head smut fungus <i>Sporisorium reilianum</i>. Each phosphorylates the other, <i>ZmWAK</i> on tyrosine residues of <i>ZmPLK1</i> and <i>ZmPLK1</i> at Thr404 of <i>ZmWAK</i>, giving a reciprocal loop that amplifies the signal into <i>ZmMAP3K14</i> and then <i>ZmMPK3</i> and <i>ZmMPK6</i>. Genetic tests showed every step is needed for resistance, which turns a known resistance gene into a defined signalling chain for engineering."
+   },
+   {
+    "date": "2026-11-29",
+    "source": "New Phytologist",
+    "url": "https://doi.org/10.1111/nph.71790",
+    "title": "The drought hormone's kinases work by stabilising a heat shock factor",
+    "summary": "<i>HSFA6b</i>, an <i>Arabidopsis</i> heat shock transcription factor induced by abscisic acid and drought, is a direct substrate of the abscisic acid activated kinases SnRK2.2 and SnRK2.3, which phosphorylate it at Ser154. That mark raises protein stability, pushes the factor into the nucleus and increases its transcriptional activity, switching on downstream genes including <i>DREB2A</i> and <i>APX2</i>. A phospho-mimetic version partly rescued the drought sensitivity of <i>snrk2.2/2.3</i> mutants, which closes the loop from hormone to heat shock factor. The work is <i>Arabidopsis</i>-only, so crop behaviour is untested."
+   },
+   {
+    "date": "2026-12-01",
+    "source": "Current Biology",
+    "url": "https://doi.org/10.1016/j.cub.2026.11.007",
+    "title": "Root hairs feel their way around obstacles using two kinases at the tip",
+    "summary": "The <i>Arabidopsis</i> kinases <i>AGC1.6</i> and <i>AGC1.7</i> control how much root hairs wander as they grow, with loss of function reducing meandering most strongly under raised mechanical impedance and overexpression increasing it. <i>AGC1.7</i> sat in a subapical patch of plasma membrane behind the growing tip and moved to the point of obstacle contact, or to the concave side of a bending hair, before the hair turned. Both kinases bound phosphatidylinositol 4-phosphate and phosphatidic acid, and optogenetic inactivation of <i>AGC1.7</i> redirected growth outright. This is <i>Arabidopsis</i>-only work in controlled media."
+   },
+   {
+    "date": "2026-10-31",
+    "source": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-026-78905-y",
+    "title": "Immune memory and its erasure leave opposite epigenetic marks on arms and pericentromeres",
+    "summary": "Switching on the DNA demethylase <i>ROS1</i> with a chemical inducer gave <i>Arabidopsis</i> immune memory against biotrophic pathogens that lasted at least a week. Establishing that memory came with less small RNA and less DNA methylation along chromosome arms, including at promoters of salicylic acid dependent immunity and DNA damage repair genes, and all of it reversed as the memory was erased. Transposon rich pericentromeres did the opposite and held high small RNA and methylation, consistent with a <i>CLASSY3</i> associated redistribution of RNA directed DNA methylation. The study is <i>Arabidopsis</i>-only and entered the record in this window although it published online on 31 October."
+   },
+   {
+    "date": "2026-11-29",
+    "source": "New Phytologist",
+    "url": "https://doi.org/10.1111/nph.71753",
+    "title": "Far-red light makes tomato tougher in the cold by routing sugar through one enzyme",
+    "summary": "Chilling and a low red to far-red ratio together raised both transcript and protein levels of the tomato factor <i>BBX17</i>, and <i>bbx17</i> mutants lost most of the difference in cold response between low and high ratios while overexpression lines were more chilling tolerant. <i>BBX17</i> binds fructose-1,6-bisphosphate aldolase 8, raising its activity and stability so that sucrose and fructose build up under chilling, and genetic tests put the aldolase downstream. <i>PIF4</i> sits above the module and binds the <i>BBX17</i> promoter directly, which ties light quality management in protected cropping to a defined metabolic output."
+   },
+   {
+    "date": "2026-11-29",
+    "source": "New Phytologist",
+    "url": "https://doi.org/10.1111/nph.71792",
+    "title": "Protein turnover, not protein amount, shows where rice spends carbon and nitrogen under high light",
+    "summary": "Pairing <sup>13</sup>C labelling with label free proteomics in rice leaves let the authors measure how fast proteins are replaced rather than how much of each is present. About 98% of leaf proteins held steady in abundance under high light, yet more than 30% showed faster turnover, concentrated in primary carbon and nitrogen metabolism. Turnover rates correlated with modelled increases in metabolic flux, and catalytic cycles until replacement supported flux intensity as the main driver. The result argues that abundance based proteomics misses most of what high light does to a leaf."
+   },
+   {
+    "date": "2026-12-01",
+    "source": "Plant Physiology",
+    "url": "https://doi.org/10.1093/plphys/kiag863",
+    "title": "Catechin builds a sticky film on rice roots that holds ammonium in place",
+    "summary": "In hydroponics, catechin drove formation of an ammonium enriched film on rice roots, made mostly of oxidised and polymerised catechin derivatives, which the authors call a rhizosphere microzone expansion layer. Atomic force microscopy showed rougher, granular root surfaces, fluorescein labelled ammonium imaging showed a 1.2-fold rise in surface fluorescence, and elution assays confirmed more exchangeable ammonium held at the root. The mechanism is physicochemical, through added negative charge density and functional groups, rather than microbial. Everything here is hydroponic, so field nitrogen use efficiency gains are not demonstrated."
+   },
+   {
+    "date": "2026-12-01",
+    "source": "Plant Physiology",
+    "url": "https://doi.org/10.1093/plphys/kiag885",
+    "title": "A wild tomato's pest resistance traced to 31 terpene synthases working tissue by tissue",
+    "summary": "Volatile profiling across eight tissues of <i>Solanum pennellii</i>, a wild relative resistant to several arthropod pests, found 21 terpenes, 14 monoterpenes and 7 sesquiterpenes, distributed in a strongly organ dependent way. Co-expression analysis showed modular, tissue biased expression of the MEP and MVA pathways and prenyl diphosphate supply, and genome annotation identified 31 high confidence terpene synthases, of which 15 were characterised biochemically. Silencing <i>SpeCPT1</i> supported a role for neryl diphosphate supply in leaf monoterpene accumulation. The resistance link is correlative at this stage rather than tested by pest bioassay of individual genes."
+   }
+  ],
+  "biotech": [
+   {
+    "date": "2026-11-30",
+    "source": "Molecular Plant-Microbe Interactions",
+    "url": "https://doi.org/10.1094/MPMI-10-26-0110-TA",
+    "title": "CRISPR-Cas3 deletes up to 293 kb of a rhizobium genome, and can throw out the symbiosis plasmid",
+    "summary": "Rhizobial genomes carry symbiotic islands and large replicons that conventional editing struggles with, so the authors ported an all-in-one CRISPR-Cas3 system from <i>Pseudomonas aeruginosa</i> into <i>Sinorhizobium meliloti</i> by swapping its replication elements. Deletions ran from a few hundred base pairs to about 293 kb, and coupling Cas3 with double homology directed repair gave precisely sized deletions of up to 80 kb. Incompatible Cas3 plasmids with different resistance markers allowed iterative rounds without curing in between, and targeting the pSymA <i>repA</i> region eliminated the symbiotic megaplasmid outright."
+   },
+   {
+    "date": "2026-12-01",
+    "source": "Theoretical and Applied Genetics",
+    "url": "https://doi.org/10.1007/s00122-026-05438-9",
+    "title": "Knocking out all three copies of one wheat kinase shows the effect is a matter of dose",
+    "summary": "CRISPR/Cas9 in spring wheat 'Fielder' produced single, double and triple null mutants of the three <i>TaMAPK1</i> homoeologs, screened by Hi-TOM deep sequencing plus allele specific PCR and dCAPS assays developed for the purpose. Across multiple seasons and both normal and delayed sowing, all three homoeologs acted as negative regulators of growth and yield related traits in a dosage dependent way, with <i>TaMAPK1-6B</i> the strongest. Cytology showed the kinases suppress cell elongation and expansion in culms, and both proliferation and expansion in the outer pericarp epidermis. Yield gains themselves are described as trait improvements rather than quantified plot yields here."
+   },
+   {
+    "date": "2026-12-01",
+    "source": "The Plant Journal",
+    "url": "https://doi.org/10.1111/tpj.71270",
+    "title": "A Cas13a test reads viroids straight out of plant RNA, with no amplification step",
+    "summary": "Most CRISPR diagnostics still amplify the target first, and Cas13a systems usually need an extra in vitro transcription step, which keeps them in the laboratory. Using potato spindle tuber viroid as the model, the authors optimised guide RNA design, identified inhibition of the readout by plant total RNA and built simplified viroid RNA enrichment to get direct amplification free detection in plant samples. The platform ran in both a species specific and a broad pospiviroid mode and extended to avocado sunblotch viroid, in a different viroid family. Sensitivity comparisons against RT-PCR in field samples are not the focus, so this is a feasibility demonstration."
+   },
+   {
+    "date": "2026-11-30",
+    "source": "Plant Communications",
+    "url": "https://doi.org/10.1016/j.xplc.2026.102206",
+    "title": "A soybean transposon atlas from 53 genomes, and one transposon fragment that boosts a promoter",
+    "summary": "A pan-genome transposable element library built from 53 high quality <i>Glycine</i> genomes identified 18,797 families and extensive insertion and absence polymorphisms, with no sign of genome wide transposon bursts or large shifts in abundance during soybean evolution. Polymorphisms sat in both intergenic and gene associated regions, and a subset tracked with expression differences in embryo development and energy metabolism genes, some coinciding with changes in chromatin accessibility and DNA methylation. At the Rubisco activase locus <i>GmRCA</i>, a transposon derived sequence raised promoter activity and was then used to make glyphosate tolerant transgenic soybean lines."
+   },
+   {
+    "date": "2026-11-30",
+    "source": "Plant Disease",
+    "url": "https://doi.org/10.1094/PDIS-07-26-1329-RE",
+    "title": "An insect antimicrobial peptide, moved into wheat, holds off fusarium crown rot",
+    "summary": "Cecropin B stood out from six antimicrobial peptides for activity against <i>Fusarium pseudograminearum</i>, and wheat lines overexpressing it resisted fusarium crown rot at both seedling and adult stages. Combining RNA sequencing, a genome wide association study and virus induced gene silencing turned up a kinase family protein, <i>TaPK</i>, associated with resistance, and complementation and pull-down assays showed the peptide promotes <i>TaPK</i> accumulation in planta. Haplotype analysis found <i>TaPK-Hap4</i> more resistant among Chinese cultivars, which gives breeders a native target alongside the transgene. The peptide also worked against sharp eyespot."
+   },
+   {
+    "date": "2026-11-30",
+    "source": "Theoretical and Applied Genetics",
+    "url": "https://doi.org/10.1007/s00122-026-05450-z",
+    "title": "A wild cucumber segment shortens fruit reliably in five different cultivated backgrounds",
+    "summary": "Fruit length sets cucumber market class, and the wild progenitor <i>Cucumis sativus</i> var. <i>hardwickii</i> makes very short fruit. Population genomics around the known QTL fl6.1_2016 narrowed the signal to a 39.162 kb linkage disequilibrium block holding six genes, with <i>CsGy6G014610</i>, a RALF-like peptide gene, prioritised as a hypothetical candidate on sequence variation and expression. A promoter variant found only in the sampled <i>hardwickii</i> accessions was used as a tracking marker, and introgressing the donor segment into five diverse cultivated backgrounds cut fruit length significantly in all of them. The causal gene remains unproven."
+   },
+   {
+    "date": "2026-11-30",
+    "source": "Advanced Science",
+    "url": "https://doi.org/10.1002/advs.79033",
+    "title": "A deep learning screen picks an antifungal peptide, and it cuts rice lesions by 88%",
+    "summary": "A multimodal model combining protein language model embeddings, physicochemical properties and structural features was paired with peptidomics of <i>Bacillus siamensis</i> snpv-z6 to find SD37, an antifungal peptide against <i>Rhizoctonia solani</i> with an EC<sub>50</sub> of 18.2 micromolar. Mechanistic work showed membrane damage plus disruption of glycerophospholipid metabolism and the TCA cycle, and in vitro assays had SD37 binding and inhibiting a choline-phosphate transferase and a citrate synthase from the fungus at submicromolar IC<sub>50</sub> values. In rice it cut lesion area by 88.1% and lesion length by 78.1%, but under controlled conditions rather than in the field."
+   },
+   {
+    "date": "2026-12-01",
+    "source": "G3: Genes, Genomes, Genetics",
+    "url": "https://doi.org/10.1093/g3journal/jkag328",
+    "title": "Time-resolved phenotypes from wild barley sharpen genomic prediction of height and vigour",
+    "summary": "A genome wide association study of 121 time-resolved traits across 257 accessions of the Barley 1K collection, drawn from wild <i>Hordeum vulgare</i> subsp. <i>spontaneum</i>, found three broad effect markers each associated with at least 30 traits, consistent with strongly pleiotropic loci. Association patterns shifted over developmental time, with morphological traits the most consistent across the season. Using the multi-trait markers as extra covariates improved four established genomic prediction methods for plant height and NDVI score, and adding hyperspectral reflectance as secondary traits improved them further. The gains are within this wild panel, not yet in elite barley breeding material."
+   },
+   {
+    "date": "2026-12-02",
+    "source": "Molecular Plant",
+    "url": "https://doi.org/10.1016/j.molp.2026.11.015",
+    "title": "Oat2035: the genomics caught up, so the argument moves to breeding targets",
+    "summary": "Oat lost ground after the 1940s to mechanisation and higher margin crops, and global yields have stagnated in many regions on a mix of biological constraints, climate and thin research investment. This roadmap argues the past decade has moved oat from a genomically neglected crop to one with reference genomes, pangenomes and functional genomic resources, and sets out where functional genomics, targeted germplasm exploration and breeding technology should now be pointed. The framing matters for the Prairies, where oat is a real rotation crop. It is a perspective piece, so the goals it proposes are an agenda rather than results."
+   },
+   {
+    "date": "2026-10-30",
+    "source": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-026-79035-1",
+    "title": "A display method plus protein language models retunes a compact Cas9 toward awkward PAMs",
+    "summary": "Protospacer adjacent motif requirements still limit where compact Cas9 nucleases can be placed, and the NNAN family has stayed difficult. The authors used Sequence Display to generate large multiplexed sequence-activity datasets for <i>Staphylococcus lugdunensis</i> Cas9 across NNAA, NNAT, NNAC and NNAG, then combined those with protein language models to map activity landscapes and pick variants with broader NNAN activity. The variants improved base editing at endogenous NNAN constrained sites, demonstrated in cultured mammalian cells rather than plants, so plant utility is inferred from the chassis rather than shown. It entered the record in this window after publishing online on 30 October."
+   }
+  ],
+  "ag": [
+   {
+    "date": "2026-11-30",
+    "source": "Plant Cell Reports",
+    "url": "https://doi.org/10.1007/s00299-026-04052-9",
+    "title": "A drought tolerance haplotype moved into a popular chickpea has been gazetted as a variety",
+    "summary": "Marker assisted selection on a superior haplotype of the ABC transporter gene <i>CaABCC3</i> put it into the popular desi chickpea JG 16, and the resulting line NC 7 raised yield and productivity under drought across multi-environment field trials. The line also resisted Fusarium wilt and showed moderate tolerance to other biotic stresses, with physiology pointing to glutathione mediated reactive oxygen species scavenging, higher abscisic acid and glutathione, and steadier stomatal regulation. NC 7 has been approved and Gazette-notified as ADVIKA for cultivation in the Central Zone of India, which makes this one of the few haplotype breeding stories to reach release. Trial yield percentages are not given in the abstract."
+   },
+   {
+    "date": "2026-11-30",
+    "source": "Environmental Pollution",
+    "url": "https://doi.org/10.1016/j.envpol.2026.129657",
+    "title": "Ground-level ozone cost China 199 million tonnes of grain in one season",
+    "summary": "Combining WRF-CMAQ ozone simulations with crop specific phenology and exposure-response relationships, the authors put 2023 growing season ozone losses for rice, wheat and maize at 199 million tonnes, 95% uncertainty interval 173.3 to 226.2, a production weighted relative yield loss of 25.7% and USD 79.39 billion in producer value at 2023 FAO prices. Losses concentrated in major grain provinces and were dominated by wheat. Deep nitrogen oxide cuts did most of the work in the mitigation scenarios, with volatile organic compound co-control adding pathway dependent benefits. These are modelled figures resting on exposure-response functions, not measured plot yields."
+   },
+   {
+    "date": "2026-11-29",
+    "source": "Ecology and Evolution",
+    "url": "https://doi.org/10.1002/ece3.74652",
+    "title": "Prairie strips lifted predatory beetle richness 70%, and some of it spilled into the crop",
+    "summary": "Paired corn and soybean fields with and without reconstructed native prairie strips were sampled for predatory ground beetles inside strips, in adjacent cropland at increasing distance, and in control fields. Strips raised species richness by 70%, supported 22 species absent from control fields, raised activity-density at seasonal peaks and restructured communities along vegetation lines, with prairie specialists tied to native forbs and flexible taxa to grasses and exotic weeds. Late season richness and activity rose in adjacent cropland, and diversity was higher within 15 m of strip edges, suggesting spillover. Benefits held across landscapes from 8% to 69% non-crop habitat."
+   },
+   {
+    "date": "2026-11-29",
+    "source": "Pest Management Science",
+    "url": "https://doi.org/10.1002/ps.71526",
+    "title": "Two-toxin Bt corn still killed corn earworm strains resistant to either toxin",
+    "summary": "Laboratory selected <i>Helicoverpa zea</i> strains resistant to Cry1Ac, to Vip3Aa, or to both were tested on corn producing Cry1Ab plus Vip3Aa. Survival from neonate to adult was 0.8% for the doubly resistant strain and 0% for strains resistant to one toxin, which the authors read as complete redundant killing. On non-Bt ears the resistant strains survived less well than the susceptible comparison strain, consistent with a fitness cost, and development time lengthened for one strain while pupal weight was unaffected. Vip3Aa binding to midgut membrane vesicles was not reduced in the resistant strain tested, so that resistance is not binding based."
+   },
+   {
+    "date": "2026-11-30",
+    "source": "Plant Disease",
+    "url": "https://doi.org/10.1094/PDIS-08-26-1587-RE",
+    "title": "159 Hebei wheat lines screened: stripe rust resistance is slipping and powdery mildew cover is thin",
+    "summary": "Multi-environment, multi-race inoculations of 110 commercial cultivars and 49 advanced breeding lines, paired with target sequencing of 21 known resistance loci, found seedling resistance to <i>Puccinia striiformis</i> races CYR31, CYR32 and CYR33 at 77.36 to 92.45% but only 46.54% against the now dominant race CYR34, declining further in the newest breeding lines. Resistance to four powdery mildew isolates ran 14.47 to 27.67%, and no entry carried <i>Pm2a</i>, <i>Pm21</i> or <i>PmV</i>, which the authors call a critically narrow background. Adult plant resistance to leaf rust was present in 46.98% of entries."
+   },
+   {
+    "date": "2026-11-30",
+    "source": "Plant Disease",
+    "url": "https://doi.org/10.1094/PDIS-07-26-1350-RE",
+    "title": "A powdery mildew resistance locus from a wild goatgrass maps to wheat chromosome 2B",
+    "summary": "Bulked segregant RNA sequencing on a population segregating for resistance from WL711-IL297, derived from a WL711 by <i>Aegilops triuncialis</i> cross, found variants with large bulk frequency differences and converted high confidence SNPs into gel based assays. Linkage and QTL analysis gave a single major effect locus, tentatively named <i>PmAt</i>, on chromosome 2B between markers 8.2 and 10.6 cM apart, about 0.88 Mb in the Chinese Spring reference. The authors are explicit that this is a reference genome distance between the two most associated markers and not a fine-mapped interval, so the locus still needs narrowing before marker deployment."
+   },
+   {
+    "date": "2026-11-30",
+    "source": "Plant Disease",
+    "url": "https://doi.org/10.1094/PDIS-04-26-0853-RE",
+    "title": "Six <i>Fusarium</i> species cause maize ear rot in Mexico's Bajío, and all of them are pathogenic",
+    "summary": "Surveys of 14 commercial maize fields over the 2023 and 2024 seasons, with isolates identified by morphology and multilocus phylogeny on TEF-1&alpha; and RPB2, found <i>Fusarium verticillioides</i>, <i>F. subglutinans</i>, <i>F. temperatum</i>, <i>F. andiyazi</i>, <i>F. sudanense</i> and <i>F. boothii</i>. Field inoculation in 2025 confirmed all six as pathogens. Grain from 11 naturally contaminated sites showed significant spatial variation in fumonisins, deoxynivalenol and zearalenone, differing among climatic categories during the reproductive stages at P of 0.01 or less, and inoculated strains differed in total mycotoxin produced."
+   },
+   {
+    "date": "2026-12-01",
+    "source": "Pest Management Science",
+    "url": "https://doi.org/10.1002/ps.71525",
+    "title": "A three-way soil fumigant mixture cut emissions 13 to 32% and still controlled pests",
+    "summary": "Column experiments across three contrasting soils tracked dissipation, vertical distribution, atmospheric emission and mass balance of a dimethyl disulfide, metam sodium and chloropicrin mixture. Soil organic matter strongly set chloropicrin persistence, with dissipation half-lives of 0.34 days in low organic matter silt loam and 4.28 days in high organic matter loam, and a surface area corrected partitioning approach lifted dimethyl disulfide mass recovery in fine textured soil from 42.7% to 71.52%, pointing to mineral phase sequestration as a real retention sink. Methyl isothiocyanate yield varied with pH dependent conversion, and the mixture cut cumulative emissions by 12.7 to 32% against the single agents while holding control efficacy."
+   },
+   {
+    "date": "2026-12-01",
+    "source": "Environmental Science &amp; Technology",
+    "url": "https://doi.org/10.1021/acs.est.6c09462",
+    "title": "In Prairie Pothole wetlands, methane production says little about what reaches the air",
+    "summary": "Six hydrologically and geochemically distinct wetlands in the Prairie Pothole Region of North America were studied by combining genome-resolved metatranscriptomics with porewater geochemistry, dissolved methane profiles and chamber flux measurements. Porewater methane rose later in the season under more reducing conditions, and wetlands expressing more denitrification and sulfate reduction genes showed less methanogenesis and lower porewater methane, while sites with high porewater methane expressed all three methanogenic pathways. Methanogenic activity did not predict surface flux, which puts the emphasis on transport and oxidation rather than production when estimating emissions from these landscapes."
+   },
+   {
+    "date": "2026-12-01",
+    "source": "Journal of Agricultural and Food Chemistry",
+    "url": "https://doi.org/10.1021/acs.jafc.6c10674",
+    "title": "A new PPO herbicide lead gave full control of two broadleaf weeds at 2.34 g/ha, and hurt the crop too",
+    "summary": "Side chain optimisation of the lead compound FM-604 produced 41 pyridine containing pyrimidinedione derivatives across four series, tested against protoporphyrinogen IX oxidase, a validated herbicide target. In greenhouse post-emergence assays at 28 days, compound A1 at 2.34 g a.i. per hectare gave 100% visual control of <i>Zinnia elegans</i> and <i>Abutilon theophrasti</i> and 95% of <i>Setaria pumila</i> and <i>Echinochloa crus-galli</i>, with at least 70% control in 11 of 14 weed-stage entries in a wider 10-day assay. Crop injury ratings at the same rate were 40 for maize and 50 for wheat, so the authors position A1 as a non-selective lead. Docking estimates did not reproduce the measured inhibition ranking, and all results are greenhouse."
+   }
+  ]
+ }
 }

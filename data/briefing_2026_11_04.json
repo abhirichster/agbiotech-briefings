@@ -236,6 +236,5 @@
     "summary": "Looks for the genetics behind distinctness, uniformity and stability traits used for variety registration and plant breeders' rights, which normally rely on field scoring. Preprint, not peer reviewed."
    }
   ]
- },
- "methods": "Last issue was 2026-11-03 and the window is 2 to 4 November 2026. Web page fetching is blocked in this run (DNS not allowed) and general web search returned nothing in-window, so items come from PubMed (entry dates 2 to 4 November) and the bioRxiv API (posting dates 2 to 3 November), with dates read from those records. Source pages were not opened; only abstracts were read, and details beyond them are not claimed. Company and news items could not be verified, so the biotech and ag sections are research-only. Preprints and <i>Arabidopsis</i>-only results are flagged. Items from earlier briefings were skipped."
+ }
 }

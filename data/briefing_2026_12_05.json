@@ -1,241 +1,240 @@
 {
-  "date": "2026-12-05",
-  "lead": {
-    "title": "Barley gets every piece of synthetic apomixis, the first time it has been done in the wheat tribe",
-    "url": "https://doi.org/10.1038/s41477-026-02468-5",
-    "summary": "Synthetic apomixis, clonal seed that would let farmers save hybrid seed without losing hybrid vigour, has so far been built in rice but never in the Triticeae, the tribe that holds wheat, barley and rye. This <i>Nature Plants</i> study characterised five candidate meiosis genes in barley (<i>SPO11-1</i>, <i>REC8</i>, <i>OSD1</i>, <i>TDM1</i> and <i>TAM</i>) and showed that combining mutations in <i>SPO11-1</i>, <i>REC8</i> and <i>TAM</i> turns meiosis into mitosis (MiMe) to give unreduced clonal gametes, while expressing <i>BBM1</i> in the egg cell triggered parthenogenesis and produced haploid offspring. The two halves have been shown separately and the authors state plainly that whether combining them gives clonal seed in F<sub>1</sub> hybrids remains to be tested, so this is a complete toolkit rather than an apomictic barley, and the abstract gives no frequencies for clonal gamete formation or parthenogenesis.",
-    "notes": [
-      {
-        "label": "Plant science",
-        "text": "Reproduction and its timing ran through the plant section. Alongside the barley apomixis toolkit, a peptide receptor pathway (RALF33, FERONIA, PCRK2, KIR1) was shown to keep <i>Arabidopsis</i> stigmas from ageing too fast, a bHLH protein was found to set the night length threshold for the anti-florigen that keeps chrysanthemum from flowering in long days, and SUMOylation of LEC2 was tied to a chromatin demethylase that drives seed filling. A sequencing study of 78 Col-0 stocks is a reminder that the reference <i>Arabidopsis</i> line is in fact a family of lineages up to about 100 generations apart."
-      },
-      {
-        "label": "Biotech",
-        "text": "Promoter editing was the recurring tool. A 6 bp promoter InDel in the rice GAPDH gene <i>CIP1</i> underlies booting stage cold tolerance and editing it improved the cultivar Daohuaxiang, and editing the <i>LAZY3</i> promoter gave a graded series of rice tiller angles. Outside crops, a single desaturase knockout turned the microalga <i>Nannochloropsis</i> oil palm-like while keeping its omega-3s, and a CO<sub>2</sub> to acetate to yeast chain made a resveratrol-rich feed at 11.68 g/l."
-      },
-      {
-        "label": "Prairies",
-        "text": "Three items speak directly to northern Great Plains crops. A University of Manitoba GWAS of 307 spring canola lines found secondary seed dormancy, which keeps volunteer canola in the seedbank, has a heritability of 0.77 and four QTL; USDA-ARS cloned <i>AstNLR94</i> behind the oat crown rust gene <i>Pc94</i>, the first NLR resistance gene cloned in oat, with a breeder marker; and NDSU traced a barley lesion mimic to an O-fucosyltransferase. The Pampas soil mining study is a cautionary tale for any region running nutrient budgets in deficit."
-      }
-    ]
-  },
-  "sections": {
-    "plant": [
-      {
-        "date": "2026-12-04",
-        "source": "PNAS",
-        "url": "https://doi.org/10.1073/pnas.2628017123",
-        "title": "The reference <i>Arabidopsis</i> line Col-0 has split into lab lineages up to 100 generations apart",
-        "summary": "Genomes and methylomes of 78 Col-0 stocks from laboratories and stock centres worldwide revealed 1,415 SNPs and 169,677 epimutations across 75 lines after filtering, and the epimutation tree resolved closely related lineages better than the SNP tree. Most lines appear to have been propagated about one generation a year for decades, giving pairwise divergence of up to roughly 100 generations, with 170 nonsynonymous changes and more than 200 candidate epialleles, some linked to expression differences. The practical point is reproducibility: two labs' \"wild type\" Col-0 may not be the same plant."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Science Advances",
-        "url": "https://doi.org/10.1126/sciadv.aef3505",
-        "title": "A peptide and FERONIA keep stigmas young, which keeps the pollination window open",
-        "summary": "The receptor kinase FERONIA recognises the peptide RALF33 and triggers phosphorylation and degradation of the cytoplasmic kinase PCRK2, which slows senescence of the stigma papillae. PCRK2 otherwise phosphorylates and boosts the transcription factor KIR1, a known driver of stigma ageing, so the RALF33, FERONIA, PCRK2, KIR1 pathway sets how long a flower stays receptive. The work is in <i>Arabidopsis</i> only and the abstract gives no seed set figures."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Science Advances",
-        "url": "https://doi.org/10.1126/sciadv.aei2100",
-        "title": "Sagebrush roots mine phosphorus from bedrock with a different chemistry at depth",
-        "summary": "Geochemistry, exudate metabolomics and microbial profiling of the sagebrush rhizosphere showed a gradient of phosphorus availability from bedrock to soil that is enhanced beneath the shrubs. Deep roots in weathered saprolite exude more phenolics, including catechol coumarins that loosen iron bound phosphorus, along with organic acids that weather apatite, and they host more arbuscular mycorrhizal fungi; shallow roots exude more carbohydrates and rely on saprotroph driven organic phosphorus turnover. The study is observational in one shrub system, with mechanisms inferred from correlated chemistry and community data."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Plant Physiology",
-        "url": "https://doi.org/10.1093/plphys/kiag896",
-        "title": "A bHLH switch decides how long a night chrysanthemum needs before it will flower",
-        "summary": "In the short day plant <i>Chrysanthemum seticuspe</i>, the bHLH protein CsFBH1 binds an E-box in the promoter of the anti-florigen <i>CsAFT</i>, and the two genes are expressed together in leaf veins, with <i>CsFBH1</i> peaking in the dark before morning light induces <i>CsAFT</i>. Overexpressing <i>CsFBH1</i> raised photosensitivity and lengthened the dark period needed to avoid <i>CsAFT</i> induction, while knocking it down did the reverse. That makes <i>CsFBH1</i> a handle for breeding chrysanthemums with altered day length requirements; the work is in transgenic plants under controlled light."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "The Plant Cell",
-        "url": "https://doi.org/10.1093/plcell/koag379",
-        "title": "SUMO tags on LEC2 recruit a demethylase that opens chromatin for seed filling",
-        "summary": "The SUMO E3 ligase SIZ1 SUMOylates the seed master regulator LEC2, which stabilises it and strengthens its interaction with the histone demethylase JMJ30. JMJ30 then strips H3K27me3 and H3K9me3 from LEC2 target promoters to switch on fatty acid synthesis and storage protein genes, and losing either LEC2 SUMOylation or JMJ30 reduced seed reserves. The genetics place JMJ30 downstream of LEC2; all of the work is in <i>Arabidopsis</i>."
-      },
-      {
-        "date": "2026-12-05",
-        "source": "Plant Communications",
-        "url": "https://doi.org/10.1016/j.xplc.2026.102213",
-        "title": "A growth peptide receptor also shuts stomata during drought",
-        "summary": "Drought raised expression of the phytosulfokine precursors <i>PSK3</i> and <i>PSK4</i>, most strongly in guard cells, and the receptor PSKR1 directly phosphorylated the anion channel SLAC1 at Ser6, increasing its activity and closing stomata through a route distinct from core ABA signalling. Epistasis placed PSK-PSKR1 upstream of SLAC1. Because PSKR1 is better known for promoting growth, the authors pitch it as a way to improve growth and drought tolerance together, but the results are <i>Arabidopsis</i>-only and no water use or yield data are given."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Plant Physiology",
-        "url": "https://doi.org/10.1093/plphys/kiag895",
-        "title": "A barley lesion mimic points to protein O-fucosylation as a brake on cell death",
-        "summary": "North Dakota State University and USDA-ARS researchers map-based cloned <i>Pmr2</i>, whose mutant shows spontaneous leaf necrosis from jointing, chloroplast breakdown and lower grain yield, to a putative O-fucosyltransferase on chromosome 7H. The mutant allele is a single base change in the 5' UTR that lowers expression, and a CRISPR-Cas9 knockout reproduced the lesions. Transcriptomics point to defective cell wall formation and developmental rather than defence-triggered cell death; the yield loss is not quantified in the abstract."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "New Phytologist",
-        "url": "https://doi.org/10.1111/nph.71812",
-        "title": "Seed microbes change from generation to generation but their functions do not",
-        "summary": "Across five generations of common vetch (<i>Vicia sativa</i>), only about 8% of seed-borne bacterial sequence variants that established in seedlings were found every generation, yet more than 78% of functional genes were conserved, accounting for over 96% of functional abundance. Taxonomically different synthetic communities that shared 94% of predicted functions gave similar seedling growth gains. The authors call this functional degeneracy, which suggests seed inoculant design could target functions rather than particular strains; the growth tests were at seedling stage."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Plant Science",
-        "url": "https://doi.org/10.1016/j.plantsci.2026.113632",
-        "title": "Pear leaves fight sunburn by building lignin, under a light-tuned MYB switch",
-        "summary": "Naturally sunburned pear leaves showed impaired photosynthesis, higher peroxidase activity and more lignin, and omics analyses picked out the class III peroxidase <i>PpPrx52</i>, whose overexpression raised lignin while CRISPR editing in pear calli lowered it. The transcription factor PpMYB73 activates the <i>PpPrx52</i> promoter more strongly as light intensity rises, and silencing <i>PpMYB73</i> worsened high light injury. Evidence comes from calli, transient expression and virus induced silencing rather than stable edited trees."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Journal of Integrative Plant Biology",
-        "url": "https://doi.org/10.1111/jipb.70466",
-        "title": "A RAF-like kinase tags PLETHORA1 for destruction to rein in root growth",
-        "summary": "The RAF-like MAPKKK RAF22 phosphorylates the root stem cell regulator PLT1 and promotes its degradation, narrowing its gradient in the meristem without changing <i>PLT1</i> promoter activity. Inducing <i>RAF22</i> shortened primary roots and suppressed cell division, while <i>raf22</i> knockouts had longer roots. This fills a gap in how PLT protein levels are controlled; the study is in <i>Arabidopsis</i> only."
-      }
-    ],
-    "biotech": [
-      {
-        "date": "2026-12-05",
-        "source": "Plant Communications",
-        "url": "https://doi.org/10.1016/j.xplc.2026.102214",
-        "title": "Editing a 6 bp promoter InDel makes rice tougher to booting stage cold",
-        "summary": "The GAPDH family protein CIP1 is phosphorylated by the cold tolerance kinase CTB4a, which raises its enzyme activity, boosts panicle energy metabolism and represses <i>OsTCP19</i>, a negative regulator of <i>CTB3</i>. A favourable temperate <i>japonica</i> haplotype has been selected in high altitude regions, a 6 bp promoter InDel was identified as the causal variant, and editing this site improved cold tolerance in the variety Daohuaxiang. The abstract does not give seed set or yield figures for the edited lines."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Theoretical and Applied Genetics",
-        "url": "https://doi.org/10.1007/s00122-026-05464-7",
-        "title": "Promoter edits to rice <i>LAZY3</i> dial tiller angle up or down",
-        "summary": "A GWAS identified <i>LAZY3</i> as a tiller angle regulator, with two haplotypes differing in promoter activity and the compact allele apparently selected during <i>japonica</i> domestication. LA3 needs its proline-rich C terminus to bind LA2, and losing that interaction impairs starch synthesis in gravity sensing and widens the tiller angle. Targeted promoter editing produced a gradient of tiller angles, a route to tuning plant architecture for dense planting; no field yield data are reported."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Trends in Biotechnology",
-        "url": "https://doi.org/10.1016/j.tibtech.2026.11.007",
-        "title": "One gene knockout makes a seawater alga produce a palm-like oil with omega-3s",
-        "summary": "Knocking out a &Delta;9 palmitic acid desaturase in <i>Nannochloropsis</i> redirected carbon from palmitoleic acid to oleic and polyunsaturated fatty acids, giving a saturated fat profile within the palm oil range while keeping high omega-3 content. The strain stayed stable in photobioreactors, which the authors present as a palm oil alternative grown in seawater on nonarable land. One coauthor is from an industrial firm (Omnia Technologies), and the abstract gives no productivity or cost figures."
-      },
-      {
-        "date": "2026-12-05",
-        "source": "Trends in Biotechnology",
-        "url": "https://doi.org/10.1016/j.tibtech.2026.11.008",
-        "title": "CO<sub>2</sub> to acetate to yeast: a resveratrol-rich feed made without farmland",
-        "summary": "Copper catalysts turned CO<sub>2</sub> into acetate at 55% Faradaic efficiency and 600 mA cm<sup>-2</sup>, and engineered <i>Yarrowia lipolytica</i> grown on that acetate reached 11.68 g/l resveratrol and 117.80 g/l biomass. The authors report 359- to 10<sup>6</sup>-fold higher productivity per area and time than conventional agriculture, and organoid, mouse and poultry tests indicated health and growth benefits. Those comparisons are the authors' own framing, and the abstract gives no animal effect sizes or production costs."
-      },
-      {
-        "date": "2026-12-03",
-        "source": "Nature Materials",
-        "url": "https://doi.org/10.1038/s41563-026-02810-4",
-        "title": "Programmable microbial consortia self-assemble into living materials, including a seed coating",
-        "summary": "Microbes encapsulated in stimulus-responsive polysaccharides form separate niches that, as their metabolism remodels the surroundings, fuse into a compartmentalised but connected living material capable of patterning, signalling and division of labour. One demonstration used the material as a living seed coating to improve plant-based bioremediation and nitrogen fixation. The seed coating is a proof of concept, and the abstract does not give crop or field numbers."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Journal of Integrative Plant Biology",
-        "url": "https://doi.org/10.1111/jipb.70457",
-        "title": "A promoter deletion and less methylation explain much of hybrid radish root vigour",
-        "summary": "Two new parental genome assemblies and allele-specific expression in F<sub>1</sub> taproots pointed to <i>RsAGF2</i>, which shows a dominance effect in the hybrid. A 260 bp deletion in its promoter, coupled with lower DNA methylation there, raises expression; RsAGF2 promotes taproot thickening by activating <i>RsIPT1</i>, <i>RsSUS6</i>, <i>RsNPF7.2</i> and <i>RsCYCD3;1</i>, and auxin response factor RsARF5 feeds back to boost it further. The function is shown in transgenic radish, and the abstract does not quantify the heterosis contribution."
-      },
-      {
-        "date": "2026-12-03",
-        "source": "Plant Biotechnology Journal",
-        "url": "https://doi.org/10.1111/pbi.70808",
-        "title": "A calcium-activated kinase pair stabilises a NAC factor to protect apple from freezing",
-        "summary": "Cold and Ca<sup>2+</sup> activate the kinases MdMPK16-1 and MdMPK16-2, which phosphorylate the transcription factor MdNAC104 at Ser68, stabilising it and boosting its activity. MdNAC104 directly switches on the sucrose genes <i>MdSPS1</i> and <i>MdSPS10</i> and the ABA gene <i>MdNCED3</i>, and transgenic apple plants with altered <i>MdMPK16-1/2</i> confirmed the kinases raise freezing tolerance. Results are from transgenic plants under controlled freezing; survival percentages are not given in the abstract."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Theoretical and Applied Genetics",
-        "url": "https://doi.org/10.1007/s00122-026-05460-x",
-        "title": "First cloned male sterility gene in Chinese kale opens a route to hybrid seed",
-        "summary": "A spontaneous recessive male sterile mutant of Chinese kale (<i>Brassica oleracea</i> var. <i>alboglabra</i>) was fine-mapped to a 60.48 kb interval on C09, and the causal gene <i>BoaGMS1</i> encodes an anther-specific PHD-finger factor homologous to <i>Arabidopsis MS1</i>. A C-terminal extension in the mutant protein abolishes its transcriptional activation, delaying tapetum breakdown and disrupting pollen walls, with 6,967 genes differentially expressed in mutant anthers. The gene and its KASP markers give breeders a nuclear male sterility system for hybrids."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Journal of Biotechnology",
-        "url": "https://doi.org/10.1016/j.jbiotec.2026.11.012",
-        "title": "Squalene-overloaded yeast loosen their walls, so the oil can be pulled out without breaking cells",
-        "summary": "A <i>Saccharomyces cerevisiae</i> strain engineered for squalene by raising <i>HMG1</i> and lowering <i>ERG1</i> expression showed about a 20% reduction in cell wall cross-sectional area ratio and induced anaerobic genes such as <i>DAN1</i> and several <i>PAU</i> genes. Part of the squalene sat in the cell surface fraction, more so when <i>FKS1</i> was disrupted, and acetone extracted squalene without prior cell disruption. That could simplify downstream recovery of a compound now sourced largely from sharks and olives; titres are not given in the abstract."
-      },
-      {
-        "date": "2026-12-03",
-        "source": "Pest Management Science",
-        "url": "https://doi.org/10.1002/ps.71542",
-        "title": "A pine endophyte's actinomycin beats azoxystrobin against three crop fungi in the lab",
-        "summary": "Of 18 endophytes from <i>Pinus massoniana</i>, strain MWSTR-5 inhibited seven plant pathogenic fungi by 70.26 to 96.91%, and its extract had lower EC<sub>50</sub> values than azoxystrobin against <i>Fusarium oxysporum</i>, <i>Botrytis cinerea</i> and <i>F. graminearum</i>. The main active compound was actinomycin X<sub>2</sub>, and in pots the fermentation broth gave 81.81% preventive efficacy against lily wilt. Caveats: the strain is described as an actinomycete but identified as <i>Ralstonia</i> by 16S sequencing, which is inconsistent, actinomycins are broadly toxic, and there are no field trials."
-      }
-    ],
-    "ag": [
-      {
-        "date": "2026-12-04",
-        "source": "Nature Food",
-        "url": "https://doi.org/10.1038/s43016-026-01475-1",
-        "title": "Soil nutrient mining is costing the Pampas 41 million tonnes of grain a year",
-        "summary": "Soil and crop surveys and field-level datasets across the South American Pampas, one of the world's few big grain and oilseed exporting regions, showed that decades of low nutrient inputs have run down soil stocks. Current soil and nutrient management reduces total grain output by 41 million tonnes and farmer profit by US$6.3 billion each year, and is causing soil acidification and declining nutrient and carbon stocks. The figures are model estimates of the gap to improved management rather than measured losses."
-      },
-      {
-        "date": "2026-12-03",
-        "source": "Molecular Breeding",
-        "url": "https://doi.org/10.1007/s11032-026-01743-9",
-        "title": "Volunteer canola persistence is highly heritable, with four QTL to select against",
-        "summary": "Volunteer canola has become more common on the Canadian Prairies over 30 years, and its seedbank persistence is linked to secondary seed dormancy. A University of Manitoba GWAS of 307 spring <i>Brassica napus</i> NAM lines across 2018 and 2021 estimated heritability at 0.77 and found four QTL on A02, C04 and C08, each explaining 13.2 to 28% of variation, with the C08 region detected in both years. Variation in the known dormancy gene <i>DOG1</i> did not explain the trait, so markers in the C08 region are the next step."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Theoretical and Applied Genetics",
-        "url": "https://doi.org/10.1007/s00122-026-05453-w",
-        "title": "The oat crown rust gene <i>Pc94</i> is an NLR with an integrated zinc finger, and now has a marker",
-        "summary": "USDA-ARS researchers assembled the parents of a diploid <i>Avena strigosa</i> population and used map-based cloning and mutagenesis to show that <i>AstNLR94</i>, an NLR with an integrated zinc finger BED domain, is required for <i>Pc94</i> crown rust resistance, the first NLR resistance gene reported in oat. Introgressions of <i>Pc94</i> into cultivated oat range from 1.7 to 71 Mb at two locations, including 6.3 Mb in 'Leggett'. A presence/absence PCR marker was validated across diverse oats, and a minor locus on 4A explains past confusion over the gene."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Theoretical and Applied Genetics",
-        "url": "https://doi.org/10.1007/s00122-026-05458-5",
-        "title": "A 2.6 Mb block on wheat 2DL controls gluten strength and hardness for biscuit wheat",
-        "summary": "In 143 recombinant inbred lines from Mianmai 902 x Taichung 29 tested in three environments, a 10,132 marker map found 41 quality QTL, including two co-located major QTL in a 2.61 Mb interval on 2DL for wet gluten content (21.13% of variance) and grain hardness (29.70%). Dosage analysis showed effects stack with the number of favourable alleles, and three elite lines meeting Chinese weak gluten standards were selected. The material targets soft, low protein wheat for confectionery, a class in short supply."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Journal of Experimental Botany",
-        "url": "https://doi.org/10.1093/jxb/erag610",
-        "title": "Sorghum stems lodge at the top internode, and geometry matters more than wall chemistry",
-        "summary": "Field bending tests on 33 grain sorghum genotypes under well-watered and post-anthesis drought conditions over two seasons showed water deficit reduced stem diameter and puncture strength. About 46% of stems reached maximum stress at the topmost internode and only 24.3% had section modulus distributions in the theoretical optimum, while faster senescence weakened stems and cell wall composition differed little between strong and weak genotypes. Breeding for lodging resistance under drought should therefore focus on upper-stem geometry."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Theoretical and Applied Genetics",
-        "url": "https://doi.org/10.1007/s00122-026-05434-z",
-        "title": "Chickpea genomic prediction works with 2.4% of markers, if lines were tested somewhere",
-        "summary": "Using 190 chickpea genotypes in nine environments and six traits, predictive ability was 0.44 to 0.45 when target lines had records from other environments but 0.22 to 0.34 for untested lines. A haplotype-tagged panel keeping 2.4% of markers matched the genome-wide panel in the first scenario but not the second, and more complex models with genotype by environment terms or GWAS markers did not consistently help. That gives pulse programmes a clear rule for when cheap marker panels are enough."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Journal of Agricultural and Food Chemistry",
-        "url": "https://doi.org/10.1021/acs.jafc.6c07898",
-        "title": "Drought cuts the zinc from foliar sprays that reaches wheat grain to as little as 0.1%",
-        "summary": "Stable isotope tracing with <sup>66</sup>ZnSO<sub>4</sub> in a pot trial showed that 3.1 to 6.1% of foliar-applied zinc reached wheat grain under well-watered conditions but only 0.1 to 2.4% under drought. Drought thickened the leaf cuticle and reduced foliar uptake, and although some zinc moved to the leaf base it was not carried on to the grain. The result questions foliar zinc biofortification in dry seasons, though it comes from pots rather than the field."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Journal of Advanced Research",
-        "url": "https://doi.org/10.1016/j.jare.2026.12.002",
-        "title": "Deep tillage plus tobacco and rice rotation lifts yields through root exudate driven nitrogen cycling",
-        "summary": "In multi-year field trials, deep tillage raised tobacco and maize yields by 6.87% and 10.88%, and the tobacco and rice rotation with deep tillage increased tobacco nitrogen accumulation by 36.83% over the same rotation with rotary tillage. Root exudates in that system were richer in polyamines and a methyl fucose sugar, linked to beneficial bacteria, and microcosms showed <i>nifH</i> and <i>amoA</i> copy numbers up to 38- and 50-fold higher. The system is specific to southern Chinese tobacco rotations."
-      },
-      {
-        "date": "2026-12-04",
-        "source": "Theoretical and Applied Genetics",
-        "url": "https://doi.org/10.1007/s00122-026-05461-w",
-        "title": "A late flowering Chinese cabbage hides an early flowering allele of <i>BrGA2ox6</i>",
-        "summary": "A chromosome segment substitution line carrying DNA from a late flowering Chinese cabbage unexpectedly flowered earlier, and mapping placed the effect at <i>qFT8.1</i> on A08 (LOD 14.0, 31.0% of variance), narrowed to 27.92 kb. The gibberellin catabolism gene <i>BrGA2ox6</i> is the candidate, supported by silencing and heterologous overexpression in <i>Arabidopsis</i>. The work shows useful flowering alleles can sit in donors with the opposite phenotype; validation in <i>B. rapa</i> itself is by VIGS only."
-      },
-      {
-        "date": "2026-12-03",
-        "source": "Pest Management Science",
-        "url": "https://doi.org/10.1002/ps.71537",
-        "title": "Where sprayers get exposed depends on the crop: hands in lettuce, legs in greenhouse cucumber",
-        "summary": "Whole-body dosimetry of operators applying the insecticide fluxametamide in lettuce, cucumber and sponge gourd found inhalation was no more than 0.003% of exposure during mixing and loading, with hands taking 97.945 to 99.899% in two crops but thighs in cucumber. During spraying, exposure concentrated on the lower body in lettuce and on the back and shins with upward spraying in greenhouse cucumber. All risk indices (0.0041 to 0.2798) were below the acceptable operator exposure level, but the hotspots argue for crop and task specific protective gear."
-      }
-    ]
-  },
-  "methods": "Coverage window: 4 to 5 December 2026, America/Regina, running from the close of the previous issue (2026-12-04), so no gap needed widening. Items were found through PubMed searches filtered on entry date across plant science, crop genetics, biotechnology, microbiology, food and general science journals, and every DOI, journal and date was checked against the PubMed record. As in recent issues, publisher sites, doi.org and news sites (including producer.com and saskatchewan.ca) do not resolve from this session's network, so source pages could not be opened and dates rest on PubMed metadata; web searches returned no agricultural trade, regulatory or Prairie news that could be dated inside the window, so today's briefing is journal-only. Dates shown are electronic publication dates. Six items carry a 3 December electronic date but entered PubMed inside the window: the living materials paper, the volunteer canola GWAS, the apple cold study and the three <i>Pest Management Science</i> items. Flags: <i>Arabidopsis</i>-only results are the FERONIA stigma, LEC2 seed filling, PSKR1 stomata and RAF22 root papers (the Col-0 study is about <i>Arabidopsis</i> stocks by design); the barley apomixis components have not yet been combined into clonal seed; pot or controlled environment only are the foliar zinc, lily wilt biocontrol, apple and chrysanthemum studies; the pear sunburn work uses calli and transient assays; <i>BrGA2ox6</i> rests on VIGS and heterologous overexpression; the Pampas losses are modelled estimates; the Nannochloropsis study has an industry coauthor and the CO<sub>2</sub> to feed productivity comparisons are the authors' framing; the MWSTR-5 strain's actinomycete description conflicts with its <i>Ralstonia</i> identification. No preprints and no company press claims are carried. Items from the 25 November to 4 December issues were not repeated, which excluded the maize <i>ZmDGK4</i> dry down paper, <i>Sr39/Sr32</i> (<i>PKCL1</i>), <i>Pm7C</i>, the PI 195097 stripe rust QTL, <i>Or<sub>Deb2</sub></i>, the grapevine atlas, the Calvin cycle enhancer motifs, the CERK chitin receptors, the aspen genotype bank and the fall armyworm induced defence study, all of which reappeared in this window's searches. The durum powdery mildew gene <i>Pm75</i> paper was left out because PubMed carries no abstract."
+ "date": "2026-12-05",
+ "lead": {
+  "title": "Barley gets every piece of synthetic apomixis, the first time it has been done in the wheat tribe",
+  "url": "https://doi.org/10.1038/s41477-026-02468-5",
+  "summary": "Synthetic apomixis, clonal seed that would let farmers save hybrid seed without losing hybrid vigour, has so far been built in rice but never in the Triticeae, the tribe that holds wheat, barley and rye. This <i>Nature Plants</i> study characterised five candidate meiosis genes in barley (<i>SPO11-1</i>, <i>REC8</i>, <i>OSD1</i>, <i>TDM1</i> and <i>TAM</i>) and showed that combining mutations in <i>SPO11-1</i>, <i>REC8</i> and <i>TAM</i> turns meiosis into mitosis (MiMe) to give unreduced clonal gametes, while expressing <i>BBM1</i> in the egg cell triggered parthenogenesis and produced haploid offspring. The two halves have been shown separately and the authors state plainly that whether combining them gives clonal seed in F<sub>1</sub> hybrids remains to be tested, so this is a complete toolkit rather than an apomictic barley, and the abstract gives no frequencies for clonal gamete formation or parthenogenesis.",
+  "notes": [
+   {
+    "label": "Plant science",
+    "text": "Reproduction and its timing ran through the plant section. Alongside the barley apomixis toolkit, a peptide receptor pathway (RALF33, FERONIA, PCRK2, KIR1) was shown to keep <i>Arabidopsis</i> stigmas from ageing too fast, a bHLH protein was found to set the night length threshold for the anti-florigen that keeps chrysanthemum from flowering in long days, and SUMOylation of LEC2 was tied to a chromatin demethylase that drives seed filling. A sequencing study of 78 Col-0 stocks is a reminder that the reference <i>Arabidopsis</i> line is in fact a family of lineages up to about 100 generations apart."
+   },
+   {
+    "label": "Biotech",
+    "text": "Promoter editing was the recurring tool. A 6 bp promoter InDel in the rice GAPDH gene <i>CIP1</i> underlies booting stage cold tolerance and editing it improved the cultivar Daohuaxiang, and editing the <i>LAZY3</i> promoter gave a graded series of rice tiller angles. Outside crops, a single desaturase knockout turned the microalga <i>Nannochloropsis</i> oil palm-like while keeping its omega-3s, and a CO<sub>2</sub> to acetate to yeast chain made a resveratrol-rich feed at 11.68 g/l."
+   },
+   {
+    "label": "Prairies",
+    "text": "Three items speak directly to northern Great Plains crops. A University of Manitoba GWAS of 307 spring canola lines found secondary seed dormancy, which keeps volunteer canola in the seedbank, has a heritability of 0.77 and four QTL; USDA-ARS cloned <i>AstNLR94</i> behind the oat crown rust gene <i>Pc94</i>, the first NLR resistance gene cloned in oat, with a breeder marker; and NDSU traced a barley lesion mimic to an O-fucosyltransferase. The Pampas soil mining study is a cautionary tale for any region running nutrient budgets in deficit."
+   }
+  ]
+ },
+ "sections": {
+  "plant": [
+   {
+    "date": "2026-12-04",
+    "source": "PNAS",
+    "url": "https://doi.org/10.1073/pnas.2628017123",
+    "title": "The reference <i>Arabidopsis</i> line Col-0 has split into lab lineages up to 100 generations apart",
+    "summary": "Genomes and methylomes of 78 Col-0 stocks from laboratories and stock centres worldwide revealed 1,415 SNPs and 169,677 epimutations across 75 lines after filtering, and the epimutation tree resolved closely related lineages better than the SNP tree. Most lines appear to have been propagated about one generation a year for decades, giving pairwise divergence of up to roughly 100 generations, with 170 nonsynonymous changes and more than 200 candidate epialleles, some linked to expression differences. The practical point is reproducibility: two labs' \"wild type\" Col-0 may not be the same plant."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Science Advances",
+    "url": "https://doi.org/10.1126/sciadv.aef3505",
+    "title": "A peptide and FERONIA keep stigmas young, which keeps the pollination window open",
+    "summary": "The receptor kinase FERONIA recognises the peptide RALF33 and triggers phosphorylation and degradation of the cytoplasmic kinase PCRK2, which slows senescence of the stigma papillae. PCRK2 otherwise phosphorylates and boosts the transcription factor KIR1, a known driver of stigma ageing, so the RALF33, FERONIA, PCRK2, KIR1 pathway sets how long a flower stays receptive. The work is in <i>Arabidopsis</i> only and the abstract gives no seed set figures."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Science Advances",
+    "url": "https://doi.org/10.1126/sciadv.aei2100",
+    "title": "Sagebrush roots mine phosphorus from bedrock with a different chemistry at depth",
+    "summary": "Geochemistry, exudate metabolomics and microbial profiling of the sagebrush rhizosphere showed a gradient of phosphorus availability from bedrock to soil that is enhanced beneath the shrubs. Deep roots in weathered saprolite exude more phenolics, including catechol coumarins that loosen iron bound phosphorus, along with organic acids that weather apatite, and they host more arbuscular mycorrhizal fungi; shallow roots exude more carbohydrates and rely on saprotroph driven organic phosphorus turnover. The study is observational in one shrub system, with mechanisms inferred from correlated chemistry and community data."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Plant Physiology",
+    "url": "https://doi.org/10.1093/plphys/kiag896",
+    "title": "A bHLH switch decides how long a night chrysanthemum needs before it will flower",
+    "summary": "In the short day plant <i>Chrysanthemum seticuspe</i>, the bHLH protein CsFBH1 binds an E-box in the promoter of the anti-florigen <i>CsAFT</i>, and the two genes are expressed together in leaf veins, with <i>CsFBH1</i> peaking in the dark before morning light induces <i>CsAFT</i>. Overexpressing <i>CsFBH1</i> raised photosensitivity and lengthened the dark period needed to avoid <i>CsAFT</i> induction, while knocking it down did the reverse. That makes <i>CsFBH1</i> a handle for breeding chrysanthemums with altered day length requirements; the work is in transgenic plants under controlled light."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "The Plant Cell",
+    "url": "https://doi.org/10.1093/plcell/koag379",
+    "title": "SUMO tags on LEC2 recruit a demethylase that opens chromatin for seed filling",
+    "summary": "The SUMO E3 ligase SIZ1 SUMOylates the seed master regulator LEC2, which stabilises it and strengthens its interaction with the histone demethylase JMJ30. JMJ30 then strips H3K27me3 and H3K9me3 from LEC2 target promoters to switch on fatty acid synthesis and storage protein genes, and losing either LEC2 SUMOylation or JMJ30 reduced seed reserves. The genetics place JMJ30 downstream of LEC2; all of the work is in <i>Arabidopsis</i>."
+   },
+   {
+    "date": "2026-12-05",
+    "source": "Plant Communications",
+    "url": "https://doi.org/10.1016/j.xplc.2026.102213",
+    "title": "A growth peptide receptor also shuts stomata during drought",
+    "summary": "Drought raised expression of the phytosulfokine precursors <i>PSK3</i> and <i>PSK4</i>, most strongly in guard cells, and the receptor PSKR1 directly phosphorylated the anion channel SLAC1 at Ser6, increasing its activity and closing stomata through a route distinct from core ABA signalling. Epistasis placed PSK-PSKR1 upstream of SLAC1. Because PSKR1 is better known for promoting growth, the authors pitch it as a way to improve growth and drought tolerance together, but the results are <i>Arabidopsis</i>-only and no water use or yield data are given."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Plant Physiology",
+    "url": "https://doi.org/10.1093/plphys/kiag895",
+    "title": "A barley lesion mimic points to protein O-fucosylation as a brake on cell death",
+    "summary": "North Dakota State University and USDA-ARS researchers map-based cloned <i>Pmr2</i>, whose mutant shows spontaneous leaf necrosis from jointing, chloroplast breakdown and lower grain yield, to a putative O-fucosyltransferase on chromosome 7H. The mutant allele is a single base change in the 5' UTR that lowers expression, and a CRISPR-Cas9 knockout reproduced the lesions. Transcriptomics point to defective cell wall formation and developmental rather than defence-triggered cell death; the yield loss is not quantified in the abstract."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "New Phytologist",
+    "url": "https://doi.org/10.1111/nph.71812",
+    "title": "Seed microbes change from generation to generation but their functions do not",
+    "summary": "Across five generations of common vetch (<i>Vicia sativa</i>), only about 8% of seed-borne bacterial sequence variants that established in seedlings were found every generation, yet more than 78% of functional genes were conserved, accounting for over 96% of functional abundance. Taxonomically different synthetic communities that shared 94% of predicted functions gave similar seedling growth gains. The authors call this functional degeneracy, which suggests seed inoculant design could target functions rather than particular strains; the growth tests were at seedling stage."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Plant Science",
+    "url": "https://doi.org/10.1016/j.plantsci.2026.113632",
+    "title": "Pear leaves fight sunburn by building lignin, under a light-tuned MYB switch",
+    "summary": "Naturally sunburned pear leaves showed impaired photosynthesis, higher peroxidase activity and more lignin, and omics analyses picked out the class III peroxidase <i>PpPrx52</i>, whose overexpression raised lignin while CRISPR editing in pear calli lowered it. The transcription factor PpMYB73 activates the <i>PpPrx52</i> promoter more strongly as light intensity rises, and silencing <i>PpMYB73</i> worsened high light injury. Evidence comes from calli, transient expression and virus induced silencing rather than stable edited trees."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Journal of Integrative Plant Biology",
+    "url": "https://doi.org/10.1111/jipb.70466",
+    "title": "A RAF-like kinase tags PLETHORA1 for destruction to rein in root growth",
+    "summary": "The RAF-like MAPKKK RAF22 phosphorylates the root stem cell regulator PLT1 and promotes its degradation, narrowing its gradient in the meristem without changing <i>PLT1</i> promoter activity. Inducing <i>RAF22</i> shortened primary roots and suppressed cell division, while <i>raf22</i> knockouts had longer roots. This fills a gap in how PLT protein levels are controlled; the study is in <i>Arabidopsis</i> only."
+   }
+  ],
+  "biotech": [
+   {
+    "date": "2026-12-05",
+    "source": "Plant Communications",
+    "url": "https://doi.org/10.1016/j.xplc.2026.102214",
+    "title": "Editing a 6 bp promoter InDel makes rice tougher to booting stage cold",
+    "summary": "The GAPDH family protein CIP1 is phosphorylated by the cold tolerance kinase CTB4a, which raises its enzyme activity, boosts panicle energy metabolism and represses <i>OsTCP19</i>, a negative regulator of <i>CTB3</i>. A favourable temperate <i>japonica</i> haplotype has been selected in high altitude regions, a 6 bp promoter InDel was identified as the causal variant, and editing this site improved cold tolerance in the variety Daohuaxiang. The abstract does not give seed set or yield figures for the edited lines."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Theoretical and Applied Genetics",
+    "url": "https://doi.org/10.1007/s00122-026-05464-7",
+    "title": "Promoter edits to rice <i>LAZY3</i> dial tiller angle up or down",
+    "summary": "A GWAS identified <i>LAZY3</i> as a tiller angle regulator, with two haplotypes differing in promoter activity and the compact allele apparently selected during <i>japonica</i> domestication. LA3 needs its proline-rich C terminus to bind LA2, and losing that interaction impairs starch synthesis in gravity sensing and widens the tiller angle. Targeted promoter editing produced a gradient of tiller angles, a route to tuning plant architecture for dense planting; no field yield data are reported."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Trends in Biotechnology",
+    "url": "https://doi.org/10.1016/j.tibtech.2026.11.007",
+    "title": "One gene knockout makes a seawater alga produce a palm-like oil with omega-3s",
+    "summary": "Knocking out a &Delta;9 palmitic acid desaturase in <i>Nannochloropsis</i> redirected carbon from palmitoleic acid to oleic and polyunsaturated fatty acids, giving a saturated fat profile within the palm oil range while keeping high omega-3 content. The strain stayed stable in photobioreactors, which the authors present as a palm oil alternative grown in seawater on nonarable land. One coauthor is from an industrial firm (Omnia Technologies), and the abstract gives no productivity or cost figures."
+   },
+   {
+    "date": "2026-12-05",
+    "source": "Trends in Biotechnology",
+    "url": "https://doi.org/10.1016/j.tibtech.2026.11.008",
+    "title": "CO<sub>2</sub> to acetate to yeast: a resveratrol-rich feed made without farmland",
+    "summary": "Copper catalysts turned CO<sub>2</sub> into acetate at 55% Faradaic efficiency and 600 mA cm<sup>-2</sup>, and engineered <i>Yarrowia lipolytica</i> grown on that acetate reached 11.68 g/l resveratrol and 117.80 g/l biomass. The authors report 359- to 10<sup>6</sup>-fold higher productivity per area and time than conventional agriculture, and organoid, mouse and poultry tests indicated health and growth benefits. Those comparisons are the authors' own framing, and the abstract gives no animal effect sizes or production costs."
+   },
+   {
+    "date": "2026-12-03",
+    "source": "Nature Materials",
+    "url": "https://doi.org/10.1038/s41563-026-02810-4",
+    "title": "Programmable microbial consortia self-assemble into living materials, including a seed coating",
+    "summary": "Microbes encapsulated in stimulus-responsive polysaccharides form separate niches that, as their metabolism remodels the surroundings, fuse into a compartmentalised but connected living material capable of patterning, signalling and division of labour. One demonstration used the material as a living seed coating to improve plant-based bioremediation and nitrogen fixation. The seed coating is a proof of concept, and the abstract does not give crop or field numbers."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Journal of Integrative Plant Biology",
+    "url": "https://doi.org/10.1111/jipb.70457",
+    "title": "A promoter deletion and less methylation explain much of hybrid radish root vigour",
+    "summary": "Two new parental genome assemblies and allele-specific expression in F<sub>1</sub> taproots pointed to <i>RsAGF2</i>, which shows a dominance effect in the hybrid. A 260 bp deletion in its promoter, coupled with lower DNA methylation there, raises expression; RsAGF2 promotes taproot thickening by activating <i>RsIPT1</i>, <i>RsSUS6</i>, <i>RsNPF7.2</i> and <i>RsCYCD3;1</i>, and auxin response factor RsARF5 feeds back to boost it further. The function is shown in transgenic radish, and the abstract does not quantify the heterosis contribution."
+   },
+   {
+    "date": "2026-12-03",
+    "source": "Plant Biotechnology Journal",
+    "url": "https://doi.org/10.1111/pbi.70808",
+    "title": "A calcium-activated kinase pair stabilises a NAC factor to protect apple from freezing",
+    "summary": "Cold and Ca<sup>2+</sup> activate the kinases MdMPK16-1 and MdMPK16-2, which phosphorylate the transcription factor MdNAC104 at Ser68, stabilising it and boosting its activity. MdNAC104 directly switches on the sucrose genes <i>MdSPS1</i> and <i>MdSPS10</i> and the ABA gene <i>MdNCED3</i>, and transgenic apple plants with altered <i>MdMPK16-1/2</i> confirmed the kinases raise freezing tolerance. Results are from transgenic plants under controlled freezing; survival percentages are not given in the abstract."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Theoretical and Applied Genetics",
+    "url": "https://doi.org/10.1007/s00122-026-05460-x",
+    "title": "First cloned male sterility gene in Chinese kale opens a route to hybrid seed",
+    "summary": "A spontaneous recessive male sterile mutant of Chinese kale (<i>Brassica oleracea</i> var. <i>alboglabra</i>) was fine-mapped to a 60.48 kb interval on C09, and the causal gene <i>BoaGMS1</i> encodes an anther-specific PHD-finger factor homologous to <i>Arabidopsis MS1</i>. A C-terminal extension in the mutant protein abolishes its transcriptional activation, delaying tapetum breakdown and disrupting pollen walls, with 6,967 genes differentially expressed in mutant anthers. The gene and its KASP markers give breeders a nuclear male sterility system for hybrids."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Journal of Biotechnology",
+    "url": "https://doi.org/10.1016/j.jbiotec.2026.11.012",
+    "title": "Squalene-overloaded yeast loosen their walls, so the oil can be pulled out without breaking cells",
+    "summary": "A <i>Saccharomyces cerevisiae</i> strain engineered for squalene by raising <i>HMG1</i> and lowering <i>ERG1</i> expression showed about a 20% reduction in cell wall cross-sectional area ratio and induced anaerobic genes such as <i>DAN1</i> and several <i>PAU</i> genes. Part of the squalene sat in the cell surface fraction, more so when <i>FKS1</i> was disrupted, and acetone extracted squalene without prior cell disruption. That could simplify downstream recovery of a compound now sourced largely from sharks and olives; titres are not given in the abstract."
+   },
+   {
+    "date": "2026-12-03",
+    "source": "Pest Management Science",
+    "url": "https://doi.org/10.1002/ps.71542",
+    "title": "A pine endophyte's actinomycin beats azoxystrobin against three crop fungi in the lab",
+    "summary": "Of 18 endophytes from <i>Pinus massoniana</i>, strain MWSTR-5 inhibited seven plant pathogenic fungi by 70.26 to 96.91%, and its extract had lower EC<sub>50</sub> values than azoxystrobin against <i>Fusarium oxysporum</i>, <i>Botrytis cinerea</i> and <i>F. graminearum</i>. The main active compound was actinomycin X<sub>2</sub>, and in pots the fermentation broth gave 81.81% preventive efficacy against lily wilt. Caveats: the strain is described as an actinomycete but identified as <i>Ralstonia</i> by 16S sequencing, which is inconsistent, actinomycins are broadly toxic, and there are no field trials."
+   }
+  ],
+  "ag": [
+   {
+    "date": "2026-12-04",
+    "source": "Nature Food",
+    "url": "https://doi.org/10.1038/s43016-026-01475-1",
+    "title": "Soil nutrient mining is costing the Pampas 41 million tonnes of grain a year",
+    "summary": "Soil and crop surveys and field-level datasets across the South American Pampas, one of the world's few big grain and oilseed exporting regions, showed that decades of low nutrient inputs have run down soil stocks. Current soil and nutrient management reduces total grain output by 41 million tonnes and farmer profit by US$6.3 billion each year, and is causing soil acidification and declining nutrient and carbon stocks. The figures are model estimates of the gap to improved management rather than measured losses."
+   },
+   {
+    "date": "2026-12-03",
+    "source": "Molecular Breeding",
+    "url": "https://doi.org/10.1007/s11032-026-01743-9",
+    "title": "Volunteer canola persistence is highly heritable, with four QTL to select against",
+    "summary": "Volunteer canola has become more common on the Canadian Prairies over 30 years, and its seedbank persistence is linked to secondary seed dormancy. A University of Manitoba GWAS of 307 spring <i>Brassica napus</i> NAM lines across 2018 and 2021 estimated heritability at 0.77 and found four QTL on A02, C04 and C08, each explaining 13.2 to 28% of variation, with the C08 region detected in both years. Variation in the known dormancy gene <i>DOG1</i> did not explain the trait, so markers in the C08 region are the next step."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Theoretical and Applied Genetics",
+    "url": "https://doi.org/10.1007/s00122-026-05453-w",
+    "title": "The oat crown rust gene <i>Pc94</i> is an NLR with an integrated zinc finger, and now has a marker",
+    "summary": "USDA-ARS researchers assembled the parents of a diploid <i>Avena strigosa</i> population and used map-based cloning and mutagenesis to show that <i>AstNLR94</i>, an NLR with an integrated zinc finger BED domain, is required for <i>Pc94</i> crown rust resistance, the first NLR resistance gene reported in oat. Introgressions of <i>Pc94</i> into cultivated oat range from 1.7 to 71 Mb at two locations, including 6.3 Mb in 'Leggett'. A presence/absence PCR marker was validated across diverse oats, and a minor locus on 4A explains past confusion over the gene."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Theoretical and Applied Genetics",
+    "url": "https://doi.org/10.1007/s00122-026-05458-5",
+    "title": "A 2.6 Mb block on wheat 2DL controls gluten strength and hardness for biscuit wheat",
+    "summary": "In 143 recombinant inbred lines from Mianmai 902 x Taichung 29 tested in three environments, a 10,132 marker map found 41 quality QTL, including two co-located major QTL in a 2.61 Mb interval on 2DL for wet gluten content (21.13% of variance) and grain hardness (29.70%). Dosage analysis showed effects stack with the number of favourable alleles, and three elite lines meeting Chinese weak gluten standards were selected. The material targets soft, low protein wheat for confectionery, a class in short supply."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Journal of Experimental Botany",
+    "url": "https://doi.org/10.1093/jxb/erag610",
+    "title": "Sorghum stems lodge at the top internode, and geometry matters more than wall chemistry",
+    "summary": "Field bending tests on 33 grain sorghum genotypes under well-watered and post-anthesis drought conditions over two seasons showed water deficit reduced stem diameter and puncture strength. About 46% of stems reached maximum stress at the topmost internode and only 24.3% had section modulus distributions in the theoretical optimum, while faster senescence weakened stems and cell wall composition differed little between strong and weak genotypes. Breeding for lodging resistance under drought should therefore focus on upper-stem geometry."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Theoretical and Applied Genetics",
+    "url": "https://doi.org/10.1007/s00122-026-05434-z",
+    "title": "Chickpea genomic prediction works with 2.4% of markers, if lines were tested somewhere",
+    "summary": "Using 190 chickpea genotypes in nine environments and six traits, predictive ability was 0.44 to 0.45 when target lines had records from other environments but 0.22 to 0.34 for untested lines. A haplotype-tagged panel keeping 2.4% of markers matched the genome-wide panel in the first scenario but not the second, and more complex models with genotype by environment terms or GWAS markers did not consistently help. That gives pulse programmes a clear rule for when cheap marker panels are enough."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Journal of Agricultural and Food Chemistry",
+    "url": "https://doi.org/10.1021/acs.jafc.6c07898",
+    "title": "Drought cuts the zinc from foliar sprays that reaches wheat grain to as little as 0.1%",
+    "summary": "Stable isotope tracing with <sup>66</sup>ZnSO<sub>4</sub> in a pot trial showed that 3.1 to 6.1% of foliar-applied zinc reached wheat grain under well-watered conditions but only 0.1 to 2.4% under drought. Drought thickened the leaf cuticle and reduced foliar uptake, and although some zinc moved to the leaf base it was not carried on to the grain. The result questions foliar zinc biofortification in dry seasons, though it comes from pots rather than the field."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Journal of Advanced Research",
+    "url": "https://doi.org/10.1016/j.jare.2026.12.002",
+    "title": "Deep tillage plus tobacco and rice rotation lifts yields through root exudate driven nitrogen cycling",
+    "summary": "In multi-year field trials, deep tillage raised tobacco and maize yields by 6.87% and 10.88%, and the tobacco and rice rotation with deep tillage increased tobacco nitrogen accumulation by 36.83% over the same rotation with rotary tillage. Root exudates in that system were richer in polyamines and a methyl fucose sugar, linked to beneficial bacteria, and microcosms showed <i>nifH</i> and <i>amoA</i> copy numbers up to 38- and 50-fold higher. The system is specific to southern Chinese tobacco rotations."
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Theoretical and Applied Genetics",
+    "url": "https://doi.org/10.1007/s00122-026-05461-w",
+    "title": "A late flowering Chinese cabbage hides an early flowering allele of <i>BrGA2ox6</i>",
+    "summary": "A chromosome segment substitution line carrying DNA from a late flowering Chinese cabbage unexpectedly flowered earlier, and mapping placed the effect at <i>qFT8.1</i> on A08 (LOD 14.0, 31.0% of variance), narrowed to 27.92 kb. The gibberellin catabolism gene <i>BrGA2ox6</i> is the candidate, supported by silencing and heterologous overexpression in <i>Arabidopsis</i>. The work shows useful flowering alleles can sit in donors with the opposite phenotype; validation in <i>B. rapa</i> itself is by VIGS only."
+   },
+   {
+    "date": "2026-12-03",
+    "source": "Pest Management Science",
+    "url": "https://doi.org/10.1002/ps.71537",
+    "title": "Where sprayers get exposed depends on the crop: hands in lettuce, legs in greenhouse cucumber",
+    "summary": "Whole-body dosimetry of operators applying the insecticide fluxametamide in lettuce, cucumber and sponge gourd found inhalation was no more than 0.003% of exposure during mixing and loading, with hands taking 97.945 to 99.899% in two crops but thighs in cucumber. During spraying, exposure concentrated on the lower body in lettuce and on the back and shins with upward spraying in greenhouse cucumber. All risk indices (0.0041 to 0.2798) were below the acceptable operator exposure level, but the hotspots argue for crop and task specific protective gear."
+   }
+  ]
+ }
 }
