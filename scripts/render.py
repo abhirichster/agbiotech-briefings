@@ -21,6 +21,9 @@ SECTIONS = [
     ("plant", "Plant Sciences", "Physiology, genomics, pathology and development"),
     ("biotech", "Biotechnology", "Gene editing, biologicals, regulation and industry"),
     ("ag", "Agriculture", "Crops, markets, policy and the prairie harvest"),
+    ("methods", "New Methods", "Tools, protocols, software and phenotyping"),
+    ("seed", "Seed Technology", "Seed biology, treatments, quality and the seed trade"),
+    ("diagnostics", "Disease Diagnostics", "Detecting, identifying and tracking plant pathogens"),
 ]
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
@@ -527,7 +530,7 @@ def footer(total_issues, total_items, first, latest_href, latest_label):
     <div class="footer-grid">
       <div>
         <div class="footer-brand"><span class="brand-mark">{LEAF_SVG}</span><span>AgBioTech Briefing</span></div>
-        <p class="footer-about">A daily reading list of new research and news in plant sciences, biotechnology and agriculture, with an emphasis on crop genomics and the Canadian prairies. Each source is dated and checked when compiled; summaries flag preprints, company-reported figures and model-system limits. Compiled automatically by Claude.</p>
+        <p class="footer-about">A daily reading list of new research and news in plant sciences, biotechnology, agriculture, research methods, seed technology and plant disease diagnostics, with an emphasis on crop genomics and the Canadian prairies. Each source is dated and checked when compiled; summaries flag preprints, company-reported figures and model-system limits. Compiled automatically by Claude.</p>
       </div>
       <div>
         <h2 class="footer-h">Sections</h2>
@@ -588,7 +591,9 @@ def render_issue(data, no, total, prev, nxt, first_date, total_items_all):
     lu = html.escape(lead["url"], quote=True)
 
     tabs, panels = [], []
-    for j, (k, name, sub) in enumerate(SECTIONS):
+    # Older issues predate the methods, seed and diagnostics sections; show only what an issue has.
+    shown = [sec for sec in SECTIONS if sec[0] in data["sections"]]
+    for j, (k, name, sub) in enumerate(shown):
         items = data["sections"].get(k, [])
         sel = "true" if j == 0 else "false"
         tabs.append(f'<button class="tab{" active" if j == 0 else ""}" role="tab" id="t-{k}" aria-controls="p-{k}" '
@@ -636,7 +641,7 @@ def render_issue(data, no, total, prev, nxt, first_date, total_items_all):
       </div>
       <div class="lead-foot">
         <a class="btn" href="{lu}" target="_blank" rel="noopener">Read at {html.escape(domain(lead['url']))}{ARROW_R}</a>
-        <span class="foot-note"><span class="dot"></span>{n_items} items &middot; {len(SECTIONS)} sections &middot; {fmt(d)}</span>
+        <span class="foot-note"><span class="dot"></span>{n_items} items &middot; {len(shown)} sections &middot; {fmt(d)}</span>
       </div>
     </article>
   </div></section>
@@ -758,7 +763,7 @@ def render_index(issues):
           <h2 class="sec-title">The Archive</h2>
           <span class="count-badge" id="countBadge">{n} issues</span>
         </div>
-        <p class="sec-sub">Every issue since {fmt(first, False)}, covering plant science, biotechnology and agriculture.</p>
+        <p class="sec-sub">Every issue since {fmt(first, False)}, covering plant science, biotechnology, agriculture, new methods, seed technology and disease diagnostics.</p>
       </div>
       <div class="controls">
         <button class="sort-btn" id="sortToggle" type="button" title="Toggle sort order">
@@ -803,7 +808,7 @@ def render_index(issues):
 {footer(n, total_items, first, lp, f'No. {n}')}"""
 
     return document("The AgBioTech Briefing — plant sciences, biotechnology and agriculture, read daily",
-                    "A daily reading list of new research and news in plant sciences, biotechnology and agriculture, with an emphasis on crop genomics and the Canadian prairies.",
+                    "A daily reading list of new research and news in plant sciences, biotechnology, agriculture, research methods, seed technology and plant disease diagnostics, with an emphasis on crop genomics and the Canadian prairies.",
                     SITE, CSS_INDEX, body, data_js)
 
 
