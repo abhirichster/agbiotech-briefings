@@ -2,43 +2,77 @@
 <html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rice reads an insect&#x27;s own digestive enzymes to launch immunity | The AgBioTech Briefing, 12 Nov 2026</title><meta name="description" content="Sucking insects inject RNases into plants to free nutrients, and this work shows rice turns those enzymes&#x27; leftovers into an alarm. The glycine-rich RNA-binding protein NIB1 binds 2&#x27;,3&#x27;-cAMP, 2&#x27;,3&#x27;-cG">
 <link rel="canonical" href="https://abhirichster.github.io/agbiotech-briefings/briefings/briefing_2026_11_12.html"><meta property="og:title" content="Rice reads an insect&#x27;s own digestive enzymes to launch immunity | The AgBioTech Briefing, 12 Nov 2026"><meta property="og:description" content="Sucking insects inject RNases into plants to free nutrients, and this work shows rice turns those enzymes&#x27; leftovers into an alarm. The glycine-rich RNA-binding protein NIB1 binds 2&#x27;,3&#x27;-cAMP, 2&#x27;,3&#x27;-cG"><meta property="og:type" content="website">
-<meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111412" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23133c2b'/%3E%3Cpath d='M16 25c0-7 2-12 8-15-7 0-11 4-12 9-1-3-3-5-6-6 2 3 4 7 4 12z' fill='%23faf9f6'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#f8f6f0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101411" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23133c2b'/%3E%3Cpath d='M16 25c0-7 2-12 8-15-7 0-11 4-12 9-1-3-3-5-6-6 2 3 4 7 4 12z' fill='%23f8f6f0'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
 <script>
 (function(){try{var s=localStorage.getItem('abt-theme');var t=s||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
 </script>
 <style>
-:root{--paper:#faf9f6;--surface:#fff;--surface-2:#f4f3ee;--border:#e5e4de;--border-hover:rgba(22,25,23,.4);--ink:#161917;--muted:#525a55;--accent:#133c2b;--accent-hover:#0e2e21;--accent-on:#fff;--accent-soft:rgba(19,60,43,.08);--leaf:#1e7a50;--leaf-soft:rgba(30,122,80,.1);--wheat:#b87d24;--wheat-soft:rgba(184,125,36,.12);--shadow:0 1px 2px rgba(22,25,23,.05);--shadow-md:0 4px 14px rgba(22,25,23,.07);--serif:"Newsreader",Georgia,serif;--sans:"Inter",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--r-sm:6px;--r-md:8px;--r-lg:12px;--r-xl:16px}
-[data-theme="dark"]{--paper:#111412;--surface:#181c19;--surface-2:#1e231f;--border:#272d29;--border-hover:rgba(236,236,232,.4);--ink:#ecece8;--muted:#99a29c;--accent:#2ea06b;--accent-hover:#36b87b;--accent-on:#07130d;--accent-soft:rgba(46,160,107,.15);--leaf:#2ea06b;--leaf-soft:rgba(46,160,107,.15);--wheat:#d49b3e;--wheat-soft:rgba(212,155,62,.15);--shadow:0 1px 2px rgba(0,0,0,.3);--shadow-md:0 4px 14px rgba(0,0,0,.35)}
+:root{
+  --paper:#f8f6f0;--surface:#fffdf9;--surface-2:#f1ede3;--border:#e1dbc9;--border-hover:rgba(22,26,23,.38);--rule:#161a17;
+  --ink:#161a17;--muted:#555e57;
+  --accent:#133c2b;--accent-hover:#0d2d20;--accent-on:#fff;--accent-soft:rgba(19,60,43,.09);
+  --leaf:#1b7a50;--leaf-soft:rgba(27,122,80,.11);
+  --wheat:#a66a12;--wheat-soft:#fbf0da;--wheat-bd:#e6c88a;
+  --pre-ink:#4e348c;--pre-bg:#ede9fa;--pre-bd:#cfc3f0;
+  --ara-ink:#115e46;--ara-bg:#e2f3ec;--ara-bd:#b3dccb;
+  --claim-ink:#992b22;--claim-bg:#fae5e3;--claim-bd:#ecbeba;
+  --shadow:0 1px 2px rgba(22,26,23,.05);--shadow-md:0 6px 20px rgba(22,26,23,.08);
+  --serif:"Newsreader","Iowan Old Style",Georgia,serif;
+  --sans:"Inter",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono","SF Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --r-sm:6px;--r-md:9px;--r-lg:13px;--r-xl:16px;
+}
+[data-theme="dark"]{
+  --paper:#101411;--surface:#171c18;--surface-2:#1f2621;--border:#2a332c;--border-hover:rgba(238,234,225,.38);--rule:#4c594f;
+  --ink:#eeeae1;--muted:#9ba49c;
+  --accent:#36b87b;--accent-hover:#45cb8c;--accent-on:#06160e;--accent-soft:rgba(54,184,123,.15);
+  --leaf:#36b87b;--leaf-soft:rgba(54,184,123,.15);
+  --wheat:#edb85c;--wheat-soft:rgba(237,184,92,.14);--wheat-bd:rgba(237,184,92,.35);
+  --pre-ink:#c8baf8;--pre-bg:rgba(154,130,232,.16);--pre-bd:rgba(154,130,232,.36);
+  --ara-ink:#6ee0b3;--ara-bg:rgba(54,184,123,.14);--ara-bd:rgba(54,184,123,.34);
+  --claim-ink:#f6a29a;--claim-bg:rgba(235,108,96,.16);--claim-bd:rgba(235,108,96,.36);
+  --shadow:0 1px 2px rgba(0,0,0,.35);--shadow-md:0 8px 24px rgba(0,0,0,.45);
+}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;font-feature-settings:"cv02","cv03","cv04","cv11";transition:background .2s ease,color .2s ease}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.58;-webkit-font-smoothing:antialiased;font-feature-settings:"cv02","cv03","cv04","cv11";transition:background .2s ease,color .2s ease}
 a{color:inherit}
 ::selection{background:var(--leaf-soft);color:var(--accent)}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--leaf);outline-offset:2px;border-radius:3px}
-.wrap{max-width:1152px;margin:0 auto;padding:0 16px;width:100%}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--leaf);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px;width:100%}
 @media (min-width:640px){.wrap{padding:0 24px}}
 @media (min-width:1024px){.wrap{padding:0 32px}}
 .mono{font-family:var(--mono)}
-.site-header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}
-.brand-mark{width:36px;height:36px;border-radius:var(--r-md);background:var(--accent);color:var(--accent-on);display:grid;place-items:center;box-shadow:var(--shadow);transition:background .15s ease;flex-shrink:0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Masthead */
+.site-header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 91%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:62px;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0;flex:1 1 auto}
+@media (min-width:860px){.brand{flex:0 0 auto}}
+.brand-mark{width:34px;height:34px;border-radius:var(--r-md);background:var(--accent);color:var(--accent-on);display:grid;place-items:center;box-shadow:var(--shadow);transition:background .15s ease;flex-shrink:0}
 .brand:hover .brand-mark{background:var(--leaf)}
-.brand-mark svg{width:20px;height:20px}
-.brand-text{display:flex;flex-direction:column;line-height:1.1;min-width:0}
-.brand-name{font-family:var(--serif);font-size:1.05rem;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
-.brand-sub{font-family:var(--mono);font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
-.nav-links{display:none;align-items:center;gap:28px;font-size:.875rem;font-weight:500;color:var(--muted)}
+.brand-mark svg{width:19px;height:19px}
+.brand-text{display:flex;flex-direction:column;line-height:1.1;min-width:0;overflow:hidden}
+.brand-name{font-family:var(--serif);font-size:1.05rem;font-weight:600;letter-spacing:-.015em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-sub{font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:420px){.brand-sub{display:none}}
+.nav-links{display:none;align-items:center;gap:26px;font-size:.875rem;font-weight:500;color:var(--muted)}
 @media (min-width:860px){.nav-links{display:flex}}
 .nav-links a{text-decoration:none;transition:color .15s ease}
-.nav-links a:hover{color:var(--ink)}
-.header-actions{display:flex;align-items:center;gap:8px}
-.icon-btn{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);color:var(--muted);cursor:pointer;transition:border-color .15s ease,color .15s ease}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--ink)}
+.header-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
+@media (min-width:640px){.header-actions{gap:8px}}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;height:36px;min-width:36px;padding:0 8px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);color:var(--muted);cursor:pointer;font-family:var(--sans);font-size:.78rem;font-weight:500;transition:border-color .15s ease,color .15s ease,background .15s ease}
 .icon-btn:hover{border-color:var(--border-hover);color:var(--ink)}
-.icon-btn svg{width:17px;height:17px}
-.menu-btn{display:inline-grid}
+.icon-btn svg{width:16px;height:16px;flex-shrink:0}
+.queue-btn .q-label{display:none}
+@media (min-width:520px){.queue-btn .q-label{display:inline}}
+.q-badge{font-family:var(--mono);font-size:.7rem;font-weight:600;padding:1px 6px;border-radius:999px;background:var(--surface-2);color:var(--muted)}
+.q-badge.has-items{background:var(--accent);color:var(--accent-on)}
+.menu-btn{display:inline-flex}
 @media (min-width:860px){.menu-btn{display:none}}
 .icon-sun{display:none}
 [data-theme="dark"] .icon-sun{display:block}
@@ -48,89 +82,246 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 @media (min-width:860px){.mobile-menu.open{display:none}}
 .mobile-menu a{padding:10px 12px;border-radius:var(--r-md);text-decoration:none;font-size:.9rem;font-weight:500;color:var(--muted)}
 .mobile-menu a:hover{background:var(--surface);color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:var(--r-md);background:var(--accent);color:var(--accent-on);font-size:.875rem;font-weight:500;text-decoration:none;border:none;cursor:pointer;box-shadow:var(--shadow);transition:background .15s ease}
+
+/* Buttons & Chips */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:var(--r-md);background:var(--accent);color:var(--accent-on);font-size:.86rem;font-weight:500;text-decoration:none;border:none;cursor:pointer;box-shadow:var(--shadow);transition:background .15s ease}
 .btn:hover{background:var(--accent-hover)}
-.btn svg{width:16px;height:16px}
-.btn-outline{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:10px 16px;border-radius:var(--r-md);border:1px solid var(--border);background:transparent;color:var(--ink);font-size:.875rem;font-weight:500;text-decoration:none;cursor:pointer;transition:border-color .15s ease,color .15s ease}
+.btn svg{width:15px;height:15px}
+.btn-outline{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:9px 14px;border-radius:var(--r-md);border:1px solid var(--border);background:transparent;color:var(--ink);font-size:.84rem;font-weight:500;text-decoration:none;cursor:pointer;transition:border-color .15s ease,color .15s ease}
 .btn-outline:hover{border-color:var(--accent);color:var(--accent)}
-.btn-outline svg{width:16px;height:16px}
+.btn-outline svg{width:15px;height:15px}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow)}
-.chip-issue{font-family:var(--mono);font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--wheat);background:var(--wheat-soft);padding:4px 10px;border-radius:var(--r-sm)}
+.chip-issue{font-family:var(--mono);font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--wheat);background:var(--wheat-soft);border:1px solid var(--wheat-bd);padding:3px 9px;border-radius:var(--r-sm)}
 .chip-cat{font-size:.72rem;font-weight:500;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px}
 [data-theme="dark"] .chip-cat{color:var(--leaf)}
 .chip-time{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-left:auto}
-.meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-bottom:14px}
 .foot-note{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--leaf);flex-shrink:0}
-.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:28px}
-.sec-title{font-family:var(--serif);font-size:clamp(1.65rem,3vw,2.1rem);font-weight:500;letter-spacing:-.02em;margin:0}
-.sec-sub{margin:6px 0 0;font-size:.9rem;color:var(--muted);max-width:60ch}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:22px}
+.sec-title{font-family:var(--serif);font-size:clamp(1.55rem,2.8vw,2rem);font-weight:500;letter-spacing:-.02em;margin:0}
+.sec-sub{margin:5px 0 0;font-size:.88rem;color:var(--muted);max-width:62ch}
 .count-badge{font-family:var(--mono);font-size:.72rem;font-weight:500;padding:4px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--muted);white-space:nowrap}
+
+/* Epistemic Badges */
+.ebadge{display:inline-flex;align-items:center;gap:4px;font-family:var(--mono);font-size:.67rem;font-weight:500;padding:2px 8px;border-radius:999px;line-height:1.4;white-space:nowrap}
+.ebadge.peer{background:var(--leaf-soft);color:var(--leaf)}
+.ebadge.preprint{background:var(--pre-bg);color:var(--pre-ink);border:1px solid var(--pre-bd)}
+.ebadge.arabidopsis{background:var(--ara-bg);color:var(--ara-ink);border:1px solid var(--ara-bd)}
+.ebadge.claim{background:var(--claim-bg);color:var(--claim-ink);border:1px solid var(--claim-bd)}
+.ebadge.partial{background:var(--wheat-soft);color:var(--wheat);border:1px solid var(--wheat-bd)}
+.ebadge.prairies{background:var(--wheat-soft);color:var(--wheat);border:1px solid var(--wheat-bd)}
+.ebadge.news{background:var(--surface-2);color:var(--muted);border:1px solid var(--border)}
+
+/* Coverage Pulse Bar (Atlas touch) */
+.pulse-bar{display:flex;height:8px;border-radius:999px;overflow:hidden;gap:2px;background:var(--surface-2)}
+.pulse-seg{display:block;height:100%;border:none;padding:0;cursor:pointer;transition:opacity .15s ease,transform .15s ease}
+.pulse-seg:hover{opacity:.82}
+.pulse-legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px;margin-top:10px}
+@media (min-width:520px){.pulse-legend{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pulse-item{display:flex;align-items:center;gap:6px;background:none;border:none;padding:2px 0;text-align:left;cursor:pointer;font-family:var(--mono);font-size:.68rem;color:var(--muted);min-width:0}
+.pulse-item:hover{color:var(--ink)}
+.pulse-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.pulse-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pulse-cnt{margin-left:auto;font-weight:600;color:var(--ink)}
+
+/* Saved Reading Queue Drawer */
+.drawer-backdrop{position:fixed;inset:0;background:rgba(10,14,11,.45);z-index:60;opacity:0;pointer-events:none;transition:opacity .18s ease}
+.drawer-backdrop.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100vw);background:var(--surface);border-left:1px solid var(--border);z-index:65;transform:translateX(100%);transition:transform .22s ease;display:flex;flex-direction:column;box-shadow:-12px 0 40px rgba(0,0,0,.18)}
+.drawer.open{transform:translateX(0)}
+.drawer-head{padding:16px 18px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.drawer-head h2{font-family:var(--serif);font-size:1.18rem;font-weight:600;margin:0}
+.drawer-head p{margin:3px 0 0;font-size:.76rem;color:var(--muted)}
+.drawer-body{flex:1;overflow-y:auto;padding:14px 18px;display:flex;flex-direction:column;gap:10px}
+.drawer-empty{text-align:center;padding:44px 16px;font-size:.82rem;color:var(--muted);line-height:1.6}
+.q-item{padding:12px 13px;border-radius:var(--r-md);background:var(--paper);border:1px solid var(--border);display:flex;flex-direction:column;gap:6px}
+.q-item-top{display:flex;align-items:center;justify-content:space-between;gap:8px;font-family:var(--mono);font-size:.67rem;color:var(--muted)}
+.q-item-title{font-family:var(--serif);font-size:.96rem;font-weight:500;line-height:1.32;text-decoration:none}
+.q-item-title:hover{color:var(--accent)}
+.q-item-acts{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:.69rem}
+.q-item-acts button{background:none;border:none;padding:0;color:var(--leaf);cursor:pointer;font:inherit}
+.q-item-acts button:hover{text-decoration:underline}
+.q-item-acts .rm{margin-left:auto;color:var(--muted)}
+.q-item-acts .rm:hover{color:var(--claim-ink)}
+.drawer-foot{padding:14px 18px;border-top:1px solid var(--border);background:var(--paper);display:flex;flex-wrap:wrap;gap:8px}
+.drawer-foot .btn{flex:1;justify-content:center;padding:9px 12px;font-size:.8rem}
+.drawer-foot .btn-sm{padding:9px 12px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);color:var(--ink);font-family:var(--mono);font-size:.74rem;cursor:pointer}
+.drawer-foot .btn-sm:hover{border-color:var(--border-hover)}
+
+/* Toast */
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(8px);z-index:80;padding:9px 16px;border-radius:999px;background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:.74rem;box-shadow:var(--shadow-md);opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* Footer */
 .site-footer{margin-top:auto;border-top:1px solid var(--border);background:var(--surface)}
-.footer-grid{display:grid;grid-template-columns:1fr;gap:28px;padding:48px 0}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:28px;padding:44px 0}
 @media (min-width:768px){.footer-grid{grid-template-columns:1.6fr 1fr 1fr}}
 .footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
 .footer-brand span{font-family:var(--serif);font-size:1.1rem;font-weight:600}
-.footer-about{margin:0;font-size:.85rem;line-height:1.65;color:var(--muted);max-width:56ch}
+.footer-about{margin:0;font-size:.84rem;line-height:1.65;color:var(--muted);max-width:56ch}
 .footer-h{font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:0 0 12px}
-.footer-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:.85rem;color:var(--muted)}
+.footer-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:.84rem;color:var(--muted)}
 .footer-list a{text-decoration:none}
 .footer-list a:hover{color:var(--accent)}
-.footer-bar{border-top:1px solid var(--border);padding:18px 0;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.footer-bar{border-top:1px solid var(--border);padding:16px 0;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
 
-.issue-hero{padding:40px 0 36px;border-bottom:1px solid var(--border)}
-.lead-card{padding:28px}
-@media (min-width:640px){.lead-card{padding:34px}}
-.lead-title{font-family:var(--serif);font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:500;line-height:1.16;letter-spacing:-.02em;margin:0 0 18px}
+/* Dateline Strip */
+.dateline{border-bottom:1px solid var(--border);background:var(--surface)}
+.dateline-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:9px 0;font-family:var(--mono);font-size:.69rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.dateline-links{display:flex;align-items:center;gap:12px}
+.dateline-links a{text-decoration:none;color:var(--muted)}
+.dateline-links a:hover{color:var(--accent)}
+
+/* 2-Column Broadsheet Issue Hero */
+.issue-hero{padding:28px 0 32px;border-bottom:1px solid var(--border)}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:22px}
+@media (min-width:1024px){.hero-grid{grid-template-columns:1.75fr 1fr;gap:26px;align-items:start}}
+.lead-card{padding:26px}
+@media (min-width:640px){.lead-card{padding:32px}}
+.lead-title{font-family:var(--serif);font-size:clamp(1.65rem,3.2vw,2.4rem);font-weight:500;line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
 .lead-title a{text-decoration:none}
 .lead-title a:hover{color:var(--accent)}
-.lead-summary{font-size:1.02rem;line-height:1.68;color:var(--muted);margin:0 0 26px;max-width:76ch}
-.lead-metrics{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
-.metric{font-family:var(--mono);font-size:.74rem;padding:5px 10px;border-radius:var(--r-sm);background:var(--surface-2);border:1px solid var(--border);color:var(--muted)}
-.metric.caveat{background:var(--wheat-soft);border-color:var(--wheat);color:var(--wheat);font-weight:500}
-.lead-foot{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding-top:22px;border-top:1px solid var(--border)}
-.notes{padding:40px 0 8px}
-.notes-grid{display:grid;grid-template-columns:1fr;gap:14px}
-@media (min-width:900px){.notes-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.note{padding:20px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow)}
-.note-kicker{display:inline-block;font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--leaf);background:var(--leaf-soft);padding:3px 7px;border-radius:4px;margin-bottom:10px}
-.note p{margin:0;font-size:.85rem;line-height:1.6;color:var(--muted)}
-.tabstrip{position:sticky;top:64px;z-index:30;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border);margin-top:40px}
-.tabstrip-inner{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:8px 0}
-.tabstrip-inner::-webkit-scrollbar{display:none}
-.tab{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:var(--r-md);border:1px solid transparent;background:transparent;color:var(--muted);font-family:var(--sans);font-size:.875rem;font-weight:500;cursor:pointer;white-space:nowrap;transition:all .15s ease}
-.tab:hover{background:var(--surface);color:var(--ink)}
-.tab.active{background:var(--accent);border-color:var(--accent);color:var(--accent-on)}
-.tab .n{font-family:var(--mono);font-size:.72rem;opacity:.8}
-.panel{padding:32px 0 0;scroll-margin-top:120px}
-.panel-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;padding-bottom:10px;margin-bottom:18px;border-bottom:1px solid var(--border)}
-.panel-head h2{font-family:var(--serif);font-size:1.5rem;font-weight:500;margin:0}
+.lead-summary{font-size:.99rem;line-height:1.68;color:var(--muted);margin:0 0 22px;max-width:74ch}
+.lead-metrics{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.metric{font-family:var(--mono);font-size:.73rem;padding:4px 10px;border-radius:var(--r-sm);background:var(--surface-2);border:1px solid var(--border);color:var(--muted)}
+.metric.caveat{background:var(--wheat-soft);border-color:var(--wheat-bd);color:var(--wheat);font-weight:500}
+.lead-foot{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding-top:18px;border-top:1px solid var(--border)}
+
+/* Hero Right Rail: Coverage Pulse + Clickable Signals */
+.hero-side{display:flex;flex-direction:column;gap:14px}
+.pulse-card{padding:16px 18px}
+.pulse-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.pulse-head strong{color:var(--accent)}
+.signals-stack{display:flex;flex-direction:column;gap:10px}
+.note-card{display:block;padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow);text-decoration:none;transition:border-color .15s ease,transform .15s ease}
+.note-card:hover{border-color:var(--leaf);transform:translateY(-1px)}
+.note-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}
+.note-kicker{display:inline-block;font-family:var(--mono);font-size:.65rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--leaf);background:var(--leaf-soft);padding:2px 7px;border-radius:4px}
+.note-jump{font-family:var(--mono);font-size:.66rem;color:var(--muted)}
+.note-card:hover .note-jump{color:var(--leaf)}
+.note-card p{margin:0;font-size:.83rem;line-height:1.55;color:var(--muted)}
+
+/* Sticky BioIntel Triage Command Dock */
+.triage-dock{position:sticky;top:62px;z-index:30;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:12px 0}
+.triage-inner{display:flex;flex-direction:column;gap:10px}
+.sec-pills{display:flex;flex-wrap:wrap;gap:6px}
+@media (max-width:639px){.sec-pills{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.sec-pills::-webkit-scrollbar{display:none}}
+.stab{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);color:var(--muted);font-family:var(--sans);font-size:.82rem;font-weight:500;cursor:pointer;white-space:nowrap;transition:all .15s ease;flex-shrink:0}
+.stab:hover{border-color:var(--border-hover);color:var(--ink)}
+.stab.active{background:var(--accent);border-color:var(--accent);color:var(--accent-on)}
+.stab .sdot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.stab.active .sdot{background:currentColor!important}
+.stab .n{font-family:var(--mono);font-size:.7rem;opacity:.8}
+
+/* Search + Epistemic Filter Row */
+.filter-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.in-search{position:relative;flex:1 1 240px;min-width:220px}
+.in-search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:14px;height:14px;color:var(--muted);pointer-events:none}
+.in-search input{width:100%;padding:7px 12px 7px 32px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);color:var(--ink);font-family:var(--sans);font-size:.82rem;outline:none}
+.in-search input:focus{border-color:var(--leaf);box-shadow:0 0 0 3px var(--leaf-soft)}
+.ep-chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.ep-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--muted);font-family:var(--mono);font-size:.69rem;cursor:pointer;transition:all .15s ease;white-space:nowrap}
+.ep-btn:hover{border-color:var(--border-hover);color:var(--ink)}
+.ep-btn.active-peer{background:var(--accent);border-color:var(--accent);color:var(--accent-on)}
+.ep-btn.active-pre{background:var(--pre-bg);border-color:var(--pre-bd);color:var(--pre-ink);font-weight:600}
+.ep-btn.active-claim{background:var(--claim-bg);border-color:var(--claim-bd);color:var(--claim-ink);font-weight:600}
+.ep-btn.active-ara{background:var(--ara-bg);border-color:var(--ara-bd);color:var(--ara-ink);font-weight:600}
+.ep-btn.active-saved{background:var(--wheat-soft);border-color:var(--wheat-bd);color:var(--wheat);font-weight:600}
+.density-switch{display:inline-flex;padding:2px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);margin-left:auto}
+.dbtn{padding:4px 9px;border-radius:5px;border:none;background:transparent;color:var(--muted);font-family:var(--mono);font-size:.68rem;cursor:pointer}
+.dbtn.active{background:var(--accent);color:var(--accent-on)}
+
+/* Evidence Breakdown + Species/Gene Spotlight Strip */
+.intel-strip{margin-top:20px;padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+.ev-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.ev-title{font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ev-bar-wrap{display:flex;align-items:center;gap:10px;flex:1;max-width:460px;min-width:180px}
+.ev-bar{flex:1;height:7px;border-radius:999px;overflow:hidden;display:flex;gap:1px;background:var(--surface-2)}
+.ev-stats{display:flex;flex-wrap:wrap;gap:10px;font-family:var(--mono);font-size:.68rem;color:var(--muted)}
+.ev-stats span{display:inline-flex;align-items:center;gap:5px}
+.ev-sw{width:7px;height:7px;border-radius:2px;display:inline-block}
+.spotlight-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:10px;border-top:1px solid var(--border)}
+.spot-kicker{font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.ent-pill{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;border:1px solid var(--border);background:var(--paper);color:var(--ink);font-size:.76rem;font-style:italic;cursor:pointer;transition:all .15s ease}
+.ent-pill:hover{border-color:var(--leaf)}
+.ent-pill.active{background:var(--accent);border-color:var(--accent);color:var(--accent-on)}
+.ent-pill .ec{font-family:var(--mono);font-style:normal;font-size:.65rem;opacity:.75}
+
+/* Feed Status & Active Filter Banner */
+.feed-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:20px 0 12px;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.clear-btn{background:none;border:1px solid var(--border);border-radius:var(--r-sm);padding:3px 9px;font-family:var(--mono);font-size:.69rem;color:var(--ink);cursor:pointer}
+.clear-btn:hover{border-color:var(--leaf);color:var(--leaf)}
+
+/* Section Group & Item Cards */
+.sec-block{margin-bottom:32px;scroll-margin-top:190px}
+.sec-block[hidden]{display:none}
+.panel-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 14px;padding-bottom:9px;margin-bottom:14px;border-bottom:2px solid var(--border)}
+.panel-head-l{display:flex;align-items:center;gap:9px}
+.panel-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.panel-head h2{font-family:var(--serif);font-size:1.45rem;font-weight:500;margin:0}
 .panel-head p{margin:0;font-size:.82rem;color:var(--muted)}
-.items{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
-.item{padding:20px 22px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:9px;transition:border-color .15s ease}
+.items{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
+
+.item{padding:19px 21px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow);display:grid;grid-template-columns:1fr;gap:12px;transition:border-color .15s ease}
+@media (min-width:760px){.item.has-metric{grid-template-columns:1fr auto;align-items:start;gap:18px}}
 .item:hover{border-color:var(--border-hover)}
-.item-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
-.item-no{color:var(--leaf);font-weight:600}
-.item-title{font-family:var(--serif);font-size:1.2rem;font-weight:500;line-height:1.3;margin:0;max-width:64ch}
+.item[hidden]{display:none}
+.item-main{display:flex;flex-direction:column;gap:8px;min-width:0}
+.item-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 9px;font-family:var(--mono);font-size:.71rem;color:var(--muted)}
+.item-no{font-weight:600}
+.item-title{font-family:var(--serif);font-size:1.18rem;font-weight:500;line-height:1.3;margin:0;max-width:68ch}
 .item-title a{text-decoration:none}
 .item-title a:hover{color:var(--accent)}
-.item-sum{margin:0;font-size:.93rem;line-height:1.65;color:var(--muted);max-width:84ch}
-.item-src{align-self:flex-start;font-family:var(--mono);font-size:.73rem;color:var(--leaf);text-decoration:none}
+.item-sum{margin:0;font-size:.92rem;line-height:1.65;color:var(--muted);max-width:82ch}
+.item-foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding-top:4px;font-family:var(--mono);font-size:.71rem}
+.item-src{color:var(--leaf);text-decoration:none;font-weight:500}
 .item-src:hover{text-decoration:underline}
-.panel-empty{margin:0;padding:40px 24px;text-align:center;color:var(--muted);font-size:.875rem;background:var(--surface);border:1px dashed var(--border);border-radius:var(--r-lg)}
-.issuenav{display:grid;grid-template-columns:1fr;gap:12px;margin:44px 0 56px}
+.act-link{background:none;border:none;padding:0;font:inherit;color:var(--muted);cursor:pointer}
+.act-link:hover{color:var(--ink);text-decoration:underline}
+.item-ents{display:flex;flex-wrap:wrap;gap:5px}
+.item-ent{background:var(--surface-2);border:1px solid var(--border);border-radius:4px;padding:1px 6px;font-family:var(--sans);font-style:italic;font-size:.72rem;color:var(--muted);cursor:pointer}
+.item-ent:hover{border-color:var(--leaf);color:var(--ink)}
+
+/* Right-Margin Quantitative Metric & Bookmark */
+.item-rail{display:flex;align-items:center;gap:8px;justify-content:space-between}
+@media (min-width:760px){.item-rail{flex-direction:column;align-items:flex-end;justify-content:flex-start;min-width:118px}}
+.stat-box{padding:6px 10px;border-radius:var(--r-md);background:var(--paper);border:1px solid var(--border);text-align:left}
+@media (min-width:760px){.stat-box{text-align:right;max-width:155px}}
+.stat-val{font-family:var(--mono);font-size:.76rem;font-weight:600;color:var(--ink);line-height:1.25}
+.stat-lbl{font-family:var(--mono);font-size:.62rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.save-btn{display:inline-flex;align-items:center;gap:5px;padding:6px 9px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--paper);color:var(--muted);font-family:var(--mono);font-size:.69rem;cursor:pointer;transition:all .15s ease}
+.save-btn:hover{border-color:var(--leaf);color:var(--ink)}
+.save-btn.saved{background:var(--accent-soft);border-color:var(--leaf);color:var(--accent);font-weight:600}
+.save-btn svg{width:14px;height:14px}
+.save-btn.saved svg{fill:currentColor}
+
+/* Compact Triage Mode (BioIntel 120-item speed mode) */
+.compact-mode .items{gap:6px}
+.compact-mode .item{padding:11px 15px;gap:6px;cursor:pointer}
+.compact-mode .item-title{font-size:1rem}
+.compact-mode .item-sum,.compact-mode .item-ents,.compact-mode .stat-lbl{display:none}
+.compact-mode .item.expanded .item-sum,.compact-mode .item.expanded .item-ents{display:flex;display:block}
+.compact-mode .item.expanded .item-ents{display:flex}
+.compact-mode .item-main{cursor:pointer}
+.compact-mode .stat-box{padding:3px 8px}
+
+.panel-empty{margin:0;padding:36px 20px;text-align:center;color:var(--muted);font-size:.86rem;background:var(--surface);border:1px dashed var(--border);border-radius:var(--r-lg)}
+.issuenav{display:grid;grid-template-columns:1fr;gap:12px;margin:40px 0 54px}
 @media (min-width:640px){.issuenav{grid-template-columns:repeat(3,1fr)}}
 .navcard{display:flex;flex-direction:column;gap:3px;padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);text-decoration:none;transition:border-color .15s ease}
 .navcard:hover{border-color:var(--leaf)}
 .navcard .k{font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .navcard .v{font-size:.9rem;font-weight:500}
+
 @media print{
- .site-header,.tabstrip,.issuenav,.icon-btn{display:none!important}
- [role=tabpanel][hidden]{display:block!important}
- body{background:#fff;color:#000}
- .item,.lead-card,.note{break-inside:avoid;border-color:#ccc;box-shadow:none}
- .item-title a::after{content:" (" attr(href) ")";font:8pt var(--mono);color:#555;word-break:break-all}
+  .site-header,.dateline,.triage-dock,.intel-strip,.feed-bar,.issuenav,.icon-btn,.save-btn,.act-link,.drawer,.drawer-backdrop,.toast{display:none!important}
+  .sec-block[hidden],.item[hidden]{display:block!important}
+  .compact-mode .item-sum{display:block!important}
+  body{background:#fff;color:#000}
+  .item,.lead-card,.note-card{break-inside:avoid;border-color:#ccc;box-shadow:none}
+  .item-title a::after{content:" (" attr(href) ")";font:8pt var(--mono);color:#555;word-break:break-all}
 }
 </style></head><body>
 <header class="site-header">
@@ -142,6 +333,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
       </a>
       <nav class="nav-links" aria-label="Primary"><a href="../index.html#latest">Latest</a><a href="../index.html#archive">Archive</a><a href="../index.html#topics">Topics</a><a href="../index.html#about">About</a></nav>
       <div class="header-actions">
+        <button id="queueToggle" class="icon-btn queue-btn" type="button" aria-label="Open saved reading queue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span class="q-label">Queue</span><span id="queueBadge" class="q-badge">0</span>
+        </button>
         <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle colour theme"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
         <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
@@ -151,8 +345,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
     <nav id="mobileMenu" class="mobile-menu" aria-label="Mobile"><a href="../index.html#latest">Latest</a><a href="../index.html#archive">Archive</a><a href="../index.html#topics">Topics</a><a href="../index.html#about">About</a></nav>
   </div>
 </header>
+<div class="dateline"><div class="wrap"><div class="dateline-inner">
+  <span>Issue No. 015 &middot; Thursday, 12 November 2026 &middot; 30 items checked</span>
+  <div class="dateline-links"><a href="briefing_2026_11_10.html">&#8592; Prev</a><a href="../index.html#archive">All issues</a><a href="briefing_2026_11_13.html">Next &#8594;</a></div>
+</div></div></div>
 <main>
-  <section class="issue-hero"><div class="wrap">
+  <section class="issue-hero"><div class="wrap"><div class="hero-grid">
     <article class="card lead-card">
       <div>
         <div class="meta-row">
@@ -166,14 +364,56 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
       </div>
       <div class="lead-foot">
         <a class="btn" href="https://doi.org/10.1038/s41586-026-11259-z" target="_blank" rel="noopener">Read at doi.org<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-        <span class="foot-note"><span class="dot"></span>30 items &middot; 3 sections &middot; Thursday, 12 November 2026</span>
+        <span class="foot-note"><span class="dot"></span>30 items &middot; 3 sections &middot; keys 0&#8211;3 &amp; / to search</span>
       </div>
     </article>
-  </div></section>
-  <div class="wrap"><section class="notes"><div class="sec-head"><div><h2 class="sec-title">Also in this issue</h2><p class="sec-sub">What else the 30 items add up to.</p></div></div><div class="notes-grid"><article class="note"><span class="note-kicker">Plant science</span><p>Two other papers today put phase separation at the centre of hormone control: KAKU4 condensates restrain jasmonate signalling in <i>Arabidopsis</i>, while NIB1 condensates do the opposite for immunity in rice.</p></article><article class="note"><span class="note-kicker">Biotech</span><p>Defence chemistry is becoming engineerable from both ends, with <i>CsbHLH92</i> raising citrus limonoids on overexpression and a three-target fusion dsRNA killing 69.1 to 93.4% of three rice pests in the laboratory.</p></article><article class="note"><span class="note-kicker">Prairies</span><p>Two new oat grain cadmium QTL from 596 Nordic breeding lines explain 34.69% and 27.92% of the variation, which is relevant to oat growers facing tightening grain cadmium limits (my inference, the trials were Swedish).</p></article></div></section></div>
-  <div class="tabstrip"><div class="wrap"><div class="tabstrip-inner" role="tablist" aria-label="Briefing sections"><button class="tab active" role="tab" id="t-plant" aria-controls="p-plant" aria-selected="true" data-k="plant">Plant Sciences<span class="n">10</span></button><button class="tab" role="tab" id="t-biotech" aria-controls="p-biotech" aria-selected="false" tabindex=-1 data-k="biotech">Biotechnology<span class="n">10</span></button><button class="tab" role="tab" id="t-ag" aria-controls="p-ag" aria-selected="false" tabindex=-1 data-k="ag">Agriculture<span class="n">10</span></button></div></div></div>
-  <div class="wrap">
-    <section class="panel" role="tabpanel" id="p-plant" aria-labelledby="t-plant"><div class="panel-head"><h2>Plant Sciences</h2><p>Physiology, genomics, pathology and development</p></div><ol class="items"><li class="item"><div class="item-top"><span class="item-no">01</span><span>Nature</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1038/s41586-026-11259-z" target="_blank" rel="noopener">Rice NIB1 senses cyclic nucleotides made by a stink bug salivary RNase</a></h3><p class="item-sum">The glycine-rich RNA-binding protein NIB1 in rice binds 2',3'-cAMP, 2',3'-cGMP and the dinucleotide ApG&gt;p made by a T2 ribonuclease in green stink bug saliva. Binding promotes nuclear condensates that recruit the immune regulator <i>EDS1</i> and activate defence, and applying the three products alone elicits NIB1 and <i>EDS1</i> dependent responses. Sucking insects appear to betray themselves through their own digestive enzymes, although the work reports mechanism and elicitor assays rather than field protection.</p><a class="item-src" href="https://doi.org/10.1038/s41586-026-11259-z" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">02</span><span>New Phytologist</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/nph.71731" target="_blank" rel="noopener">A <i>ZmNAC41</i>, <i>ZmABC</i> and <i>ZmCP</i> module gives jasmonate-linked resistance to southern corn rust</a></h3><p class="item-sum">On infection by <i>Puccinia polysora</i>, the NAC factor <i>ZmNAC41</i> directly activates the PADRE-domain gene <i>ZmABC</i>, whose product binds the cysteine protease <i>ZmCP</i>. Silencing any one of the three genes weakened jasmonate responses and rust resistance. Natural variation analysis found elite haplotype combinations of all three genes significantly associated with better field resistance, giving breeders concrete targets.</p><a class="item-src" href="https://doi.org/10.1111/nph.71731" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">03</span><span>Advanced Science</span><time datetime="2026-11-10">10 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1002/advs.202523671" target="_blank" rel="noopener">A promoter InDel in <i>ZmASB1</i> links root tryptophan, auxin and drought tolerance in maize</a></h3><p class="item-sum">Profiling 18 free amino acids in the roots of 192 maize inbreds gave 118 metabolite QTLs and prioritised <i>ZmASB1</i>, the anthranilate synthase beta subunit, as a driver of tryptophan levels. A 5-bp insertion or deletion 178 bp upstream alters binding of the factor <i>ZmDOF17</i>, and overexpression lines grew more root and tolerated drought better while the mutant did worse. The favourable allele is enriched in modern inbreds relative to teosinte and landraces; the drought phenotypes are from seedlings.</p><a class="item-src" href="https://doi.org/10.1002/advs.202523671" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">04</span><span>Plant Communications</span><time datetime="2026-11-12">12 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.xplc.2026.102166" target="_blank" rel="noopener">Citrus gained three genes to make limonoids, and <i>CsbHLH92</i> switches them on</a></h3><p class="item-sum">Metabolite profiling of 134 citrus and related accessions plus genomes of 12 species in the orange subfamily show limonin, nomilin and obacunone appearing with citrus-specific acquisition of <i>CYP88A51</i>, <i>CYP716AC1</i> and limonoid furan synthase, while the upstream cyclase <i>OSC1</i> is conserved. The factor <i>CsbHLH92</i> directly activates these genes and its overexpression sharply raised limonin and nomilin. Phosphorylation by CsMPK7 damps it during leaf senescence, when pests are less interested in the leaves.</p><a class="item-src" href="https://doi.org/10.1016/j.xplc.2026.102166" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">05</span><span>Molecular Plant Pathology</span><time datetime="2026-11-10">10 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/mpp.70361" target="_blank" rel="noopener">A noncanonical peptide cut from the <i>PSK3</i> precursor strengthens antiviral defence in tobacco</a></h3><p class="item-sum">Peptidomics across three tobacco cultivars with high, moderate and no resistance to potato virus Y identified a peptide from outside the conserved YIYTQ motif of the <i>PSK3</i> precursor. It rapidly activates MPK3 and MPK6 phosphorylation and a transient ROS burst, with <i>NbSnRK2</i> and <i>NbACS1</i> contributing, and both overexpression and external application raised resistance to several viruses. Disrupting the precursor increased susceptibility and shoot branching. PubMed carries only a November 2026 issue date.</p><a class="item-src" href="https://doi.org/10.1111/mpp.70361" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">06</span><span>Plant Science</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.plantsci.2026.113587" target="_blank" rel="noopener">Root proton pumps help rice take up iron in alkaline conditions</a></h3><p class="item-sum">Phosphorus deprivation raised plasma membrane H+-ATPase expression (<i>OSA1</i> and <i>OSA8</i>), protein abundance and activating phosphorylation in rice roots, and eased chlorosis at pH 7.5 with more chlorophyll and soluble iron. <i>OSA1</i> overexpression lines were less chlorotic under alkaline conditions, while <i>osirt1</i>, <i>osirt2</i>, <i>osysl15</i> and <i>osiro2</i> mutants were more so. The authors conclude that Strategy I-like proton extrusion matters for iron uptake even in a grass; the work is in controlled solution culture.</p><a class="item-src" href="https://doi.org/10.1016/j.plantsci.2026.113587" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">07</span><span>Cell Reports</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.celrep.2026.118298" target="_blank" rel="noopener">A fungal phosphate regulator decides when <i>Colletotrichum tofieldiae</i> colonises roots</a></h3><p class="item-sum">In a conditionally pathogenic <i>C. tofieldiae</i> strain, the effector NFC1 is controlled by temperature and by the host's internal phosphate status, and it promotes infection when phosphate is sufficient. Under phosphate starvation the fungal regulator CtPHO4 represses <i>NFC1</i> and colonisation while turning on fungal starvation genes. Part of the machinery is shared with a beneficial strain, tying nutrient status to the switch between helpful and harmful lifestyles.</p><a class="item-src" href="https://doi.org/10.1016/j.celrep.2026.118298" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">08</span><span>Plant Communications</span><time datetime="2026-11-09">9 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.xplc.2026.102194" target="_blank" rel="noopener">The nuclear lamina protein KAKU4 restrains jasmonate signalling through condensates</a></h3><p class="item-sum">Loss of KAKU4 made plants hypersensitive to jasmonate, with stronger root growth inhibition and higher pathogen resistance. KAKU4 associates with MYC2 and JAZ3 and undergoes phase separation into nuclear-peripheral condensates that stabilise JAZ3 and limit MYC2 DNA binding and transcription. Jasmonate drives proteasomal turnover of KAKU4 while MYC2 later reactivates it, forming a delayed brake. The work is <i>Arabidopsis</i> only.</p><a class="item-src" href="https://doi.org/10.1016/j.xplc.2026.102194" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">09</span><span>Plant, Cell &amp; Environment</span><time datetime="2026-11-10">10 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/pce.71015" target="_blank" rel="noopener"><i>MdMYB1R1</i> activates <i>MdMAPKKK18</i> to protect apple from trunk canker fungi</a></h3><p class="item-sum">Proteomics of apple twigs infected with <i>Valsa mali</i> found 904 differentially expressed proteins, among them the strongly induced MYB factor <i>MdMYB1R1</i>. Stable overexpression in apple raised resistance to both <i>V. mali</i> and <i>Botryosphaeria dothidea</i>, while silencing impaired it. DAP-seq and reporter assays show it binds and activates the <i>MdMAPKKK18</i> promoter, but that gene only partly rescued silenced plants, so additional defence pathways are involved.</p><a class="item-src" href="https://doi.org/10.1111/pce.71015" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">10</span><span>Science Advances</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1126/sciadv.aej8837" target="_blank" rel="noopener">A 2.25 angstrom structure shows how an early streptophyte alga harvested light</a></h3><p class="item-sum">Cryo-EM of a photosystem II, LHCII and LHCP supercomplex from a basal streptophyte reveals a nearly complete set of land-plant PSII core subunits, so much of that framework was in place before the move to land. Two ancestral LHCP monomers flank CP29 and bind an unusually high seven carotenoids each, including marine-type siphonaxanthin and siphonein that widen blue-green absorption. The LHCII trimer shows a chlorophyll macrocluster and a 96-femtosecond energy transfer step.</p><a class="item-src" href="https://doi.org/10.1126/sciadv.aej8837" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li></ol></section><section class="panel" role="tabpanel" id="p-biotech" aria-labelledby="t-biotech" hidden><div class="panel-head"><h2>Biotechnology</h2><p>Gene editing, biologicals, regulation and industry</p></div><ol class="items"><li class="item"><div class="item-top"><span class="item-no">01</span><span>Molecular Plant</span><time datetime="2026-11-10">10 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.molp.2026.11.003" target="_blank" rel="noopener">HiEGP folds environment data into genomic prediction for 1,421 soybean genebank accessions</a></h3><p class="item-sum">The authors assembled six breeding traits for 1,421 diverse soybean accessions across nine locations spanning latitudes 28.53 to 45.64 degrees, with bioclimatic and soil covariates. Their hierarchical framework reached average trait-wise correlations of 0.871 for untested genotypes in observed environments and 0.775 in unobserved ones, and 0.70 to 0.81 for 100-seed weight in an external USDA panel. Environment-response GWAS recovered known maturity loci and flagged 175 candidate regions, with some supported by mutant phenotypes.</p><a class="item-src" href="https://doi.org/10.1016/j.molp.2026.11.003" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">02</span><span>GM Crops &amp; Food</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1080/21645698.2026.2753273" target="_blank" rel="noopener">Fusion-gene GM maize LD05 speeds stacking of insect resistance and herbicide tolerance</a></h3><p class="item-sum">Traits from LD05, a Chinese event carrying a fusion insecticidal gene and already holding a biosafety certificate, were introgressed into the elite inbreds Qixi5101 and DH382 by backcrossing with marker-assisted selection. The team reports better breeding efficiency than LCV01, which carries two separate insect resistance genes, and tolerance of four times the recommended medium dose of glufosinate. Hybrids Ludan509 and Denghai605 are said to hold their original yield, which is the developers' own assessment.</p><a class="item-src" href="https://doi.org/10.1080/21645698.2026.2753273" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">03</span><span>Theoretical and Applied Genetics</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1007/s00122-026-05427-y" target="_blank" rel="noopener">Two major QTL control cadmium accumulation in oat grain</a></h3><p class="item-sum">GWAS on 596 of 620 Nordic spring oat breeding lines, field tested in Sweden from 2015 to 2021, found two new grain cadmium QTL on chromosomes 3D and 4A explaining 34.69% and 27.92% of phenotypic variation. Effects that large suggest breeding could complement soil management as food oat demand grows. The same panel yielded 15 and 6 marker trait associations for thousand kernel weight and hectolitre weight.</p><a class="item-src" href="https://doi.org/10.1007/s00122-026-05427-y" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">04</span><span>Theoretical and Applied Genetics</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1007/s00122-026-05433-0" target="_blank" rel="noopener">The Tudor-domain gene <i>CaTdp1</i> underlies pepper immunity to <i>Phytophthora capsici</i> race 3</a></h3><p class="item-sum">The inbred line ZCM334 is completely immune to races 1, 2 and 3 of <i>P. capsici</i>, and its race 3 resistance is controlled by a single dominant locus. BSA-seq and fine mapping in a near-isogenic line narrowed the interval to the single candidate <i>CaTdp1</i>, strongly upregulated 24 to 48 hours after inoculation, with SNPs and InDels in coding and promoter regions between immune and susceptible parents. Virus-induced silencing increased susceptibility.</p><a class="item-src" href="https://doi.org/10.1007/s00122-026-05433-0" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">05</span><span>Journal of Agricultural and Food Chemistry</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1021/acs.jafc.6c11603" target="_blank" rel="noopener">Fusion dsRNA hits three rice pests at once and improves RNAi efficiency</a></h3><p class="item-sum">Screening in <i>Tribolium castaneum</i> picked three effective target genes, and a construct joining 200 bp of each silenced most stably with an LD50 well below single-gene dsRNA. A fusion dsRNA aimed at <i>Nilaparvata lugens</i>, <i>Locusta migratoria</i> and <i>Sogatella furcifera</i> killed 69.1%, 71.3% and 93.4% of them respectively, beating naked dsRNA, and was reported safe for the non-target organisms tested. Efficacy was measured in the laboratory, not in the field.</p><a class="item-src" href="https://doi.org/10.1021/acs.jafc.6c11603" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">06</span><span>Plant Science</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.plantsci.2026.113589" target="_blank" rel="noopener">A rare mutation in <i>CsCYP90A1</i> gives cucumber a super-compact architecture</a></h3><p class="item-sum">Mapping with 620 F2 plants placed the recessive <i>scp-5</i> mutation in a 141.84 kb interval on chromosome 5, where an A to T change swaps a conserved lysine for asparagine in the brassinosteroid gene <i>CsCYP90A1</i>. The variant was absent from 382 cucumber accessions. Silencing reproduced the dwarf phenotype and brassinolide partly rescued it, which matters for high-density and mechanised cucumber production.</p><a class="item-src" href="https://doi.org/10.1016/j.plantsci.2026.113589" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">07</span><span>Plant Biotechnology Journal</span><time datetime="2026-11-10">10 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/pbi.70789" target="_blank" rel="noopener">Editing <i>DMP8</i> induces haploids in planta in fountain grass</a></h3><p class="item-sum">The authors report in planta haploid induction in <i>Pennisetum alopecuroides</i> by genome editing of <i>DMP8</i>, extending a system developed in maize and other crops to an ornamental and forage grass. Haploid induction lines shorten the route to doubled haploid inbreds, which is a bottleneck in outcrossing grasses. No abstract was posted with the PubMed record, so only the title claim can be reported here.</p><a class="item-src" href="https://doi.org/10.1111/pbi.70789" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">08</span><span>Molecular Plant</span><time datetime="2026-11-10">10 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.molp.2026.11.002" target="_blank" rel="noopener">Chromosome rearrangements steer which wild-relative segments reach wheat</a></h3><p class="item-sum">The study reports that chromosomal rearrangements and sequence similarity drive preferential allosyndetic introgression from a wild relative into wheat, meaning alien segments do not enter the genome at random. That matters for pre-breeding, where unwanted linked material often travels with a target gene. No abstract accompanied the PubMed record, so the numbers behind the claim are not available here.</p><a class="item-src" href="https://doi.org/10.1016/j.molp.2026.11.002" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">09</span><span>Plant Communications</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.xplc.2026.102197" target="_blank" rel="noopener">A peptide encoded inside rice pri-miR160 acts on immunity independently of the miRNA</a></h3><p class="item-sum">The authors report that miPEP160, a small peptide encoded in the primary transcript of rice <i>miR160</i>, regulates immunity and growth separately from miR160 itself. Peptides hidden in miRNA precursors are a young field, and a rice case with an immunity phenotype would widen the toolkit for engineering defence without changing the miRNA. PubMed has no abstract for the record yet, so this rests on the title alone.</p><a class="item-src" href="https://doi.org/10.1016/j.xplc.2026.102197" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">10</span><span>BMC Plant Biology</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1186/s12870-026-09766-2" target="_blank" rel="noopener">Nineteen beet mitochondrial genomes map the sequences behind cytoplasmic male sterility</a></h3><p class="item-sum">Complete mitochondrial assemblies for 19 accessions covering sugar, table, fodder and leaf beet plus a wild beet ranged from 344 to 381 kb, with the wild beet largest and most repetitive, and all shared 53 core genes. The sterility-associated sequence preSatp6 appeared only in sterile lines and not in wild beet, and sterile lines showed faster substitution rates. The survey also found 809 plastid to mitochondrion transfers. Hybrid beet seed production depends on this cytoplasm.</p><a class="item-src" href="https://doi.org/10.1186/s12870-026-09766-2" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li></ol></section><section class="panel" role="tabpanel" id="p-ag" aria-labelledby="t-ag" hidden><div class="panel-head"><h2>Agriculture</h2><p>Crops, markets, policy and the prairie harvest</p></div><ol class="items"><li class="item"><div class="item-top"><span class="item-no">01</span><span>Plant Disease</span><time datetime="2026-11-10">10 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1094/PDIS-08-26-1659-RE" target="_blank" rel="noopener">In-furrow <i>Bacillus</i> treatments lifted peanut yield 11.5 to 17.3% alongside chlorothalonil</a></h3><p class="item-sum">Four field trials over three years in South Carolina tested commercial <i>Bacillus</i> products with strains D747 and QST713, two local <i>B. amyloliquefaciens</i> isolates and phorate, applied in furrow or as broadcast sprays ahead of standard chlorothalonil programmes for late leaf spot. In-furrow treatments did not cut disease incidence below chlorothalonil alone but significantly reduced defoliation and raised pod yield by 11.5 to 17.3%, while chlorothalonil alone gave no yield gain over untreated. Foliar <i>Bacillus</i> applications performed worse than chlorothalonil.</p><a class="item-src" href="https://doi.org/10.1094/PDIS-08-26-1659-RE" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">02</span><span>Pest Management Science</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1002/ps.71464" target="_blank" rel="noopener">Prothioconazole enantiomers degrade unevenly in wheat and paddy systems</a></h3><p class="item-sum">Field trials in wheat and soil and in rice, paddy water and sediment tracked both enantiomers of prothioconazole and of its metabolite prothioconazole-desthio. R-prothioconazole degraded preferentially, so S-prothioconazole accumulated to enantiomer fractions up to 0.64 in wheat plants and soil and 0.56 to 0.63 in the rice system, while the desthio metabolite enriched to 0.67 and 0.72 in wheat and rice plants. Final residues in wheat flour, rice grain and rice husk were all below the 0.005 mg/kg quantification limit.</p><a class="item-src" href="https://doi.org/10.1002/ps.71464" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">03</span><span>Plant Disease</span><time datetime="2026-11-10">10 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1094/PDIS-08-26-1634-RE" target="_blank" rel="noopener">Apple bitter rot fungi in Korea cross-infect walnut and black locust and stall above 35 degrees</a></h3><p class="item-sum">Surveys of symptomatic apple fruit in four Korean provinces from 2020 to 2023 yielded 783 <i>Colletotrichum</i> isolates, with groups matching <i>C. siamense</i> and <i>C. fructicola</i> dominant among seven species confirmed by multilocus phylogenetics. Growth and lesion development peaked at 20 to 30 degrees, with upper 50% reduction temperatures of 29.66 to 36.58 degrees and nothing at 40 degrees. Cross-infection tests with 27 isolates showed two-way pathogenicity among apple, walnut and black locust, implicating orchard-adjacent trees in epidemics.</p><a class="item-src" href="https://doi.org/10.1094/PDIS-08-26-1634-RE" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">04</span><span>Pest Management Science</span><time datetime="2026-11-10">10 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1002/ps.71489" target="_blank" rel="noopener">Greenhouse whitefly uses pepper's own <i>CaMYB73</i> to shut down flavonoid defence</a></h3><p class="item-sum">Whiteflies preferred to settle and lay eggs on previously infested pepper plants, which had lower expression of phenylpropanoid and flavonoid genes and less total phenolics and flavonoids. Infestation strongly induced the R2R3-MYB factor <i>CaMYB73</i>, which binds a MYB cis-element in the <i>CaPAL</i> promoter and represses the rate-limiting enzyme of the pathway. Silencing <i>CaMYB73</i> restored phenolic accumulation and significantly cut whitefly settlement and oviposition.</p><a class="item-src" href="https://doi.org/10.1002/ps.71489" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">05</span><span>Pest Management Science</span><time datetime="2026-11-10">10 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1002/ps.71475" target="_blank" rel="noopener">Two medicinal plants resist root-knot nematode and could serve as rotation crops</a></h3><p class="item-sum">Of 25 traditional Chinese medicine plant species screened, 23 were susceptible to <i>Meloidogyne incognita</i> by reproduction factor. <i>Taraxacum mongolicum</i> allowed high initial penetration and formed galls but produced no egg masses, with giant cell formation inhibited, making it highly resistant, while <i>Plantago asiatica</i> formed neither galls nor egg masses and was a non-host. A single microplot trial showed both reduced nematode populations in naturally infested soil, which the authors treat as supporting rather than conclusive evidence.</p><a class="item-src" href="https://doi.org/10.1002/ps.71475" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">06</span><span>Journal of Experimental Botany</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1093/jxb/erag573" target="_blank" rel="noopener">Viewpoint: pot-based drought tolerance traits rarely scale to field yield</a></h3><p class="item-sum">This viewpoint argues that pot protocols confuse survival under water limitation with sustained growth under it, and proposes defining drought tolerance as higher yield under water limitation in the field. It groups candidate traits into five hubs covering water demand, water budget size, speed of water use, water use efficiency and timing of use. It notes that a large body of work on oxidative stress traits never scaled to field yield, since potted plants and canopies face very different light and evaporative demand, and makes the case for agronomy as part of the answer.</p><a class="item-src" href="https://doi.org/10.1093/jxb/erag573" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">07</span><span>The ISME Journal</span><time datetime="2026-11-12">12 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1093/ismejo/wrag282" target="_blank" rel="noopener">Methane oxidation in paddy soils feeds the microbes that make methylmercury</a></h3><p class="item-sum">A survey spanning about 3,300 km of China's main rice areas found positive relationships between methane oxidation activity and the methylmercury share of total mercury, and between <i>pmoA</i> and <i>hgcA</i> gene abundances. Adding methane in microcosms raised methylmercury production by 40.7 to 177.7% and <i>hgcA</i> expression by 49.5 to 416.0% across three paddy soils. Stable isotope probing identified 112 mercury-methylating taxa taking up methane-derived carbon, apparently via handed-off intermediates such as malate and fumarate, which complicates methane mitigation in paddies.</p><a class="item-src" href="https://doi.org/10.1093/ismejo/wrag282" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">08</span><span>Plant Communications</span><time datetime="2026-11-10">10 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.xplc.2026.102196" target="_blank" rel="noopener">Simulations favour connected breeding for salt-tolerant rice in coastal deltas</a></h3><p class="item-sum">Rice yield falls sharply above about 4 dS per m soil conductivity, yet genetic gains in salinity breeding programmes sit at 0.10 to 0.33% per year against the 1.5 to 2% needed for impact. A stochastic simulation of yield as an additive polygenic trait found that a connected breeding scheme sustained a higher late-horizon rate of gain than closed-pool genomic selection and retained 2.2 times more allelic diversity, with a 1.26 t per ha cumulative advantage that disappeared once resources were equalised. The authors stress that the simulation does not model salinity tolerance itself.</p><a class="item-src" href="https://doi.org/10.1016/j.xplc.2026.102196" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">09</span><span>Talanta</span><time datetime="2026-11-09">9 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.talanta.2026.130940" target="_blank" rel="noopener">A battery-free microneedle sensor reads plant nitrate using the soil to air temperature gradient</a></h3><p class="item-sum">Polymer microneedle arrays were metallised and coated with nitrate-selective and reference membranes to form a potentiometric cell, giving near-Nernstian sensitivity of 50.84 mV per decade and a 32.5 s response, validated in lettuce and celery against ion chromatography. A thermoelectric generator driven by a 1 degree soil to air difference produced an average 44.45 mV, enough for repeated measurement and wireless transmission. It is a proof of concept aimed at better nitrogen management rather than a deployed product.</p><a class="item-src" href="https://doi.org/10.1016/j.talanta.2026.130940" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">10</span><span>Global Change Biology</span><time datetime="2026-11-11">11 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/gcb.71199" target="_blank" rel="noopener">A 114-year cultivation chronosequence shows erosion reshaping soil organic matter</a></h3><p class="item-sum">Across Mollisols cultivated for 0 to 114 years, erosion ran at 440 to 4,800 t per square km per year, giving cumulative losses of 11,000 to 320,000 t per square km. Carbon to nitrogen ratios of particulate, mineral-associated and dissolved organic matter all declined, indicating faster loss of carbon than nitrogen plus fertiliser nitrogen inputs. The estimated microbial contribution to mineral-associated matter rose from 6% to 32%, although a Bayesian model still attributed 81% of it to particulate matter.</p><a class="item-src" href="https://doi.org/10.1111/gcb.71199" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li></ol></section>
+    <aside class="hero-side" aria-label="Issue pulse and quick signals">
+      <div class="card pulse-card"><div class="pulse-head"><span>Coverage Pulse</span><strong>30 items &middot; 3 domains</strong></div><div class="pulse-bar"><button type="button" class="pulse-seg" data-jump-sec="plant" style="width:33.3%;background:#1b7a50" title="Plant Sciences: 10 items" aria-label="Jump to Plant Sciences (10 items)"></button><button type="button" class="pulse-seg" data-jump-sec="biotech" style="width:33.3%;background:#b46d18" title="Biotechnology: 10 items" aria-label="Jump to Biotechnology (10 items)"></button><button type="button" class="pulse-seg" data-jump-sec="ag" style="width:33.3%;background:#8f5f24" title="Agriculture: 10 items" aria-label="Jump to Agriculture (10 items)"></button></div><div class="pulse-legend"><button type="button" class="pulse-item" data-jump-sec="plant"><span class="pulse-dot" style="background:#1b7a50"></span><span class="pulse-name">Plant Sci</span><span class="pulse-cnt">10</span></button><button type="button" class="pulse-item" data-jump-sec="biotech"><span class="pulse-dot" style="background:#b46d18"></span><span class="pulse-name">Biotech</span><span class="pulse-cnt">10</span></button><button type="button" class="pulse-item" data-jump-sec="ag"><span class="pulse-dot" style="background:#8f5f24"></span><span class="pulse-name">Agriculture</span><span class="pulse-cnt">10</span></button></div></div>
+      <div class="signals-stack"><a class="note-card" href="#s-plant" data-jump-sec="plant"><div class="note-top"><span class="note-kicker">Plant science</span><span class="note-jump">Jump &#8595;</span></div><p>Two other papers today put phase separation at the centre of hormone control: KAKU4 condensates restrain jasmonate signalling in <i>Arabidopsis</i>, while NIB1 condensates do the opposite for immunity in rice.</p></a><a class="note-card" href="#s-biotech" data-jump-sec="biotech"><div class="note-top"><span class="note-kicker">Biotech</span><span class="note-jump">Jump &#8595;</span></div><p>Defence chemistry is becoming engineerable from both ends, with <i>CsbHLH92</i> raising citrus limonoids on overexpression and a three-target fusion dsRNA killing 69.1 to 93.4% of three rice pests in the laboratory.</p></a><a class="note-card" href="#s-ag" data-jump-sec="ag"><div class="note-top"><span class="note-kicker">Prairies</span><span class="note-jump">Jump &#8595;</span></div><p>Two new oat grain cadmium QTL from 596 Nordic breeding lines explain 34.69% and 27.92% of the variation, which is relevant to oat growers facing tightening grain cadmium limits (my inference, the trials were Swedish).</p></a></div>
+    </aside>
+  </div></div></section>
+
+  <div class="triage-dock" id="triageDock"><div class="wrap"><div class="triage-inner">
+    <div class="sec-pills" role="tablist" aria-label="Briefing sections"><button class="stab active" type="button" role="tab" aria-selected="true" data-sec="all">All Sections<span class="n">30</span></button><button class="stab" type="button" role="tab" aria-selected="false" data-sec="plant"><span class="sdot" style="background:#1b7a50"></span>Plant Sciences<span class="n">10</span></button><button class="stab" type="button" role="tab" aria-selected="false" data-sec="biotech"><span class="sdot" style="background:#b46d18"></span>Biotechnology<span class="n">10</span></button><button class="stab" type="button" role="tab" aria-selected="false" data-sec="ag"><span class="sdot" style="background:#8f5f24"></span>Agriculture<span class="n">10</span></button></div>
+    <div class="filter-row">
+      <div class="in-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input id="issueSearch" type="search" placeholder="Filter genes, species… (/)" autocomplete="off" aria-label="Filter items in this briefing"></div>
+      <div class="ep-chips"><button id="fPeer" class="ep-btn" type="button" aria-pressed="false">Peer-reviewed (30)</button><button id="fAra" class="ep-btn" type="button" aria-pressed="false">Crop-validated (1 Ara.)</button><button id="fSaved" class="ep-btn" type="button" aria-pressed="false">Saved only</button></div>
+      <div class="density-switch" role="group" aria-label="Card density">
+        <button id="dEditorial" class="dbtn active" type="button" aria-pressed="true">Editorial</button>
+        <button id="dCompact" class="dbtn" type="button" aria-pressed="false">Compact</button>
+      </div>
+    </div>
+  </div></div></div>
+
+  <div class="wrap" id="feedRoot">
+    <div class="card intel-strip">
+  <div class="ev-row">
+    <span class="ev-title">Evidence Mix</span>
+    <div class="ev-bar-wrap">
+      <div class="ev-bar" aria-hidden="true">
+        <span style="width:100.0%;background:#1b7a50" title="Peer-reviewed: 30"></span>
+        <span style="width:0.0%;background:#7c52c8" title="Preprints: 0"></span>
+        <span style="width:0.0%;background:#c94238" title="Company claims: 0"></span>
+        <span style="width:0.0%;background:#c78b2a" title="News / Trade / Partial: 0"></span>
+      </div>
+    </div>
+    <div class="ev-stats">
+      <span><i class="ev-sw" style="background:#1b7a50"></i>Peer 30</span>
+      <span><i class="ev-sw" style="background:#7c52c8"></i>Preprint 0</span>
+      <span><i class="ev-sw" style="background:#c94238"></i>Claim 0</span>
+      <span><i class="ev-sw" style="background:#c78b2a"></i>News/Trade 0</span>
+    </div>
+  </div>
+  <div class="spotlight-row"><span class="spot-kicker">Species &amp; Genes</span><button type="button" class="ent-pill" data-ent="EDS1">EDS1<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="ZmNAC41">ZmNAC41<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="ZmABC">ZmABC<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="ZmCP">ZmCP<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="Puccinia polysora">Puccinia polysora<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="ZmASB1">ZmASB1<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="ZmDOF17">ZmDOF17<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="CsbHLH92">CsbHLH92<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="CYP88A51">CYP88A51<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="CYP716AC1">CYP716AC1<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="OSC1">OSC1<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="PSK3">PSK3<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="NbSnRK2">NbSnRK2<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="NbACS1">NbACS1<span class="ec">1</span></button></div>
+</div>
+    <div class="feed-bar">
+      <span id="feedStatus">Showing 30 of 30 items</span>
+      <button id="clearFilters" class="clear-btn" type="button" hidden>Reset filters</button>
+    </div>
+    <section class="sec-block" id="s-plant" data-sec="plant"><div class="panel-head"><div class="panel-head-l"><span class="panel-dot" style="background:#1b7a50"></span><h2>Plant Sciences</h2></div><p>Physiology, genomics, pathology and development</p></div><ol class="items"><li class="item" data-id="20261112_plant_01" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="EDS1" data-hay="rice nib1 senses cyclic nucleotides made by a stink bug salivary rnase the glycine-rich rna-binding protein nib1 in rice binds 2&#x27;,3&#x27;-camp, 2&#x27;,3&#x27;-cgmp and the dinucleotide apg&gt;p made by a t2 ribonuclease in green stink bug saliva. binding promotes nuclear condensates that recruit the immune regulator eds1 and activate defence, and applying the three products alone elicits nib1 and eds1 dependent responses. sucking insects appear to betray themselves through their own digestive enzymes, although the work reports mechanism and elicitor assays rather than field protection. nature eds1  peer" data-title="Rice NIB1 senses cyclic nucleotides made by a stink bug salivary RNase" data-source="Nature" data-date="2026-11-11" data-url="https://doi.org/10.1038/s41586-026-11259-z"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 01</span><span>Nature</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1038/s41586-026-11259-z" target="_blank" rel="noopener">Rice NIB1 senses cyclic nucleotides made by a stink bug salivary RNase</a></h3><p class="item-sum">The glycine-rich RNA-binding protein NIB1 in rice binds 2',3'-cAMP, 2',3'-cGMP and the dinucleotide ApG&gt;p made by a T2 ribonuclease in green stink bug saliva. Binding promotes nuclear condensates that recruit the immune regulator <i>EDS1</i> and activate defence, and applying the three products alone elicits NIB1 and <i>EDS1</i> dependent responses. Sucking insects appear to betray themselves through their own digestive enzymes, although the work reports mechanism and elicitor assays rather than field protection.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1038/s41586-026-11259-z" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="EDS1">EDS1</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_plant_01" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_plant_02" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="ZmNAC41|ZmABC|ZmCP|Puccinia polysora" data-hay="a zmnac41, zmabc and zmcp module gives jasmonate-linked resistance to southern corn rust on infection by puccinia polysora, the nac factor zmnac41 directly activates the padre-domain gene zmabc, whose product binds the cysteine protease zmcp. silencing any one of the three genes weakened jasmonate responses and rust resistance. natural variation analysis found elite haplotype combinations of all three genes significantly associated with better field resistance, giving breeders concrete targets. new phytologist zmnac41 zmabc zmcp puccinia polysora  peer" data-title="A ZmNAC41, ZmABC and ZmCP module gives jasmonate-linked resistance to southern corn rust" data-source="New Phytologist" data-date="2026-11-11" data-url="https://doi.org/10.1111/nph.71731"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 02</span><span>New Phytologist</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/nph.71731" target="_blank" rel="noopener">A <i>ZmNAC41</i>, <i>ZmABC</i> and <i>ZmCP</i> module gives jasmonate-linked resistance to southern corn rust</a></h3><p class="item-sum">On infection by <i>Puccinia polysora</i>, the NAC factor <i>ZmNAC41</i> directly activates the PADRE-domain gene <i>ZmABC</i>, whose product binds the cysteine protease <i>ZmCP</i>. Silencing any one of the three genes weakened jasmonate responses and rust resistance. Natural variation analysis found elite haplotype combinations of all three genes significantly associated with better field resistance, giving breeders concrete targets.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/nph.71731" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="ZmNAC41">ZmNAC41</button><button type="button" class="item-ent" data-ent="ZmABC">ZmABC</button><button type="button" class="item-ent" data-ent="ZmCP">ZmCP</button><button type="button" class="item-ent" data-ent="Puccinia polysora">Puccinia polysora</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_plant_02" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261112_plant_03" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="ZmASB1|ZmDOF17" data-hay="a promoter indel in zmasb1 links root tryptophan, auxin and drought tolerance in maize profiling 18 free amino acids in the roots of 192 maize inbreds gave 118 metabolite qtls and prioritised zmasb1, the anthranilate synthase beta subunit, as a driver of tryptophan levels. a 5-bp insertion or deletion 178 bp upstream alters binding of the factor zmdof17, and overexpression lines grew more root and tolerated drought better while the mutant did worse. the favourable allele is enriched in modern inbreds relative to teosinte and landraces; the drought phenotypes are from seedlings. advanced science zmasb1 zmdof17  peer" data-title="A promoter InDel in ZmASB1 links root tryptophan, auxin and drought tolerance in maize" data-source="Advanced Science" data-date="2026-11-10" data-url="https://doi.org/10.1002/advs.202523671"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 03</span><span>Advanced Science</span><time datetime="2026-11-10">10 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1002/advs.202523671" target="_blank" rel="noopener">A promoter InDel in <i>ZmASB1</i> links root tryptophan, auxin and drought tolerance in maize</a></h3><p class="item-sum">Profiling 18 free amino acids in the roots of 192 maize inbreds gave 118 metabolite QTLs and prioritised <i>ZmASB1</i>, the anthranilate synthase beta subunit, as a driver of tryptophan levels. A 5-bp insertion or deletion 178 bp upstream alters binding of the factor <i>ZmDOF17</i>, and overexpression lines grew more root and tolerated drought better while the mutant did worse. The favourable allele is enriched in modern inbreds relative to teosinte and landraces; the drought phenotypes are from seedlings.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1002/advs.202523671" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="ZmASB1">ZmASB1</button><button type="button" class="item-ent" data-ent="ZmDOF17">ZmDOF17</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">178 bp</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261112_plant_03" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_plant_04" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="CsbHLH92|CYP88A51|CYP716AC1|OSC1" data-hay="citrus gained three genes to make limonoids, and csbhlh92 switches them on metabolite profiling of 134 citrus and related accessions plus genomes of 12 species in the orange subfamily show limonin, nomilin and obacunone appearing with citrus-specific acquisition of cyp88a51, cyp716ac1 and limonoid furan synthase, while the upstream cyclase osc1 is conserved. the factor csbhlh92 directly activates these genes and its overexpression sharply raised limonin and nomilin. phosphorylation by csmpk7 damps it during leaf senescence, when pests are less interested in the leaves. plant communications csbhlh92 cyp88a51 cyp716ac1 osc1  peer" data-title="Citrus gained three genes to make limonoids, and CsbHLH92 switches them on" data-source="Plant Communications" data-date="2026-11-12" data-url="https://doi.org/10.1016/j.xplc.2026.102166"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 04</span><span>Plant Communications</span><time datetime="2026-11-12">12 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.xplc.2026.102166" target="_blank" rel="noopener">Citrus gained three genes to make limonoids, and <i>CsbHLH92</i> switches them on</a></h3><p class="item-sum">Metabolite profiling of 134 citrus and related accessions plus genomes of 12 species in the orange subfamily show limonin, nomilin and obacunone appearing with citrus-specific acquisition of <i>CYP88A51</i>, <i>CYP716AC1</i> and limonoid furan synthase, while the upstream cyclase <i>OSC1</i> is conserved. The factor <i>CsbHLH92</i> directly activates these genes and its overexpression sharply raised limonin and nomilin. Phosphorylation by CsMPK7 damps it during leaf senescence, when pests are less interested in the leaves.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.xplc.2026.102166" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="CsbHLH92">CsbHLH92</button><button type="button" class="item-ent" data-ent="CYP88A51">CYP88A51</button><button type="button" class="item-ent" data-ent="CYP716AC1">CYP716AC1</button><button type="button" class="item-ent" data-ent="OSC1">OSC1</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_plant_04" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_plant_05" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="PSK3|NbSnRK2|NbACS1" data-hay="a noncanonical peptide cut from the psk3 precursor strengthens antiviral defence in tobacco peptidomics across three tobacco cultivars with high, moderate and no resistance to potato virus y identified a peptide from outside the conserved yiytq motif of the psk3 precursor. it rapidly activates mpk3 and mpk6 phosphorylation and a transient ros burst, with nbsnrk2 and nbacs1 contributing, and both overexpression and external application raised resistance to several viruses. disrupting the precursor increased susceptibility and shoot branching. pubmed carries only a november 2026 issue date. molecular plant pathology psk3 nbsnrk2 nbacs1  peer" data-title="A noncanonical peptide cut from the PSK3 precursor strengthens antiviral defence in tobacco" data-source="Molecular Plant Pathology" data-date="2026-11-10" data-url="https://doi.org/10.1111/mpp.70361"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 05</span><span>Molecular Plant Pathology</span><time datetime="2026-11-10">10 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/mpp.70361" target="_blank" rel="noopener">A noncanonical peptide cut from the <i>PSK3</i> precursor strengthens antiviral defence in tobacco</a></h3><p class="item-sum">Peptidomics across three tobacco cultivars with high, moderate and no resistance to potato virus Y identified a peptide from outside the conserved YIYTQ motif of the <i>PSK3</i> precursor. It rapidly activates MPK3 and MPK6 phosphorylation and a transient ROS burst, with <i>NbSnRK2</i> and <i>NbACS1</i> contributing, and both overexpression and external application raised resistance to several viruses. Disrupting the precursor increased susceptibility and shoot branching. PubMed carries only a November 2026 issue date.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/mpp.70361" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="PSK3">PSK3</button><button type="button" class="item-ent" data-ent="NbSnRK2">NbSnRK2</button><button type="button" class="item-ent" data-ent="NbACS1">NbACS1</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_plant_05" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_plant_06" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="OSA1|OSA8|osirt1|osirt2|osysl15|osiro2" data-hay="root proton pumps help rice take up iron in alkaline conditions phosphorus deprivation raised plasma membrane h+-atpase expression (osa1 and osa8), protein abundance and activating phosphorylation in rice roots, and eased chlorosis at ph 7.5 with more chlorophyll and soluble iron. osa1 overexpression lines were less chlorotic under alkaline conditions, while osirt1, osirt2, osysl15 and osiro2 mutants were more so. the authors conclude that strategy i-like proton extrusion matters for iron uptake even in a grass; the work is in controlled solution culture. plant science osa1 osa8 osirt1 osirt2 osysl15 osiro2  peer" data-title="Root proton pumps help rice take up iron in alkaline conditions" data-source="Plant Science" data-date="2026-11-11" data-url="https://doi.org/10.1016/j.plantsci.2026.113587"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 06</span><span>Plant Science</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.plantsci.2026.113587" target="_blank" rel="noopener">Root proton pumps help rice take up iron in alkaline conditions</a></h3><p class="item-sum">Phosphorus deprivation raised plasma membrane H+-ATPase expression (<i>OSA1</i> and <i>OSA8</i>), protein abundance and activating phosphorylation in rice roots, and eased chlorosis at pH 7.5 with more chlorophyll and soluble iron. <i>OSA1</i> overexpression lines were less chlorotic under alkaline conditions, while <i>osirt1</i>, <i>osirt2</i>, <i>osysl15</i> and <i>osiro2</i> mutants were more so. The authors conclude that Strategy I-like proton extrusion matters for iron uptake even in a grass; the work is in controlled solution culture.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.plantsci.2026.113587" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="OSA1">OSA1</button><button type="button" class="item-ent" data-ent="OSA8">OSA8</button><button type="button" class="item-ent" data-ent="osirt1">osirt1</button><button type="button" class="item-ent" data-ent="osirt2">osirt2</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_plant_06" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_plant_07" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="Colletotrichum tofieldiae|C. tofieldiae|NFC1" data-hay="a fungal phosphate regulator decides when colletotrichum tofieldiae colonises roots in a conditionally pathogenic c. tofieldiae strain, the effector nfc1 is controlled by temperature and by the host&#x27;s internal phosphate status, and it promotes infection when phosphate is sufficient. under phosphate starvation the fungal regulator ctpho4 represses nfc1 and colonisation while turning on fungal starvation genes. part of the machinery is shared with a beneficial strain, tying nutrient status to the switch between helpful and harmful lifestyles. cell reports colletotrichum tofieldiae c. tofieldiae nfc1  peer" data-title="A fungal phosphate regulator decides when Colletotrichum tofieldiae colonises roots" data-source="Cell Reports" data-date="2026-11-11" data-url="https://doi.org/10.1016/j.celrep.2026.118298"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 07</span><span>Cell Reports</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.celrep.2026.118298" target="_blank" rel="noopener">A fungal phosphate regulator decides when <i>Colletotrichum tofieldiae</i> colonises roots</a></h3><p class="item-sum">In a conditionally pathogenic <i>C. tofieldiae</i> strain, the effector NFC1 is controlled by temperature and by the host's internal phosphate status, and it promotes infection when phosphate is sufficient. Under phosphate starvation the fungal regulator CtPHO4 represses <i>NFC1</i> and colonisation while turning on fungal starvation genes. Part of the machinery is shared with a beneficial strain, tying nutrient status to the switch between helpful and harmful lifestyles.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.celrep.2026.118298" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Colletotrichum tofieldiae">Colletotrichum tofieldiae</button><button type="button" class="item-ent" data-ent="C. tofieldiae">C. tofieldiae</button><button type="button" class="item-ent" data-ent="NFC1">NFC1</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_plant_07" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_plant_08" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="arabidopsis" data-ents="Arabidopsis" data-hay="the nuclear lamina protein kaku4 restrains jasmonate signalling through condensates loss of kaku4 made plants hypersensitive to jasmonate, with stronger root growth inhibition and higher pathogen resistance. kaku4 associates with myc2 and jaz3 and undergoes phase separation into nuclear-peripheral condensates that stabilise jaz3 and limit myc2 dna binding and transcription. jasmonate drives proteasomal turnover of kaku4 while myc2 later reactivates it, forming a delayed brake. the work is arabidopsis only. plant communications arabidopsis arabidopsis peer" data-title="The nuclear lamina protein KAKU4 restrains jasmonate signalling through condensates" data-source="Plant Communications" data-date="2026-11-09" data-url="https://doi.org/10.1016/j.xplc.2026.102194"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 08</span><span>Plant Communications</span><time datetime="2026-11-09">9 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span><span class="ebadge arabidopsis">Arabidopsis-only</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.xplc.2026.102194" target="_blank" rel="noopener">The nuclear lamina protein KAKU4 restrains jasmonate signalling through condensates</a></h3><p class="item-sum">Loss of KAKU4 made plants hypersensitive to jasmonate, with stronger root growth inhibition and higher pathogen resistance. KAKU4 associates with MYC2 and JAZ3 and undergoes phase separation into nuclear-peripheral condensates that stabilise JAZ3 and limit MYC2 DNA binding and transcription. Jasmonate drives proteasomal turnover of KAKU4 while MYC2 later reactivates it, forming a delayed brake. The work is <i>Arabidopsis</i> only.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.xplc.2026.102194" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Arabidopsis">Arabidopsis</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_plant_08" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_plant_09" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="MdMYB1R1|MdMAPKKK18|Valsa mali|V. mali|Botryosphaeria dothidea" data-hay="mdmyb1r1 activates mdmapkkk18 to protect apple from trunk canker fungi proteomics of apple twigs infected with valsa mali found 904 differentially expressed proteins, among them the strongly induced myb factor mdmyb1r1. stable overexpression in apple raised resistance to both v. mali and botryosphaeria dothidea, while silencing impaired it. dap-seq and reporter assays show it binds and activates the mdmapkkk18 promoter, but that gene only partly rescued silenced plants, so additional defence pathways are involved. plant, cell &amp; environment mdmyb1r1 mdmapkkk18 valsa mali v. mali botryosphaeria dothidea  peer" data-title="MdMYB1R1 activates MdMAPKKK18 to protect apple from trunk canker fungi" data-source="Plant, Cell &amp; Environment" data-date="2026-11-10" data-url="https://doi.org/10.1111/pce.71015"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 09</span><span>Plant, Cell &amp; Environment</span><time datetime="2026-11-10">10 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/pce.71015" target="_blank" rel="noopener"><i>MdMYB1R1</i> activates <i>MdMAPKKK18</i> to protect apple from trunk canker fungi</a></h3><p class="item-sum">Proteomics of apple twigs infected with <i>Valsa mali</i> found 904 differentially expressed proteins, among them the strongly induced MYB factor <i>MdMYB1R1</i>. Stable overexpression in apple raised resistance to both <i>V. mali</i> and <i>Botryosphaeria dothidea</i>, while silencing impaired it. DAP-seq and reporter assays show it binds and activates the <i>MdMAPKKK18</i> promoter, but that gene only partly rescued silenced plants, so additional defence pathways are involved.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/pce.71015" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="MdMYB1R1">MdMYB1R1</button><button type="button" class="item-ent" data-ent="MdMAPKKK18">MdMAPKKK18</button><button type="button" class="item-ent" data-ent="Valsa mali">Valsa mali</button><button type="button" class="item-ent" data-ent="V. mali">V. mali</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_plant_09" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_plant_10" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="" data-hay="a 2.25 angstrom structure shows how an early streptophyte alga harvested light cryo-em of a photosystem ii, lhcii and lhcp supercomplex from a basal streptophyte reveals a nearly complete set of land-plant psii core subunits, so much of that framework was in place before the move to land. two ancestral lhcp monomers flank cp29 and bind an unusually high seven carotenoids each, including marine-type siphonaxanthin and siphonein that widen blue-green absorption. the lhcii trimer shows a chlorophyll macrocluster and a 96-femtosecond energy transfer step. science advances   peer" data-title="A 2.25 angstrom structure shows how an early streptophyte alga harvested light" data-source="Science Advances" data-date="2026-11-11" data-url="https://doi.org/10.1126/sciadv.aej8837"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 10</span><span>Science Advances</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1126/sciadv.aej8837" target="_blank" rel="noopener">A 2.25 angstrom structure shows how an early streptophyte alga harvested light</a></h3><p class="item-sum">Cryo-EM of a photosystem II, LHCII and LHCP supercomplex from a basal streptophyte reveals a nearly complete set of land-plant PSII core subunits, so much of that framework was in place before the move to land. Two ancestral LHCP monomers flank CP29 and bind an unusually high seven carotenoids each, including marine-type siphonaxanthin and siphonein that widen blue-green absorption. The LHCII trimer shows a chlorophyll macrocluster and a 96-femtosecond energy transfer step.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1126/sciadv.aej8837" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_plant_10" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li></ol><p class="panel-empty" hidden>No items in Plant Sciences match your active filters.</p></section><section class="sec-block" id="s-biotech" data-sec="biotech"><div class="panel-head"><div class="panel-head-l"><span class="panel-dot" style="background:#b46d18"></span><h2>Biotechnology</h2></div><p>Gene editing, biologicals, regulation and industry</p></div><ol class="items"><li class="item" data-id="20261112_biotech_01" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="" data-hay="hiegp folds environment data into genomic prediction for 1,421 soybean genebank accessions the authors assembled six breeding traits for 1,421 diverse soybean accessions across nine locations spanning latitudes 28.53 to 45.64 degrees, with bioclimatic and soil covariates. their hierarchical framework reached average trait-wise correlations of 0.871 for untested genotypes in observed environments and 0.775 in unobserved ones, and 0.70 to 0.81 for 100-seed weight in an external usda panel. environment-response gwas recovered known maturity loci and flagged 175 candidate regions, with some supported by mutant phenotypes. molecular plant   peer" data-title="HiEGP folds environment data into genomic prediction for 1,421 soybean genebank accessions" data-source="Molecular Plant" data-date="2026-11-10" data-url="https://doi.org/10.1016/j.molp.2026.11.003"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 01</span><span>Molecular Plant</span><time datetime="2026-11-10">10 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.molp.2026.11.003" target="_blank" rel="noopener">HiEGP folds environment data into genomic prediction for 1,421 soybean genebank accessions</a></h3><p class="item-sum">The authors assembled six breeding traits for 1,421 diverse soybean accessions across nine locations spanning latitudes 28.53 to 45.64 degrees, with bioclimatic and soil covariates. Their hierarchical framework reached average trait-wise correlations of 0.871 for untested genotypes in observed environments and 0.775 in unobserved ones, and 0.70 to 0.81 for 100-seed weight in an external USDA panel. Environment-response GWAS recovered known maturity loci and flagged 175 candidate regions, with some supported by mutant phenotypes.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.molp.2026.11.003" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_biotech_01" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_biotech_02" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="" data-hay="fusion-gene gm maize ld05 speeds stacking of insect resistance and herbicide tolerance traits from ld05, a chinese event carrying a fusion insecticidal gene and already holding a biosafety certificate, were introgressed into the elite inbreds qixi5101 and dh382 by backcrossing with marker-assisted selection. the team reports better breeding efficiency than lcv01, which carries two separate insect resistance genes, and tolerance of four times the recommended medium dose of glufosinate. hybrids ludan509 and denghai605 are said to hold their original yield, which is the developers&#x27; own assessment. gm crops &amp; food   peer" data-title="Fusion-gene GM maize LD05 speeds stacking of insect resistance and herbicide tolerance" data-source="GM Crops &amp; Food" data-date="2026-11-11" data-url="https://doi.org/10.1080/21645698.2026.2753273"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 02</span><span>GM Crops &amp; Food</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1080/21645698.2026.2753273" target="_blank" rel="noopener">Fusion-gene GM maize LD05 speeds stacking of insect resistance and herbicide tolerance</a></h3><p class="item-sum">Traits from LD05, a Chinese event carrying a fusion insecticidal gene and already holding a biosafety certificate, were introgressed into the elite inbreds Qixi5101 and DH382 by backcrossing with marker-assisted selection. The team reports better breeding efficiency than LCV01, which carries two separate insect resistance genes, and tolerance of four times the recommended medium dose of glufosinate. Hybrids Ludan509 and Denghai605 are said to hold their original yield, which is the developers' own assessment.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1080/21645698.2026.2753273" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_biotech_02" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261112_biotech_03" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="" data-hay="two major qtl control cadmium accumulation in oat grain gwas on 596 of 620 nordic spring oat breeding lines, field tested in sweden from 2015 to 2021, found two new grain cadmium qtl on chromosomes 3d and 4a explaining 34.69% and 27.92% of phenotypic variation. effects that large suggest breeding could complement soil management as food oat demand grows. the same panel yielded 15 and 6 marker trait associations for thousand kernel weight and hectolitre weight. theoretical and applied genetics   peer" data-title="Two major QTL control cadmium accumulation in oat grain" data-source="Theoretical and Applied Genetics" data-date="2026-11-11" data-url="https://doi.org/10.1007/s00122-026-05427-y"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 03</span><span>Theoretical and Applied Genetics</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1007/s00122-026-05427-y" target="_blank" rel="noopener">Two major QTL control cadmium accumulation in oat grain</a></h3><p class="item-sum">GWAS on 596 of 620 Nordic spring oat breeding lines, field tested in Sweden from 2015 to 2021, found two new grain cadmium QTL on chromosomes 3D and 4A explaining 34.69% and 27.92% of phenotypic variation. Effects that large suggest breeding could complement soil management as food oat demand grows. The same panel yielded 15 and 6 marker trait associations for thousand kernel weight and hectolitre weight.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1007/s00122-026-05427-y" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">34.69%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261112_biotech_03" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_biotech_04" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="CaTdp1|Phytophthora capsici|P. capsici" data-hay="the tudor-domain gene catdp1 underlies pepper immunity to phytophthora capsici race 3 the inbred line zcm334 is completely immune to races 1, 2 and 3 of p. capsici, and its race 3 resistance is controlled by a single dominant locus. bsa-seq and fine mapping in a near-isogenic line narrowed the interval to the single candidate catdp1, strongly upregulated 24 to 48 hours after inoculation, with snps and indels in coding and promoter regions between immune and susceptible parents. virus-induced silencing increased susceptibility. theoretical and applied genetics catdp1 phytophthora capsici p. capsici  peer" data-title="The Tudor-domain gene CaTdp1 underlies pepper immunity to Phytophthora capsici race 3" data-source="Theoretical and Applied Genetics" data-date="2026-11-11" data-url="https://doi.org/10.1007/s00122-026-05433-0"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 04</span><span>Theoretical and Applied Genetics</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1007/s00122-026-05433-0" target="_blank" rel="noopener">The Tudor-domain gene <i>CaTdp1</i> underlies pepper immunity to <i>Phytophthora capsici</i> race 3</a></h3><p class="item-sum">The inbred line ZCM334 is completely immune to races 1, 2 and 3 of <i>P. capsici</i>, and its race 3 resistance is controlled by a single dominant locus. BSA-seq and fine mapping in a near-isogenic line narrowed the interval to the single candidate <i>CaTdp1</i>, strongly upregulated 24 to 48 hours after inoculation, with SNPs and InDels in coding and promoter regions between immune and susceptible parents. Virus-induced silencing increased susceptibility.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1007/s00122-026-05433-0" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="CaTdp1">CaTdp1</button><button type="button" class="item-ent" data-ent="Phytophthora capsici">Phytophthora capsici</button><button type="button" class="item-ent" data-ent="P. capsici">P. capsici</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_biotech_04" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261112_biotech_05" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="Tribolium castaneum|Nilaparvata lugens|Locusta migratoria|Sogatella furcifera" data-hay="fusion dsrna hits three rice pests at once and improves rnai efficiency screening in tribolium castaneum picked three effective target genes, and a construct joining 200 bp of each silenced most stably with an ld50 well below single-gene dsrna. a fusion dsrna aimed at nilaparvata lugens, locusta migratoria and sogatella furcifera killed 69.1%, 71.3% and 93.4% of them respectively, beating naked dsrna, and was reported safe for the non-target organisms tested. efficacy was measured in the laboratory, not in the field. journal of agricultural and food chemistry tribolium castaneum nilaparvata lugens locusta migratoria sogatella furcifera  peer" data-title="Fusion dsRNA hits three rice pests at once and improves RNAi efficiency" data-source="Journal of Agricultural and Food Chemistry" data-date="2026-11-11" data-url="https://doi.org/10.1021/acs.jafc.6c11603"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 05</span><span>Journal of Agricultural and Food Chemistry</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1021/acs.jafc.6c11603" target="_blank" rel="noopener">Fusion dsRNA hits three rice pests at once and improves RNAi efficiency</a></h3><p class="item-sum">Screening in <i>Tribolium castaneum</i> picked three effective target genes, and a construct joining 200 bp of each silenced most stably with an LD50 well below single-gene dsRNA. A fusion dsRNA aimed at <i>Nilaparvata lugens</i>, <i>Locusta migratoria</i> and <i>Sogatella furcifera</i> killed 69.1%, 71.3% and 93.4% of them respectively, beating naked dsRNA, and was reported safe for the non-target organisms tested. Efficacy was measured in the laboratory, not in the field.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1021/acs.jafc.6c11603" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Tribolium castaneum">Tribolium castaneum</button><button type="button" class="item-ent" data-ent="Nilaparvata lugens">Nilaparvata lugens</button><button type="button" class="item-ent" data-ent="Locusta migratoria">Locusta migratoria</button><button type="button" class="item-ent" data-ent="Sogatella furcifera">Sogatella furcifera</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">69.1%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261112_biotech_05" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261112_biotech_06" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="CsCYP90A1|scp-5" data-hay="a rare mutation in cscyp90a1 gives cucumber a super-compact architecture mapping with 620 f2 plants placed the recessive scp-5 mutation in a 141.84 kb interval on chromosome 5, where an a to t change swaps a conserved lysine for asparagine in the brassinosteroid gene cscyp90a1. the variant was absent from 382 cucumber accessions. silencing reproduced the dwarf phenotype and brassinolide partly rescued it, which matters for high-density and mechanised cucumber production. plant science cscyp90a1 scp-5  peer" data-title="A rare mutation in CsCYP90A1 gives cucumber a super-compact architecture" data-source="Plant Science" data-date="2026-11-11" data-url="https://doi.org/10.1016/j.plantsci.2026.113589"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 06</span><span>Plant Science</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.plantsci.2026.113589" target="_blank" rel="noopener">A rare mutation in <i>CsCYP90A1</i> gives cucumber a super-compact architecture</a></h3><p class="item-sum">Mapping with 620 F2 plants placed the recessive <i>scp-5</i> mutation in a 141.84 kb interval on chromosome 5, where an A to T change swaps a conserved lysine for asparagine in the brassinosteroid gene <i>CsCYP90A1</i>. The variant was absent from 382 cucumber accessions. Silencing reproduced the dwarf phenotype and brassinolide partly rescued it, which matters for high-density and mechanised cucumber production.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.plantsci.2026.113589" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="CsCYP90A1">CsCYP90A1</button><button type="button" class="item-ent" data-ent="scp-5">scp-5</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">141.84 kb</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261112_biotech_06" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_biotech_07" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="DMP8|Pennisetum alopecuroides" data-hay="editing dmp8 induces haploids in planta in fountain grass the authors report in planta haploid induction in pennisetum alopecuroides by genome editing of dmp8, extending a system developed in maize and other crops to an ornamental and forage grass. haploid induction lines shorten the route to doubled haploid inbreds, which is a bottleneck in outcrossing grasses. no abstract was posted with the pubmed record, so only the title claim can be reported here. plant biotechnology journal dmp8 pennisetum alopecuroides  peer" data-title="Editing DMP8 induces haploids in planta in fountain grass" data-source="Plant Biotechnology Journal" data-date="2026-11-10" data-url="https://doi.org/10.1111/pbi.70789"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 07</span><span>Plant Biotechnology Journal</span><time datetime="2026-11-10">10 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/pbi.70789" target="_blank" rel="noopener">Editing <i>DMP8</i> induces haploids in planta in fountain grass</a></h3><p class="item-sum">The authors report in planta haploid induction in <i>Pennisetum alopecuroides</i> by genome editing of <i>DMP8</i>, extending a system developed in maize and other crops to an ornamental and forage grass. Haploid induction lines shorten the route to doubled haploid inbreds, which is a bottleneck in outcrossing grasses. No abstract was posted with the PubMed record, so only the title claim can be reported here.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/pbi.70789" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="DMP8">DMP8</button><button type="button" class="item-ent" data-ent="Pennisetum alopecuroides">Pennisetum alopecuroides</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_biotech_07" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_biotech_08" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="" data-hay="chromosome rearrangements steer which wild-relative segments reach wheat the study reports that chromosomal rearrangements and sequence similarity drive preferential allosyndetic introgression from a wild relative into wheat, meaning alien segments do not enter the genome at random. that matters for pre-breeding, where unwanted linked material often travels with a target gene. no abstract accompanied the pubmed record, so the numbers behind the claim are not available here. molecular plant   peer" data-title="Chromosome rearrangements steer which wild-relative segments reach wheat" data-source="Molecular Plant" data-date="2026-11-10" data-url="https://doi.org/10.1016/j.molp.2026.11.002"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 08</span><span>Molecular Plant</span><time datetime="2026-11-10">10 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.molp.2026.11.002" target="_blank" rel="noopener">Chromosome rearrangements steer which wild-relative segments reach wheat</a></h3><p class="item-sum">The study reports that chromosomal rearrangements and sequence similarity drive preferential allosyndetic introgression from a wild relative into wheat, meaning alien segments do not enter the genome at random. That matters for pre-breeding, where unwanted linked material often travels with a target gene. No abstract accompanied the PubMed record, so the numbers behind the claim are not available here.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.molp.2026.11.002" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_biotech_08" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_biotech_09" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="miR160" data-hay="a peptide encoded inside rice pri-mir160 acts on immunity independently of the mirna the authors report that mipep160, a small peptide encoded in the primary transcript of rice mir160, regulates immunity and growth separately from mir160 itself. peptides hidden in mirna precursors are a young field, and a rice case with an immunity phenotype would widen the toolkit for engineering defence without changing the mirna. pubmed has no abstract for the record yet, so this rests on the title alone. plant communications mir160  peer" data-title="A peptide encoded inside rice pri-miR160 acts on immunity independently of the miRNA" data-source="Plant Communications" data-date="2026-11-11" data-url="https://doi.org/10.1016/j.xplc.2026.102197"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 09</span><span>Plant Communications</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.xplc.2026.102197" target="_blank" rel="noopener">A peptide encoded inside rice pri-miR160 acts on immunity independently of the miRNA</a></h3><p class="item-sum">The authors report that miPEP160, a small peptide encoded in the primary transcript of rice <i>miR160</i>, regulates immunity and growth separately from miR160 itself. Peptides hidden in miRNA precursors are a young field, and a rice case with an immunity phenotype would widen the toolkit for engineering defence without changing the miRNA. PubMed has no abstract for the record yet, so this rests on the title alone.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.xplc.2026.102197" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="miR160">miR160</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_biotech_09" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261112_biotech_10" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="" data-hay="nineteen beet mitochondrial genomes map the sequences behind cytoplasmic male sterility complete mitochondrial assemblies for 19 accessions covering sugar, table, fodder and leaf beet plus a wild beet ranged from 344 to 381 kb, with the wild beet largest and most repetitive, and all shared 53 core genes. the sterility-associated sequence presatp6 appeared only in sterile lines and not in wild beet, and sterile lines showed faster substitution rates. the survey also found 809 plastid to mitochondrion transfers. hybrid beet seed production depends on this cytoplasm. bmc plant biology   peer" data-title="Nineteen beet mitochondrial genomes map the sequences behind cytoplasmic male sterility" data-source="BMC Plant Biology" data-date="2026-11-11" data-url="https://doi.org/10.1186/s12870-026-09766-2"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 10</span><span>BMC Plant Biology</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1186/s12870-026-09766-2" target="_blank" rel="noopener">Nineteen beet mitochondrial genomes map the sequences behind cytoplasmic male sterility</a></h3><p class="item-sum">Complete mitochondrial assemblies for 19 accessions covering sugar, table, fodder and leaf beet plus a wild beet ranged from 344 to 381 kb, with the wild beet largest and most repetitive, and all shared 53 core genes. The sterility-associated sequence preSatp6 appeared only in sterile lines and not in wild beet, and sterile lines showed faster substitution rates. The survey also found 809 plastid to mitochondrion transfers. Hybrid beet seed production depends on this cytoplasm.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1186/s12870-026-09766-2" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">381 kb</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261112_biotech_10" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li></ol><p class="panel-empty" hidden>No items in Biotechnology match your active filters.</p></section><section class="sec-block" id="s-ag" data-sec="ag"><div class="panel-head"><div class="panel-head-l"><span class="panel-dot" style="background:#8f5f24"></span><h2>Agriculture</h2></div><p>Crops, markets, policy and the prairie harvest</p></div><ol class="items"><li class="item has-metric" data-id="20261112_ag_01" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="Bacillus|B. amyloliquefaciens" data-hay="in-furrow bacillus treatments lifted peanut yield 11.5 to 17.3% alongside chlorothalonil four field trials over three years in south carolina tested commercial bacillus products with strains d747 and qst713, two local b. amyloliquefaciens isolates and phorate, applied in furrow or as broadcast sprays ahead of standard chlorothalonil programmes for late leaf spot. in-furrow treatments did not cut disease incidence below chlorothalonil alone but significantly reduced defoliation and raised pod yield by 11.5 to 17.3%, while chlorothalonil alone gave no yield gain over untreated. foliar bacillus applications performed worse than chlorothalonil. plant disease bacillus b. amyloliquefaciens  peer" data-title="In-furrow Bacillus treatments lifted peanut yield 11.5 to 17.3% alongside chlorothalonil" data-source="Plant Disease" data-date="2026-11-10" data-url="https://doi.org/10.1094/PDIS-08-26-1659-RE"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 01</span><span>Plant Disease</span><time datetime="2026-11-10">10 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1094/PDIS-08-26-1659-RE" target="_blank" rel="noopener">In-furrow <i>Bacillus</i> treatments lifted peanut yield 11.5 to 17.3% alongside chlorothalonil</a></h3><p class="item-sum">Four field trials over three years in South Carolina tested commercial <i>Bacillus</i> products with strains D747 and QST713, two local <i>B. amyloliquefaciens</i> isolates and phorate, applied in furrow or as broadcast sprays ahead of standard chlorothalonil programmes for late leaf spot. In-furrow treatments did not cut disease incidence below chlorothalonil alone but significantly reduced defoliation and raised pod yield by 11.5 to 17.3%, while chlorothalonil alone gave no yield gain over untreated. Foliar <i>Bacillus</i> applications performed worse than chlorothalonil.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1094/PDIS-08-26-1659-RE" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Bacillus">Bacillus</button><button type="button" class="item-ent" data-ent="B. amyloliquefaciens">B. amyloliquefaciens</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">17.3%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261112_ag_01" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261112_ag_02" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="" data-hay="prothioconazole enantiomers degrade unevenly in wheat and paddy systems field trials in wheat and soil and in rice, paddy water and sediment tracked both enantiomers of prothioconazole and of its metabolite prothioconazole-desthio. r-prothioconazole degraded preferentially, so s-prothioconazole accumulated to enantiomer fractions up to 0.64 in wheat plants and soil and 0.56 to 0.63 in the rice system, while the desthio metabolite enriched to 0.67 and 0.72 in wheat and rice plants. final residues in wheat flour, rice grain and rice husk were all below the 0.005 mg/kg quantification limit. pest management science   peer" data-title="Prothioconazole enantiomers degrade unevenly in wheat and paddy systems" data-source="Pest Management Science" data-date="2026-11-11" data-url="https://doi.org/10.1002/ps.71464"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 02</span><span>Pest Management Science</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1002/ps.71464" target="_blank" rel="noopener">Prothioconazole enantiomers degrade unevenly in wheat and paddy systems</a></h3><p class="item-sum">Field trials in wheat and soil and in rice, paddy water and sediment tracked both enantiomers of prothioconazole and of its metabolite prothioconazole-desthio. R-prothioconazole degraded preferentially, so S-prothioconazole accumulated to enantiomer fractions up to 0.64 in wheat plants and soil and 0.56 to 0.63 in the rice system, while the desthio metabolite enriched to 0.67 and 0.72 in wheat and rice plants. Final residues in wheat flour, rice grain and rice husk were all below the 0.005 mg/kg quantification limit.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1002/ps.71464" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">0.005 mg/kg</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261112_ag_02" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261112_ag_03" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="Colletotrichum|C. siamense|C. fructicola" data-hay="apple bitter rot fungi in korea cross-infect walnut and black locust and stall above 35 degrees surveys of symptomatic apple fruit in four korean provinces from 2020 to 2023 yielded 783 colletotrichum isolates, with groups matching c. siamense and c. fructicola dominant among seven species confirmed by multilocus phylogenetics. growth and lesion development peaked at 20 to 30 degrees, with upper 50% reduction temperatures of 29.66 to 36.58 degrees and nothing at 40 degrees. cross-infection tests with 27 isolates showed two-way pathogenicity among apple, walnut and black locust, implicating orchard-adjacent trees in epidemics. plant disease colletotrichum c. siamense c. fructicola  peer" data-title="Apple bitter rot fungi in Korea cross-infect walnut and black locust and stall above 35 degrees" data-source="Plant Disease" data-date="2026-11-10" data-url="https://doi.org/10.1094/PDIS-08-26-1634-RE"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 03</span><span>Plant Disease</span><time datetime="2026-11-10">10 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1094/PDIS-08-26-1634-RE" target="_blank" rel="noopener">Apple bitter rot fungi in Korea cross-infect walnut and black locust and stall above 35 degrees</a></h3><p class="item-sum">Surveys of symptomatic apple fruit in four Korean provinces from 2020 to 2023 yielded 783 <i>Colletotrichum</i> isolates, with groups matching <i>C. siamense</i> and <i>C. fructicola</i> dominant among seven species confirmed by multilocus phylogenetics. Growth and lesion development peaked at 20 to 30 degrees, with upper 50% reduction temperatures of 29.66 to 36.58 degrees and nothing at 40 degrees. Cross-infection tests with 27 isolates showed two-way pathogenicity among apple, walnut and black locust, implicating orchard-adjacent trees in epidemics.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1094/PDIS-08-26-1634-RE" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Colletotrichum">Colletotrichum</button><button type="button" class="item-ent" data-ent="C. siamense">C. siamense</button><button type="button" class="item-ent" data-ent="C. fructicola">C. fructicola</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">50%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261112_ag_03" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_ag_04" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="CaMYB73|CaPAL" data-hay="greenhouse whitefly uses pepper&#x27;s own camyb73 to shut down flavonoid defence whiteflies preferred to settle and lay eggs on previously infested pepper plants, which had lower expression of phenylpropanoid and flavonoid genes and less total phenolics and flavonoids. infestation strongly induced the r2r3-myb factor camyb73, which binds a myb cis-element in the capal promoter and represses the rate-limiting enzyme of the pathway. silencing camyb73 restored phenolic accumulation and significantly cut whitefly settlement and oviposition. pest management science camyb73 capal  peer" data-title="Greenhouse whitefly uses pepper&#x27;s own CaMYB73 to shut down flavonoid defence" data-source="Pest Management Science" data-date="2026-11-10" data-url="https://doi.org/10.1002/ps.71489"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 04</span><span>Pest Management Science</span><time datetime="2026-11-10">10 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1002/ps.71489" target="_blank" rel="noopener">Greenhouse whitefly uses pepper's own <i>CaMYB73</i> to shut down flavonoid defence</a></h3><p class="item-sum">Whiteflies preferred to settle and lay eggs on previously infested pepper plants, which had lower expression of phenylpropanoid and flavonoid genes and less total phenolics and flavonoids. Infestation strongly induced the R2R3-MYB factor <i>CaMYB73</i>, which binds a MYB cis-element in the <i>CaPAL</i> promoter and represses the rate-limiting enzyme of the pathway. Silencing <i>CaMYB73</i> restored phenolic accumulation and significantly cut whitefly settlement and oviposition.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1002/ps.71489" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="CaMYB73">CaMYB73</button><button type="button" class="item-ent" data-ent="CaPAL">CaPAL</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_ag_04" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_ag_05" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="Meloidogyne incognita|Taraxacum mongolicum|Plantago asiatica" data-hay="two medicinal plants resist root-knot nematode and could serve as rotation crops of 25 traditional chinese medicine plant species screened, 23 were susceptible to meloidogyne incognita by reproduction factor. taraxacum mongolicum allowed high initial penetration and formed galls but produced no egg masses, with giant cell formation inhibited, making it highly resistant, while plantago asiatica formed neither galls nor egg masses and was a non-host. a single microplot trial showed both reduced nematode populations in naturally infested soil, which the authors treat as supporting rather than conclusive evidence. pest management science meloidogyne incognita taraxacum mongolicum plantago asiatica  peer" data-title="Two medicinal plants resist root-knot nematode and could serve as rotation crops" data-source="Pest Management Science" data-date="2026-11-10" data-url="https://doi.org/10.1002/ps.71475"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 05</span><span>Pest Management Science</span><time datetime="2026-11-10">10 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1002/ps.71475" target="_blank" rel="noopener">Two medicinal plants resist root-knot nematode and could serve as rotation crops</a></h3><p class="item-sum">Of 25 traditional Chinese medicine plant species screened, 23 were susceptible to <i>Meloidogyne incognita</i> by reproduction factor. <i>Taraxacum mongolicum</i> allowed high initial penetration and formed galls but produced no egg masses, with giant cell formation inhibited, making it highly resistant, while <i>Plantago asiatica</i> formed neither galls nor egg masses and was a non-host. A single microplot trial showed both reduced nematode populations in naturally infested soil, which the authors treat as supporting rather than conclusive evidence.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1002/ps.71475" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Meloidogyne incognita">Meloidogyne incognita</button><button type="button" class="item-ent" data-ent="Taraxacum mongolicum">Taraxacum mongolicum</button><button type="button" class="item-ent" data-ent="Plantago asiatica">Plantago asiatica</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_ag_05" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_ag_06" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="" data-hay="viewpoint: pot-based drought tolerance traits rarely scale to field yield this viewpoint argues that pot protocols confuse survival under water limitation with sustained growth under it, and proposes defining drought tolerance as higher yield under water limitation in the field. it groups candidate traits into five hubs covering water demand, water budget size, speed of water use, water use efficiency and timing of use. it notes that a large body of work on oxidative stress traits never scaled to field yield, since potted plants and canopies face very different light and evaporative demand, and makes the case for agronomy as part of the answer. journal of experimental botany   peer" data-title="Viewpoint: pot-based drought tolerance traits rarely scale to field yield" data-source="Journal of Experimental Botany" data-date="2026-11-11" data-url="https://doi.org/10.1093/jxb/erag573"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 06</span><span>Journal of Experimental Botany</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1093/jxb/erag573" target="_blank" rel="noopener">Viewpoint: pot-based drought tolerance traits rarely scale to field yield</a></h3><p class="item-sum">This viewpoint argues that pot protocols confuse survival under water limitation with sustained growth under it, and proposes defining drought tolerance as higher yield under water limitation in the field. It groups candidate traits into five hubs covering water demand, water budget size, speed of water use, water use efficiency and timing of use. It notes that a large body of work on oxidative stress traits never scaled to field yield, since potted plants and canopies face very different light and evaporative demand, and makes the case for agronomy as part of the answer.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1093/jxb/erag573" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_ag_06" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261112_ag_07" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="pmoA|hgcA" data-hay="methane oxidation in paddy soils feeds the microbes that make methylmercury a survey spanning about 3,300 km of china&#x27;s main rice areas found positive relationships between methane oxidation activity and the methylmercury share of total mercury, and between pmoa and hgca gene abundances. adding methane in microcosms raised methylmercury production by 40.7 to 177.7% and hgca expression by 49.5 to 416.0% across three paddy soils. stable isotope probing identified 112 mercury-methylating taxa taking up methane-derived carbon, apparently via handed-off intermediates such as malate and fumarate, which complicates methane mitigation in paddies. the isme journal pmoa hgca  peer" data-title="Methane oxidation in paddy soils feeds the microbes that make methylmercury" data-source="The ISME Journal" data-date="2026-11-12" data-url="https://doi.org/10.1093/ismejo/wrag282"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 07</span><span>The ISME Journal</span><time datetime="2026-11-12">12 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1093/ismejo/wrag282" target="_blank" rel="noopener">Methane oxidation in paddy soils feeds the microbes that make methylmercury</a></h3><p class="item-sum">A survey spanning about 3,300 km of China's main rice areas found positive relationships between methane oxidation activity and the methylmercury share of total mercury, and between <i>pmoA</i> and <i>hgcA</i> gene abundances. Adding methane in microcosms raised methylmercury production by 40.7 to 177.7% and <i>hgcA</i> expression by 49.5 to 416.0% across three paddy soils. Stable isotope probing identified 112 mercury-methylating taxa taking up methane-derived carbon, apparently via handed-off intermediates such as malate and fumarate, which complicates methane mitigation in paddies.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1093/ismejo/wrag282" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="pmoA">pmoA</button><button type="button" class="item-ent" data-ent="hgcA">hgcA</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">177.7%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261112_ag_07" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261112_ag_08" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="" data-hay="simulations favour connected breeding for salt-tolerant rice in coastal deltas rice yield falls sharply above about 4 ds per m soil conductivity, yet genetic gains in salinity breeding programmes sit at 0.10 to 0.33% per year against the 1.5 to 2% needed for impact. a stochastic simulation of yield as an additive polygenic trait found that a connected breeding scheme sustained a higher late-horizon rate of gain than closed-pool genomic selection and retained 2.2 times more allelic diversity, with a 1.26 t per ha cumulative advantage that disappeared once resources were equalised. the authors stress that the simulation does not model salinity tolerance itself. plant communications   peer" data-title="Simulations favour connected breeding for salt-tolerant rice in coastal deltas" data-source="Plant Communications" data-date="2026-11-10" data-url="https://doi.org/10.1016/j.xplc.2026.102196"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 08</span><span>Plant Communications</span><time datetime="2026-11-10">10 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.xplc.2026.102196" target="_blank" rel="noopener">Simulations favour connected breeding for salt-tolerant rice in coastal deltas</a></h3><p class="item-sum">Rice yield falls sharply above about 4 dS per m soil conductivity, yet genetic gains in salinity breeding programmes sit at 0.10 to 0.33% per year against the 1.5 to 2% needed for impact. A stochastic simulation of yield as an additive polygenic trait found that a connected breeding scheme sustained a higher late-horizon rate of gain than closed-pool genomic selection and retained 2.2 times more allelic diversity, with a 1.26 t per ha cumulative advantage that disappeared once resources were equalised. The authors stress that the simulation does not model salinity tolerance itself.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.xplc.2026.102196" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">0.33%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261112_ag_08" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261112_ag_09" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="" data-hay="a battery-free microneedle sensor reads plant nitrate using the soil to air temperature gradient polymer microneedle arrays were metallised and coated with nitrate-selective and reference membranes to form a potentiometric cell, giving near-nernstian sensitivity of 50.84 mv per decade and a 32.5 s response, validated in lettuce and celery against ion chromatography. a thermoelectric generator driven by a 1 degree soil to air difference produced an average 44.45 mv, enough for repeated measurement and wireless transmission. it is a proof of concept aimed at better nitrogen management rather than a deployed product. talanta   peer" data-title="A battery-free microneedle sensor reads plant nitrate using the soil to air temperature gradient" data-source="Talanta" data-date="2026-11-09" data-url="https://doi.org/10.1016/j.talanta.2026.130940"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 09</span><span>Talanta</span><time datetime="2026-11-09">9 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.talanta.2026.130940" target="_blank" rel="noopener">A battery-free microneedle sensor reads plant nitrate using the soil to air temperature gradient</a></h3><p class="item-sum">Polymer microneedle arrays were metallised and coated with nitrate-selective and reference membranes to form a potentiometric cell, giving near-Nernstian sensitivity of 50.84 mV per decade and a 32.5 s response, validated in lettuce and celery against ion chromatography. A thermoelectric generator driven by a 1 degree soil to air difference produced an average 44.45 mV, enough for repeated measurement and wireless transmission. It is a proof of concept aimed at better nitrogen management rather than a deployed product.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.talanta.2026.130940" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261112_ag_09" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261112_ag_10" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="" data-hay="a 114-year cultivation chronosequence shows erosion reshaping soil organic matter across mollisols cultivated for 0 to 114 years, erosion ran at 440 to 4,800 t per square km per year, giving cumulative losses of 11,000 to 320,000 t per square km. carbon to nitrogen ratios of particulate, mineral-associated and dissolved organic matter all declined, indicating faster loss of carbon than nitrogen plus fertiliser nitrogen inputs. the estimated microbial contribution to mineral-associated matter rose from 6% to 32%, although a bayesian model still attributed 81% of it to particulate matter. global change biology   peer" data-title="A 114-year cultivation chronosequence shows erosion reshaping soil organic matter" data-source="Global Change Biology" data-date="2026-11-11" data-url="https://doi.org/10.1111/gcb.71199"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 10</span><span>Global Change Biology</span><time datetime="2026-11-11">11 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/gcb.71199" target="_blank" rel="noopener">A 114-year cultivation chronosequence shows erosion reshaping soil organic matter</a></h3><p class="item-sum">Across Mollisols cultivated for 0 to 114 years, erosion ran at 440 to 4,800 t per square km per year, giving cumulative losses of 11,000 to 320,000 t per square km. Carbon to nitrogen ratios of particulate, mineral-associated and dissolved organic matter all declined, indicating faster loss of carbon than nitrogen plus fertiliser nitrogen inputs. The estimated microbial contribution to mineral-associated matter rose from 6% to 32%, although a Bayesian model still attributed 81% of it to particulate matter.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/gcb.71199" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">6% to 32%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261112_ag_10" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li></ol><p class="panel-empty" hidden>No items in Agriculture match your active filters.</p></section>
+    <div id="emptyAll" class="panel-empty" hidden>
+      No items match your active filters. <button id="resetEmptyAll" class="clear-btn" type="button" style="margin-left:8px">Reset filters</button>
+    </div>
     <nav class="issuenav" aria-label="Issues"><a class="navcard" href="briefing_2026_11_10.html"><span class="k">Previous issue</span><span class="v">No. 14 · 10 Nov 2026</span></a><a class="navcard" href="../index.html#archive"><span class="k">Archive</span><span class="v">All 38 briefings</span></a><a class="navcard" href="briefing_2026_11_13.html"><span class="k">Next issue</span><span class="v">No. 16 · 13 Nov 2026</span></a></nav>
   </div>
 </main>
@@ -186,21 +426,49 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
       </div>
       <div>
         <h2 class="footer-h">Sections</h2>
-        <ul class="footer-list"><li><a href="#latest">Latest issue</a></li><li><a href="#archive">Archive</a></li><li><a href="#topics">Coverage pillars</a></li></ul>
+        <ul class="footer-list">
+          <li><a href="../index.html#latest">Latest issue</a></li>
+          <li><a href="../index.html#archive">Archive</a></li>
+          <li><a href="../index.html#topics">Coverage pillars</a></li>
+        </ul>
       </div>
       <div>
         <h2 class="footer-h">Record</h2>
-        <ul class="footer-list"><li>38 issues published</li><li>1397 items reviewed</li><li>Since 19 Oct 2026</li></ul>
+        <ul class="footer-list">
+          <li>38 issues published</li>
+          <li>1,397 items reviewed</li>
+          <li>Since 19 Oct 2026</li>
+        </ul>
       </div>
     </div>
     <div class="footer-bar">
       <span>Published daily at 9:00 CST</span>
-      <span><a href="../index.html" style="text-decoration:none">Latest: No. 38 &#8594;</a></span>
+      <span><a href="briefing_2026_12_15.html" style="text-decoration:none">Latest: No. 38 &#8594;</a></span>
     </div>
   </div>
 </footer>
+<div id="drawerBackdrop" class="drawer-backdrop"></div>
+<aside id="queueDrawer" class="drawer" role="dialog" aria-modal="true" aria-label="Saved reading queue" aria-hidden="true">
+  <div class="drawer-head">
+    <div>
+      <h2>Reading Queue</h2>
+      <p>Saved across issues in this browser. Export anytime.</p>
+    </div>
+    <button id="drawerClose" class="icon-btn" type="button" aria-label="Close reading queue">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div id="queueBody" class="drawer-body"></div>
+  <div class="drawer-foot">
+    <button id="queueCopyMd" class="btn" type="button">Copy Markdown</button>
+    <button id="queueCopyBib" class="btn-sm" type="button">BibTeX</button>
+    <button id="queueClear" class="btn-sm" type="button">Clear</button>
+  </div>
+</aside>
+<div id="abtToast" class="toast" role="status" aria-live="polite"></div>
 <script>
 (function(){
+var QUEUE_KEY='abt-queue-v1';
 var btn=document.getElementById('themeToggle');
 if(btn)btn.addEventListener('click',function(){
   var dark=document.documentElement.getAttribute('data-theme')==='dark';
@@ -217,36 +485,406 @@ if(mb&&mm){
   });
   mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mm.classList.remove('open');mb.setAttribute('aria-expanded','false')})});
 }
+
+function escHtml(s){
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function loadQueue(){
+  try{var raw=localStorage.getItem(QUEUE_KEY);return raw?JSON.parse(raw):[]}catch(e){return []}
+}
+function saveQueue(list){
+  try{localStorage.setItem(QUEUE_KEY,JSON.stringify(list))}catch(e){}
+}
+var toastTimer=null;
+function toast(msg){
+  var el=document.getElementById('abtToast');
+  if(!el)return;
+  el.textContent=msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){el.classList.remove('show')},2200);
+}
+function copyText(txt,okMsg){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(function(){toast(okMsg)}).catch(function(){fallbackCopy(txt,okMsg)});
+  }else{fallbackCopy(txt,okMsg)}
+}
+function fallbackCopy(txt,okMsg){
+  var ta=document.createElement('textarea');
+  ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');toast(okMsg)}catch(e){toast('Copy failed')}
+  document.body.removeChild(ta);
+}
+function formatBibtex(it){
+  var slug=(it.id||'item').replace(/[^a-zA-Z0-9_]/g,'_');
+  var yr=(it.date||'2026').slice(0,4);
+  return '@article{agbiotech_'+slug+',\n  title = {'+it.title+'},\n  journal = {'+it.source+'},\n  year = {'+yr+'},\n  url = {'+it.url+'}\n}';
+}
+function renderQueueUI(){
+  var q=loadQueue();
+  var badge=document.getElementById('queueBadge');
+  if(badge){
+    badge.textContent=String(q.length);
+    badge.classList.toggle('has-items',q.length>0);
+  }
+  var body=document.getElementById('queueBody');
+  if(body){
+    if(!q.length){
+      body.innerHTML='<div class="drawer-empty">No saved papers yet.<br>Click <strong>Save</strong> on any briefing item to build a cross-issue reading list.</div>';
+    }else{
+      body.innerHTML=q.map(function(it){
+        return '<div class="q-item"><div class="q-item-top"><span>'+escHtml(it.section)+' &middot; '+escHtml(it.source)+'</span><span>'+escHtml(it.issue||'')+'</span></div>'
+          +'<a class="q-item-title" href="'+escHtml(it.url)+'" target="_blank" rel="noopener">'+escHtml(it.title)+'</a>'
+          +'<div class="q-item-acts"><button type="button" data-qbib="'+escHtml(it.id)+'">BibTeX</button>'
+          +'<button type="button" data-qmd="'+escHtml(it.id)+'">Markdown</button>'
+          +'<button type="button" class="rm" data-qrm="'+escHtml(it.id)+'">Remove</button></div></div>';
+      }).join('');
+    }
+  }
+  document.querySelectorAll('.save-btn[data-id]').forEach(function(b){
+    var has=q.some(function(x){return x.id===b.dataset.id});
+    b.classList.toggle('saved',has);
+    b.setAttribute('aria-pressed',has?'true':'false');
+    var sp=b.querySelector('span');
+    if(sp)sp.textContent=has?'Saved':'Save';
+  });
+}
+function openDrawer(on){
+  var bd=document.getElementById('drawerBackdrop'),dr=document.getElementById('queueDrawer');
+  if(!bd||!dr)return;
+  if(on)renderQueueUI();
+  bd.classList.toggle('open',on);
+  dr.classList.toggle('open',on);
+  dr.setAttribute('aria-hidden',on?'false':'true');
+}
+var qBtn=document.getElementById('queueToggle');
+if(qBtn)qBtn.addEventListener('click',function(){openDrawer(true)});
+var qClose=document.getElementById('drawerClose');
+if(qClose)qClose.addEventListener('click',function(){openDrawer(false)});
+var qBd=document.getElementById('drawerBackdrop');
+if(qBd)qBd.addEventListener('click',function(){openDrawer(false)});
+var qBody=document.getElementById('queueBody');
+if(qBody)qBody.addEventListener('click',function(e){
+  var t=e.target;
+  var q=loadQueue();
+  if(t.dataset.qrm){
+    q=q.filter(function(x){return x.id!==t.dataset.qrm});
+    saveQueue(q);renderQueueUI();
+    if(window.__abtRefreshSaved)window.__abtRefreshSaved();
+    toast('Removed from reading queue');
+  }else if(t.dataset.qbib){
+    var it=q.find(function(x){return x.id===t.dataset.qbib});
+    if(it)copyText(formatBibtex(it),'Copied BibTeX');
+  }else if(t.dataset.qmd){
+    var it2=q.find(function(x){return x.id===t.dataset.qmd});
+    if(it2)copyText('- **'+it2.title+'** (*'+it2.source+'*, '+it2.date+') — '+it2.url,'Copied Markdown');
+  }
+});
+var btnCopyMd=document.getElementById('queueCopyMd');
+if(btnCopyMd)btnCopyMd.addEventListener('click',function(){
+  var q=loadQueue();
+  if(!q.length){toast('Queue is empty');return}
+  var md='### AgBioTech Reading Queue\n'+q.map(function(it){
+    return '- **'+it.title+'** (*'+it.source+'*, '+it.date+') — '+it.url;
+  }).join('\n');
+  copyText(md,'Copied '+q.length+' items as Markdown');
+});
+var btnCopyBib=document.getElementById('queueCopyBib');
+if(btnCopyBib)btnCopyBib.addEventListener('click',function(){
+  var q=loadQueue();
+  if(!q.length){toast('Queue is empty');return}
+  copyText(q.map(formatBibtex).join('\n\n'),'Copied '+q.length+' BibTeX entries');
+});
+var btnClear=document.getElementById('queueClear');
+if(btnClear)btnClear.addEventListener('click',function(){
+  saveQueue([]);renderQueueUI();
+  if(window.__abtRefreshSaved)window.__abtRefreshSaved();
+  toast('Reading queue cleared');
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape')openDrawer(false);
+});
+window.ABT={loadQueue:loadQueue,saveQueue:saveQueue,renderQueueUI:renderQueueUI,toast:toast,copyText:copyText,formatBibtex:formatBibtex};
+renderQueueUI();
 })();
 
 (function(){
-var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
-if(!tabs.length)return;
-function show(t,focus){
-  tabs.forEach(function(x){
-    var on=x===t;
-    x.setAttribute('aria-selected',on);
-    x.classList.toggle('active',on);
-    x.tabIndex=on?0:-1;
-    document.getElementById('p-'+x.dataset.k).hidden=!on;
-  });
-  if(focus)t.focus();
-  try{history.replaceState(null,'','#'+t.dataset.k)}catch(e){}
+var ISSUE_LABEL = "No. 015 (12 Nov 2026)";
+var st = {
+  sec: 'all',
+  q: '',
+  peerOnly: false,
+  hidePre: false,
+  hideClaim: false,
+  hideAra: false,
+  savedOnly: false,
+  entity: '',
+  compact: false
+};
+var tabs = [].slice.call(document.querySelectorAll('.stab[data-sec]'));
+var blocks = [].slice.call(document.querySelectorAll('.sec-block[data-sec]'));
+var items = [].slice.call(document.querySelectorAll('li.item[data-id]'));
+var feedRoot = document.getElementById('feedRoot');
+var elSearch = document.getElementById('issueSearch');
+var elStatus = document.getElementById('feedStatus');
+var elClear = document.getElementById('clearFilters');
+var elEmptyAll = document.getElementById('emptyAll');
+
+function savedSet(){
+  var q = window.ABT ? window.ABT.loadQueue() : [];
+  var s = new Set();
+  q.forEach(function(x){ s.add(x.id); });
+  return s;
 }
-tabs.forEach(function(t,i){
-  t.addEventListener('click',function(){show(t)});
-  t.addEventListener('keydown',function(e){
-    var j={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
-    if(j===undefined)return;
-    e.preventDefault();show(tabs[(j+tabs.length)%tabs.length],true);
+
+function itemMatches(li, saved){
+  if (st.peerOnly && li.dataset.ev !== 'peer') return false;
+  var fl = (li.dataset.flags || '').split(',').filter(Boolean);
+  if (st.hidePre && fl.indexOf('preprint') !== -1) return false;
+  if (st.hideClaim && fl.indexOf('claim') !== -1) return false;
+  if (st.hideAra && fl.indexOf('arabidopsis') !== -1) return false;
+  if (st.savedOnly && !saved.has(li.dataset.id)) return false;
+  if (st.entity){
+    var ents = (li.dataset.ents || '').toLowerCase().split('|');
+    if (ents.indexOf(st.entity.toLowerCase()) === -1) return false;
+  }
+  if (st.q){
+    if ((li.dataset.hay || '').indexOf(st.q) === -1) return false;
+  }
+  return true;
+}
+
+function apply(){
+  var saved = savedSet();
+  var totalMatch = 0;
+  var countsBySec = {};
+  var totalsBySec = {};
+
+  blocks.forEach(function(b){
+    var k = b.dataset.sec;
+    countsBySec[k] = 0;
+    totalsBySec[k] = 0;
+  });
+
+  items.forEach(function(li){
+    var k = li.dataset.sec;
+    totalsBySec[k] = (totalsBySec[k] || 0) + 1;
+    var ok = itemMatches(li, saved);
+    if (ok) countsBySec[k] = (countsBySec[k] || 0) + 1;
+    var visible = ok && (st.sec === 'all' || st.sec === k);
+    li.hidden = !visible;
+    if (visible) totalMatch++;
+  });
+
+  var hasFilter = !!(st.q || st.peerOnly || st.hidePre || st.hideClaim || st.hideAra || st.savedOnly || st.entity);
+  var allFilteredTotal = Object.keys(countsBySec).reduce(function(a, k){ return a + countsBySec[k]; }, 0);
+
+  blocks.forEach(function(b){
+    var k = b.dataset.sec;
+    var secVis = (st.sec === 'all' || st.sec === k);
+    var c = countsBySec[k] || 0;
+    if (st.sec === 'all' && hasFilter && c === 0){
+      b.hidden = true;
+    } else {
+      b.hidden = !secVis;
+    }
+    var emptyP = b.querySelector('.panel-empty');
+    if (emptyP) emptyP.hidden = !(secVis && c === 0 && totalsBySec[k] > 0);
+  });
+
+  tabs.forEach(function(t){
+    var k = t.dataset.sec;
+    var on = (st.sec === k);
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', on ? 'true' : 'false');
+    var nEl = t.querySelector('.n');
+    if (nEl){
+      if (k === 'all'){
+        nEl.textContent = hasFilter ? (allFilteredTotal + '/' + items.length) : String(items.length);
+      } else {
+        var tot = totalsBySec[k] || 0;
+        var cur = countsBySec[k] || 0;
+        nEl.textContent = hasFilter ? (cur + '/' + tot) : String(tot);
+      }
+    }
+  });
+
+  // Update epistemic buttons
+  var mapBtn = [
+    ['fPeer', st.peerOnly, 'active-peer'],
+    ['fPre', st.hidePre, 'active-pre'],
+    ['fClaim', st.hideClaim, 'active-claim'],
+    ['fAra', st.hideAra, 'active-ara'],
+    ['fSaved', st.savedOnly, 'active-saved']
+  ];
+  mapBtn.forEach(function(r){
+    var el = document.getElementById(r[0]);
+    if (!el) return;
+    el.classList.toggle(r[2], r[1]);
+    el.setAttribute('aria-pressed', r[1] ? 'true' : 'false');
+  });
+
+  // Update spotlight pills
+  document.querySelectorAll('.ent-pill[data-ent]').forEach(function(p){
+    p.classList.toggle('active', st.entity && p.dataset.ent.toLowerCase() === st.entity.toLowerCase());
+  });
+
+  if (elStatus){
+    var parts = ['Showing ' + totalMatch + ' of ' + items.length + ' items'];
+    if (st.entity) parts.push('entity: ' + st.entity);
+    if (st.q) parts.push('query: "' + st.q + '"');
+    elStatus.textContent = parts.join(' · ');
+  }
+  if (elClear) elClear.hidden = !(hasFilter || st.sec !== 'all');
+  if (elEmptyAll) elEmptyAll.hidden = totalMatch > 0;
+}
+
+function setSec(k, scrollToFeed){
+  st.sec = k;
+  apply();
+  try { history.replaceState(null, '', k === 'all' ? location.pathname + location.search : '#' + k); } catch(e) {}
+  if (scrollToFeed && feedRoot){
+    var dock = document.getElementById('triageDock');
+    if (dock) dock.scrollIntoView({behavior: 'smooth', block: 'start'});
+  }
+}
+
+tabs.forEach(function(t){
+  t.addEventListener('click', function(){ setSec(t.dataset.sec, false); });
+});
+
+// Coverage pulse & clickable signal notes jump straight to section
+document.querySelectorAll('[data-jump-sec]').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.preventDefault();
+    setSec(el.dataset.jumpSec, true);
   });
 });
-document.addEventListener('keydown',function(e){
-  if(e.metaKey||e.ctrlKey||e.altKey||/input|textarea/i.test(e.target.tagName))return;
-  var n=+e.key;if(n>=1&&n<=tabs.length)show(tabs[n-1]);
+
+if (elSearch){
+  elSearch.addEventListener('input', function(){
+    st.q = elSearch.value.trim().toLowerCase();
+    apply();
+  });
+}
+
+function bindToggle(id, prop){
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.addEventListener('click', function(){
+    st[prop] = !st[prop];
+    if (prop === 'peerOnly' && st.peerOnly){ st.hidePre = false; st.hideClaim = false; }
+    else if ((prop === 'hidePre' || prop === 'hideClaim') && st[prop]){ st.peerOnly = false; }
+    apply();
+  });
+}
+bindToggle('fPeer', 'peerOnly');
+bindToggle('fPre', 'hidePre');
+bindToggle('fClaim', 'hideClaim');
+bindToggle('fAra', 'hideAra');
+bindToggle('fSaved', 'savedOnly');
+
+// Species / Gene spotlight & inline entity pills
+document.addEventListener('click', function(e){
+  var ep = e.target.closest('.ent-pill[data-ent], .item-ent[data-ent]');
+  if (ep){
+    var val = ep.dataset.ent;
+    st.entity = (st.entity.toLowerCase() === val.toLowerCase()) ? '' : val;
+    apply();
+    return;
+  }
+  var saveBtn = e.target.closest('.save-btn[data-id]');
+  if (saveBtn && window.ABT){
+    var li = saveBtn.closest('li.item');
+    var q = window.ABT.loadQueue();
+    var idx = q.findIndex(function(x){ return x.id === saveBtn.dataset.id; });
+    if (idx !== -1){
+      q.splice(idx, 1);
+      window.ABT.toast('Removed from reading queue');
+    } else {
+      q.unshift({
+        id: saveBtn.dataset.id,
+        title: li.dataset.title,
+        source: li.dataset.source,
+        date: li.dataset.date,
+        url: li.dataset.url,
+        section: li.dataset.secname,
+        issue: ISSUE_LABEL
+      });
+      window.ABT.toast('Saved to reading queue');
+    }
+    window.ABT.saveQueue(q);
+    window.ABT.renderQueueUI();
+    if (st.savedOnly) apply();
+    return;
+  }
+  var bibBtn = e.target.closest('.act-bib');
+  if (bibBtn && window.ABT){
+    var li2 = bibBtn.closest('li.item');
+    window.ABT.copyText(window.ABT.formatBibtex({
+      id: li2.dataset.id, title: li2.dataset.title, source: li2.dataset.source, date: li2.dataset.date, url: li2.dataset.url
+    }), 'Copied BibTeX');
+    return;
+  }
+  var mdBtn = e.target.closest('.act-md');
+  if (mdBtn && window.ABT){
+    var li3 = mdBtn.closest('li.item');
+    window.ABT.copyText('- **' + li3.dataset.title + '** (*' + li3.dataset.source + '*, ' + li3.dataset.date + ') — ' + li3.dataset.url, 'Copied Markdown');
+    return;
+  }
+  // In compact mode, clicking anywhere on item card (outside links/buttons) toggles summary expansion
+  if (st.compact){
+    var cardLi = e.target.closest('li.item');
+    if (cardLi && !e.target.closest('a,button')){
+      cardLi.classList.toggle('expanded');
+    }
+  }
 });
-var h=(location.hash||'').slice(1);
-tabs.forEach(function(t){if(t.dataset.k===h)show(t)});
+
+if (elClear){
+  elClear.addEventListener('click', function(){
+    st.sec = 'all'; st.q = ''; st.peerOnly = false; st.hidePre = false; st.hideClaim = false; st.hideAra = false; st.savedOnly = false; st.entity = '';
+    if (elSearch) elSearch.value = '';
+    apply();
+  });
+}
+var resetEmptyBtn = document.getElementById('resetEmptyAll');
+if (resetEmptyBtn && elClear) resetEmptyBtn.addEventListener('click', function(){ elClear.click(); });
+
+// Density toggle
+var dEdit = document.getElementById('dEditorial'), dComp = document.getElementById('dCompact');
+function setDensity(isCompact){
+  st.compact = isCompact;
+  if (feedRoot) feedRoot.classList.toggle('compact-mode', isCompact);
+  if (dEdit){ dEdit.classList.toggle('active', !isCompact); dEdit.setAttribute('aria-pressed', !isCompact ? 'true' : 'false'); }
+  if (dComp){ dComp.classList.toggle('active', isCompact); dComp.setAttribute('aria-pressed', isCompact ? 'true' : 'false'); }
+  try { localStorage.setItem('abt-density', isCompact ? 'compact' : 'editorial'); } catch(e) {}
+}
+if (dEdit) dEdit.addEventListener('click', function(){ setDensity(false); });
+if (dComp) dComp.addEventListener('click', function(){ setDensity(true); });
+try { setDensity(localStorage.getItem('abt-density') === 'compact'); } catch(e) {}
+
+// Keyboard shortcuts: / search, 0 = All, 1..6 = sections
+document.addEventListener('keydown', function(e){
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  var inInput = /input|textarea/i.test(e.target.tagName);
+  if (e.key === '/' && !inInput && elSearch){ e.preventDefault(); elSearch.focus(); return; }
+  if (e.key === 'Escape' && document.activeElement === elSearch){ elSearch.value = ''; st.q = ''; elSearch.blur(); apply(); return; }
+  if (inInput) return;
+  if (e.key === '0'){ setSec('all', false); return; }
+  var n = +e.key;
+  if (n >= 1 && n < tabs.length){ setSec(tabs[n].dataset.sec, false); }
+});
+
+window.__abtRefreshSaved = function(){ if (st.savedOnly) apply(); };
+
+// Honor initial hash (#plant, #biotech, etc.)
+var h = (location.hash || '').slice(1);
+if (h && tabs.some(function(t){ return t.dataset.sec === h; })){
+  st.sec = h;
+}
+apply();
 })();
 </script>
 </body></html>

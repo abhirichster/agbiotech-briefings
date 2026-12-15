@@ -2,43 +2,77 @@
 <html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Two wild wheat stem rust genes turn out to be one ancient kinase fused to a transcription factor | The AgBioTech Briefing, 4 Dec 2026</title><meta name="description" content="Using whole genome sequencing, mutagenesis and transgenic complementation, the authors cloned the stem rust resistance genes Sr39 and Sr32, both introgressed into wheat from the wild goatgrass Aegilop">
 <link rel="canonical" href="https://abhirichster.github.io/agbiotech-briefings/briefings/briefing_2026_12_04.html"><meta property="og:title" content="Two wild wheat stem rust genes turn out to be one ancient kinase fused to a transcription factor | The AgBioTech Briefing, 4 Dec 2026"><meta property="og:description" content="Using whole genome sequencing, mutagenesis and transgenic complementation, the authors cloned the stem rust resistance genes Sr39 and Sr32, both introgressed into wheat from the wild goatgrass Aegilop"><meta property="og:type" content="website">
-<meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111412" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23133c2b'/%3E%3Cpath d='M16 25c0-7 2-12 8-15-7 0-11 4-12 9-1-3-3-5-6-6 2 3 4 7 4 12z' fill='%23faf9f6'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#f8f6f0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101411" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23133c2b'/%3E%3Cpath d='M16 25c0-7 2-12 8-15-7 0-11 4-12 9-1-3-3-5-6-6 2 3 4 7 4 12z' fill='%23f8f6f0'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
 <script>
 (function(){try{var s=localStorage.getItem('abt-theme');var t=s||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
 </script>
 <style>
-:root{--paper:#faf9f6;--surface:#fff;--surface-2:#f4f3ee;--border:#e5e4de;--border-hover:rgba(22,25,23,.4);--ink:#161917;--muted:#525a55;--accent:#133c2b;--accent-hover:#0e2e21;--accent-on:#fff;--accent-soft:rgba(19,60,43,.08);--leaf:#1e7a50;--leaf-soft:rgba(30,122,80,.1);--wheat:#b87d24;--wheat-soft:rgba(184,125,36,.12);--shadow:0 1px 2px rgba(22,25,23,.05);--shadow-md:0 4px 14px rgba(22,25,23,.07);--serif:"Newsreader",Georgia,serif;--sans:"Inter",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--r-sm:6px;--r-md:8px;--r-lg:12px;--r-xl:16px}
-[data-theme="dark"]{--paper:#111412;--surface:#181c19;--surface-2:#1e231f;--border:#272d29;--border-hover:rgba(236,236,232,.4);--ink:#ecece8;--muted:#99a29c;--accent:#2ea06b;--accent-hover:#36b87b;--accent-on:#07130d;--accent-soft:rgba(46,160,107,.15);--leaf:#2ea06b;--leaf-soft:rgba(46,160,107,.15);--wheat:#d49b3e;--wheat-soft:rgba(212,155,62,.15);--shadow:0 1px 2px rgba(0,0,0,.3);--shadow-md:0 4px 14px rgba(0,0,0,.35)}
+:root{
+  --paper:#f8f6f0;--surface:#fffdf9;--surface-2:#f1ede3;--border:#e1dbc9;--border-hover:rgba(22,26,23,.38);--rule:#161a17;
+  --ink:#161a17;--muted:#555e57;
+  --accent:#133c2b;--accent-hover:#0d2d20;--accent-on:#fff;--accent-soft:rgba(19,60,43,.09);
+  --leaf:#1b7a50;--leaf-soft:rgba(27,122,80,.11);
+  --wheat:#a66a12;--wheat-soft:#fbf0da;--wheat-bd:#e6c88a;
+  --pre-ink:#4e348c;--pre-bg:#ede9fa;--pre-bd:#cfc3f0;
+  --ara-ink:#115e46;--ara-bg:#e2f3ec;--ara-bd:#b3dccb;
+  --claim-ink:#992b22;--claim-bg:#fae5e3;--claim-bd:#ecbeba;
+  --shadow:0 1px 2px rgba(22,26,23,.05);--shadow-md:0 6px 20px rgba(22,26,23,.08);
+  --serif:"Newsreader","Iowan Old Style",Georgia,serif;
+  --sans:"Inter",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono","SF Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --r-sm:6px;--r-md:9px;--r-lg:13px;--r-xl:16px;
+}
+[data-theme="dark"]{
+  --paper:#101411;--surface:#171c18;--surface-2:#1f2621;--border:#2a332c;--border-hover:rgba(238,234,225,.38);--rule:#4c594f;
+  --ink:#eeeae1;--muted:#9ba49c;
+  --accent:#36b87b;--accent-hover:#45cb8c;--accent-on:#06160e;--accent-soft:rgba(54,184,123,.15);
+  --leaf:#36b87b;--leaf-soft:rgba(54,184,123,.15);
+  --wheat:#edb85c;--wheat-soft:rgba(237,184,92,.14);--wheat-bd:rgba(237,184,92,.35);
+  --pre-ink:#c8baf8;--pre-bg:rgba(154,130,232,.16);--pre-bd:rgba(154,130,232,.36);
+  --ara-ink:#6ee0b3;--ara-bg:rgba(54,184,123,.14);--ara-bd:rgba(54,184,123,.34);
+  --claim-ink:#f6a29a;--claim-bg:rgba(235,108,96,.16);--claim-bd:rgba(235,108,96,.36);
+  --shadow:0 1px 2px rgba(0,0,0,.35);--shadow-md:0 8px 24px rgba(0,0,0,.45);
+}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;font-feature-settings:"cv02","cv03","cv04","cv11";transition:background .2s ease,color .2s ease}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.58;-webkit-font-smoothing:antialiased;font-feature-settings:"cv02","cv03","cv04","cv11";transition:background .2s ease,color .2s ease}
 a{color:inherit}
 ::selection{background:var(--leaf-soft);color:var(--accent)}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--leaf);outline-offset:2px;border-radius:3px}
-.wrap{max-width:1152px;margin:0 auto;padding:0 16px;width:100%}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--leaf);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px;width:100%}
 @media (min-width:640px){.wrap{padding:0 24px}}
 @media (min-width:1024px){.wrap{padding:0 32px}}
 .mono{font-family:var(--mono)}
-.site-header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}
-.brand-mark{width:36px;height:36px;border-radius:var(--r-md);background:var(--accent);color:var(--accent-on);display:grid;place-items:center;box-shadow:var(--shadow);transition:background .15s ease;flex-shrink:0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Masthead */
+.site-header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 91%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:62px;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0;flex:1 1 auto}
+@media (min-width:860px){.brand{flex:0 0 auto}}
+.brand-mark{width:34px;height:34px;border-radius:var(--r-md);background:var(--accent);color:var(--accent-on);display:grid;place-items:center;box-shadow:var(--shadow);transition:background .15s ease;flex-shrink:0}
 .brand:hover .brand-mark{background:var(--leaf)}
-.brand-mark svg{width:20px;height:20px}
-.brand-text{display:flex;flex-direction:column;line-height:1.1;min-width:0}
-.brand-name{font-family:var(--serif);font-size:1.05rem;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
-.brand-sub{font-family:var(--mono);font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
-.nav-links{display:none;align-items:center;gap:28px;font-size:.875rem;font-weight:500;color:var(--muted)}
+.brand-mark svg{width:19px;height:19px}
+.brand-text{display:flex;flex-direction:column;line-height:1.1;min-width:0;overflow:hidden}
+.brand-name{font-family:var(--serif);font-size:1.05rem;font-weight:600;letter-spacing:-.015em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-sub{font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:420px){.brand-sub{display:none}}
+.nav-links{display:none;align-items:center;gap:26px;font-size:.875rem;font-weight:500;color:var(--muted)}
 @media (min-width:860px){.nav-links{display:flex}}
 .nav-links a{text-decoration:none;transition:color .15s ease}
-.nav-links a:hover{color:var(--ink)}
-.header-actions{display:flex;align-items:center;gap:8px}
-.icon-btn{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);color:var(--muted);cursor:pointer;transition:border-color .15s ease,color .15s ease}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--ink)}
+.header-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
+@media (min-width:640px){.header-actions{gap:8px}}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;height:36px;min-width:36px;padding:0 8px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);color:var(--muted);cursor:pointer;font-family:var(--sans);font-size:.78rem;font-weight:500;transition:border-color .15s ease,color .15s ease,background .15s ease}
 .icon-btn:hover{border-color:var(--border-hover);color:var(--ink)}
-.icon-btn svg{width:17px;height:17px}
-.menu-btn{display:inline-grid}
+.icon-btn svg{width:16px;height:16px;flex-shrink:0}
+.queue-btn .q-label{display:none}
+@media (min-width:520px){.queue-btn .q-label{display:inline}}
+.q-badge{font-family:var(--mono);font-size:.7rem;font-weight:600;padding:1px 6px;border-radius:999px;background:var(--surface-2);color:var(--muted)}
+.q-badge.has-items{background:var(--accent);color:var(--accent-on)}
+.menu-btn{display:inline-flex}
 @media (min-width:860px){.menu-btn{display:none}}
 .icon-sun{display:none}
 [data-theme="dark"] .icon-sun{display:block}
@@ -48,89 +82,246 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 @media (min-width:860px){.mobile-menu.open{display:none}}
 .mobile-menu a{padding:10px 12px;border-radius:var(--r-md);text-decoration:none;font-size:.9rem;font-weight:500;color:var(--muted)}
 .mobile-menu a:hover{background:var(--surface);color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:var(--r-md);background:var(--accent);color:var(--accent-on);font-size:.875rem;font-weight:500;text-decoration:none;border:none;cursor:pointer;box-shadow:var(--shadow);transition:background .15s ease}
+
+/* Buttons & Chips */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:var(--r-md);background:var(--accent);color:var(--accent-on);font-size:.86rem;font-weight:500;text-decoration:none;border:none;cursor:pointer;box-shadow:var(--shadow);transition:background .15s ease}
 .btn:hover{background:var(--accent-hover)}
-.btn svg{width:16px;height:16px}
-.btn-outline{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:10px 16px;border-radius:var(--r-md);border:1px solid var(--border);background:transparent;color:var(--ink);font-size:.875rem;font-weight:500;text-decoration:none;cursor:pointer;transition:border-color .15s ease,color .15s ease}
+.btn svg{width:15px;height:15px}
+.btn-outline{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:9px 14px;border-radius:var(--r-md);border:1px solid var(--border);background:transparent;color:var(--ink);font-size:.84rem;font-weight:500;text-decoration:none;cursor:pointer;transition:border-color .15s ease,color .15s ease}
 .btn-outline:hover{border-color:var(--accent);color:var(--accent)}
-.btn-outline svg{width:16px;height:16px}
+.btn-outline svg{width:15px;height:15px}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow)}
-.chip-issue{font-family:var(--mono);font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--wheat);background:var(--wheat-soft);padding:4px 10px;border-radius:var(--r-sm)}
+.chip-issue{font-family:var(--mono);font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--wheat);background:var(--wheat-soft);border:1px solid var(--wheat-bd);padding:3px 9px;border-radius:var(--r-sm)}
 .chip-cat{font-size:.72rem;font-weight:500;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px}
 [data-theme="dark"] .chip-cat{color:var(--leaf)}
 .chip-time{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-left:auto}
-.meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-bottom:14px}
 .foot-note{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--leaf);flex-shrink:0}
-.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:28px}
-.sec-title{font-family:var(--serif);font-size:clamp(1.65rem,3vw,2.1rem);font-weight:500;letter-spacing:-.02em;margin:0}
-.sec-sub{margin:6px 0 0;font-size:.9rem;color:var(--muted);max-width:60ch}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:22px}
+.sec-title{font-family:var(--serif);font-size:clamp(1.55rem,2.8vw,2rem);font-weight:500;letter-spacing:-.02em;margin:0}
+.sec-sub{margin:5px 0 0;font-size:.88rem;color:var(--muted);max-width:62ch}
 .count-badge{font-family:var(--mono);font-size:.72rem;font-weight:500;padding:4px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--muted);white-space:nowrap}
+
+/* Epistemic Badges */
+.ebadge{display:inline-flex;align-items:center;gap:4px;font-family:var(--mono);font-size:.67rem;font-weight:500;padding:2px 8px;border-radius:999px;line-height:1.4;white-space:nowrap}
+.ebadge.peer{background:var(--leaf-soft);color:var(--leaf)}
+.ebadge.preprint{background:var(--pre-bg);color:var(--pre-ink);border:1px solid var(--pre-bd)}
+.ebadge.arabidopsis{background:var(--ara-bg);color:var(--ara-ink);border:1px solid var(--ara-bd)}
+.ebadge.claim{background:var(--claim-bg);color:var(--claim-ink);border:1px solid var(--claim-bd)}
+.ebadge.partial{background:var(--wheat-soft);color:var(--wheat);border:1px solid var(--wheat-bd)}
+.ebadge.prairies{background:var(--wheat-soft);color:var(--wheat);border:1px solid var(--wheat-bd)}
+.ebadge.news{background:var(--surface-2);color:var(--muted);border:1px solid var(--border)}
+
+/* Coverage Pulse Bar (Atlas touch) */
+.pulse-bar{display:flex;height:8px;border-radius:999px;overflow:hidden;gap:2px;background:var(--surface-2)}
+.pulse-seg{display:block;height:100%;border:none;padding:0;cursor:pointer;transition:opacity .15s ease,transform .15s ease}
+.pulse-seg:hover{opacity:.82}
+.pulse-legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px;margin-top:10px}
+@media (min-width:520px){.pulse-legend{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pulse-item{display:flex;align-items:center;gap:6px;background:none;border:none;padding:2px 0;text-align:left;cursor:pointer;font-family:var(--mono);font-size:.68rem;color:var(--muted);min-width:0}
+.pulse-item:hover{color:var(--ink)}
+.pulse-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.pulse-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pulse-cnt{margin-left:auto;font-weight:600;color:var(--ink)}
+
+/* Saved Reading Queue Drawer */
+.drawer-backdrop{position:fixed;inset:0;background:rgba(10,14,11,.45);z-index:60;opacity:0;pointer-events:none;transition:opacity .18s ease}
+.drawer-backdrop.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100vw);background:var(--surface);border-left:1px solid var(--border);z-index:65;transform:translateX(100%);transition:transform .22s ease;display:flex;flex-direction:column;box-shadow:-12px 0 40px rgba(0,0,0,.18)}
+.drawer.open{transform:translateX(0)}
+.drawer-head{padding:16px 18px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.drawer-head h2{font-family:var(--serif);font-size:1.18rem;font-weight:600;margin:0}
+.drawer-head p{margin:3px 0 0;font-size:.76rem;color:var(--muted)}
+.drawer-body{flex:1;overflow-y:auto;padding:14px 18px;display:flex;flex-direction:column;gap:10px}
+.drawer-empty{text-align:center;padding:44px 16px;font-size:.82rem;color:var(--muted);line-height:1.6}
+.q-item{padding:12px 13px;border-radius:var(--r-md);background:var(--paper);border:1px solid var(--border);display:flex;flex-direction:column;gap:6px}
+.q-item-top{display:flex;align-items:center;justify-content:space-between;gap:8px;font-family:var(--mono);font-size:.67rem;color:var(--muted)}
+.q-item-title{font-family:var(--serif);font-size:.96rem;font-weight:500;line-height:1.32;text-decoration:none}
+.q-item-title:hover{color:var(--accent)}
+.q-item-acts{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:.69rem}
+.q-item-acts button{background:none;border:none;padding:0;color:var(--leaf);cursor:pointer;font:inherit}
+.q-item-acts button:hover{text-decoration:underline}
+.q-item-acts .rm{margin-left:auto;color:var(--muted)}
+.q-item-acts .rm:hover{color:var(--claim-ink)}
+.drawer-foot{padding:14px 18px;border-top:1px solid var(--border);background:var(--paper);display:flex;flex-wrap:wrap;gap:8px}
+.drawer-foot .btn{flex:1;justify-content:center;padding:9px 12px;font-size:.8rem}
+.drawer-foot .btn-sm{padding:9px 12px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);color:var(--ink);font-family:var(--mono);font-size:.74rem;cursor:pointer}
+.drawer-foot .btn-sm:hover{border-color:var(--border-hover)}
+
+/* Toast */
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(8px);z-index:80;padding:9px 16px;border-radius:999px;background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:.74rem;box-shadow:var(--shadow-md);opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* Footer */
 .site-footer{margin-top:auto;border-top:1px solid var(--border);background:var(--surface)}
-.footer-grid{display:grid;grid-template-columns:1fr;gap:28px;padding:48px 0}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:28px;padding:44px 0}
 @media (min-width:768px){.footer-grid{grid-template-columns:1.6fr 1fr 1fr}}
 .footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
 .footer-brand span{font-family:var(--serif);font-size:1.1rem;font-weight:600}
-.footer-about{margin:0;font-size:.85rem;line-height:1.65;color:var(--muted);max-width:56ch}
+.footer-about{margin:0;font-size:.84rem;line-height:1.65;color:var(--muted);max-width:56ch}
 .footer-h{font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:0 0 12px}
-.footer-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:.85rem;color:var(--muted)}
+.footer-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:.84rem;color:var(--muted)}
 .footer-list a{text-decoration:none}
 .footer-list a:hover{color:var(--accent)}
-.footer-bar{border-top:1px solid var(--border);padding:18px 0;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.footer-bar{border-top:1px solid var(--border);padding:16px 0;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
 
-.issue-hero{padding:40px 0 36px;border-bottom:1px solid var(--border)}
-.lead-card{padding:28px}
-@media (min-width:640px){.lead-card{padding:34px}}
-.lead-title{font-family:var(--serif);font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:500;line-height:1.16;letter-spacing:-.02em;margin:0 0 18px}
+/* Dateline Strip */
+.dateline{border-bottom:1px solid var(--border);background:var(--surface)}
+.dateline-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:9px 0;font-family:var(--mono);font-size:.69rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.dateline-links{display:flex;align-items:center;gap:12px}
+.dateline-links a{text-decoration:none;color:var(--muted)}
+.dateline-links a:hover{color:var(--accent)}
+
+/* 2-Column Broadsheet Issue Hero */
+.issue-hero{padding:28px 0 32px;border-bottom:1px solid var(--border)}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:22px}
+@media (min-width:1024px){.hero-grid{grid-template-columns:1.75fr 1fr;gap:26px;align-items:start}}
+.lead-card{padding:26px}
+@media (min-width:640px){.lead-card{padding:32px}}
+.lead-title{font-family:var(--serif);font-size:clamp(1.65rem,3.2vw,2.4rem);font-weight:500;line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
 .lead-title a{text-decoration:none}
 .lead-title a:hover{color:var(--accent)}
-.lead-summary{font-size:1.02rem;line-height:1.68;color:var(--muted);margin:0 0 26px;max-width:76ch}
-.lead-metrics{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
-.metric{font-family:var(--mono);font-size:.74rem;padding:5px 10px;border-radius:var(--r-sm);background:var(--surface-2);border:1px solid var(--border);color:var(--muted)}
-.metric.caveat{background:var(--wheat-soft);border-color:var(--wheat);color:var(--wheat);font-weight:500}
-.lead-foot{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding-top:22px;border-top:1px solid var(--border)}
-.notes{padding:40px 0 8px}
-.notes-grid{display:grid;grid-template-columns:1fr;gap:14px}
-@media (min-width:900px){.notes-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.note{padding:20px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow)}
-.note-kicker{display:inline-block;font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--leaf);background:var(--leaf-soft);padding:3px 7px;border-radius:4px;margin-bottom:10px}
-.note p{margin:0;font-size:.85rem;line-height:1.6;color:var(--muted)}
-.tabstrip{position:sticky;top:64px;z-index:30;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border);margin-top:40px}
-.tabstrip-inner{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:8px 0}
-.tabstrip-inner::-webkit-scrollbar{display:none}
-.tab{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:var(--r-md);border:1px solid transparent;background:transparent;color:var(--muted);font-family:var(--sans);font-size:.875rem;font-weight:500;cursor:pointer;white-space:nowrap;transition:all .15s ease}
-.tab:hover{background:var(--surface);color:var(--ink)}
-.tab.active{background:var(--accent);border-color:var(--accent);color:var(--accent-on)}
-.tab .n{font-family:var(--mono);font-size:.72rem;opacity:.8}
-.panel{padding:32px 0 0;scroll-margin-top:120px}
-.panel-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;padding-bottom:10px;margin-bottom:18px;border-bottom:1px solid var(--border)}
-.panel-head h2{font-family:var(--serif);font-size:1.5rem;font-weight:500;margin:0}
+.lead-summary{font-size:.99rem;line-height:1.68;color:var(--muted);margin:0 0 22px;max-width:74ch}
+.lead-metrics{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.metric{font-family:var(--mono);font-size:.73rem;padding:4px 10px;border-radius:var(--r-sm);background:var(--surface-2);border:1px solid var(--border);color:var(--muted)}
+.metric.caveat{background:var(--wheat-soft);border-color:var(--wheat-bd);color:var(--wheat);font-weight:500}
+.lead-foot{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding-top:18px;border-top:1px solid var(--border)}
+
+/* Hero Right Rail: Coverage Pulse + Clickable Signals */
+.hero-side{display:flex;flex-direction:column;gap:14px}
+.pulse-card{padding:16px 18px}
+.pulse-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.pulse-head strong{color:var(--accent)}
+.signals-stack{display:flex;flex-direction:column;gap:10px}
+.note-card{display:block;padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow);text-decoration:none;transition:border-color .15s ease,transform .15s ease}
+.note-card:hover{border-color:var(--leaf);transform:translateY(-1px)}
+.note-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}
+.note-kicker{display:inline-block;font-family:var(--mono);font-size:.65rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--leaf);background:var(--leaf-soft);padding:2px 7px;border-radius:4px}
+.note-jump{font-family:var(--mono);font-size:.66rem;color:var(--muted)}
+.note-card:hover .note-jump{color:var(--leaf)}
+.note-card p{margin:0;font-size:.83rem;line-height:1.55;color:var(--muted)}
+
+/* Sticky BioIntel Triage Command Dock */
+.triage-dock{position:sticky;top:62px;z-index:30;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:12px 0}
+.triage-inner{display:flex;flex-direction:column;gap:10px}
+.sec-pills{display:flex;flex-wrap:wrap;gap:6px}
+@media (max-width:639px){.sec-pills{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.sec-pills::-webkit-scrollbar{display:none}}
+.stab{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);color:var(--muted);font-family:var(--sans);font-size:.82rem;font-weight:500;cursor:pointer;white-space:nowrap;transition:all .15s ease;flex-shrink:0}
+.stab:hover{border-color:var(--border-hover);color:var(--ink)}
+.stab.active{background:var(--accent);border-color:var(--accent);color:var(--accent-on)}
+.stab .sdot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.stab.active .sdot{background:currentColor!important}
+.stab .n{font-family:var(--mono);font-size:.7rem;opacity:.8}
+
+/* Search + Epistemic Filter Row */
+.filter-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.in-search{position:relative;flex:1 1 240px;min-width:220px}
+.in-search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:14px;height:14px;color:var(--muted);pointer-events:none}
+.in-search input{width:100%;padding:7px 12px 7px 32px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);color:var(--ink);font-family:var(--sans);font-size:.82rem;outline:none}
+.in-search input:focus{border-color:var(--leaf);box-shadow:0 0 0 3px var(--leaf-soft)}
+.ep-chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.ep-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--muted);font-family:var(--mono);font-size:.69rem;cursor:pointer;transition:all .15s ease;white-space:nowrap}
+.ep-btn:hover{border-color:var(--border-hover);color:var(--ink)}
+.ep-btn.active-peer{background:var(--accent);border-color:var(--accent);color:var(--accent-on)}
+.ep-btn.active-pre{background:var(--pre-bg);border-color:var(--pre-bd);color:var(--pre-ink);font-weight:600}
+.ep-btn.active-claim{background:var(--claim-bg);border-color:var(--claim-bd);color:var(--claim-ink);font-weight:600}
+.ep-btn.active-ara{background:var(--ara-bg);border-color:var(--ara-bd);color:var(--ara-ink);font-weight:600}
+.ep-btn.active-saved{background:var(--wheat-soft);border-color:var(--wheat-bd);color:var(--wheat);font-weight:600}
+.density-switch{display:inline-flex;padding:2px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);margin-left:auto}
+.dbtn{padding:4px 9px;border-radius:5px;border:none;background:transparent;color:var(--muted);font-family:var(--mono);font-size:.68rem;cursor:pointer}
+.dbtn.active{background:var(--accent);color:var(--accent-on)}
+
+/* Evidence Breakdown + Species/Gene Spotlight Strip */
+.intel-strip{margin-top:20px;padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+.ev-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.ev-title{font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ev-bar-wrap{display:flex;align-items:center;gap:10px;flex:1;max-width:460px;min-width:180px}
+.ev-bar{flex:1;height:7px;border-radius:999px;overflow:hidden;display:flex;gap:1px;background:var(--surface-2)}
+.ev-stats{display:flex;flex-wrap:wrap;gap:10px;font-family:var(--mono);font-size:.68rem;color:var(--muted)}
+.ev-stats span{display:inline-flex;align-items:center;gap:5px}
+.ev-sw{width:7px;height:7px;border-radius:2px;display:inline-block}
+.spotlight-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:10px;border-top:1px solid var(--border)}
+.spot-kicker{font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.ent-pill{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;border:1px solid var(--border);background:var(--paper);color:var(--ink);font-size:.76rem;font-style:italic;cursor:pointer;transition:all .15s ease}
+.ent-pill:hover{border-color:var(--leaf)}
+.ent-pill.active{background:var(--accent);border-color:var(--accent);color:var(--accent-on)}
+.ent-pill .ec{font-family:var(--mono);font-style:normal;font-size:.65rem;opacity:.75}
+
+/* Feed Status & Active Filter Banner */
+.feed-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:20px 0 12px;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.clear-btn{background:none;border:1px solid var(--border);border-radius:var(--r-sm);padding:3px 9px;font-family:var(--mono);font-size:.69rem;color:var(--ink);cursor:pointer}
+.clear-btn:hover{border-color:var(--leaf);color:var(--leaf)}
+
+/* Section Group & Item Cards */
+.sec-block{margin-bottom:32px;scroll-margin-top:190px}
+.sec-block[hidden]{display:none}
+.panel-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 14px;padding-bottom:9px;margin-bottom:14px;border-bottom:2px solid var(--border)}
+.panel-head-l{display:flex;align-items:center;gap:9px}
+.panel-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.panel-head h2{font-family:var(--serif);font-size:1.45rem;font-weight:500;margin:0}
 .panel-head p{margin:0;font-size:.82rem;color:var(--muted)}
-.items{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
-.item{padding:20px 22px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:9px;transition:border-color .15s ease}
+.items{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
+
+.item{padding:19px 21px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow);display:grid;grid-template-columns:1fr;gap:12px;transition:border-color .15s ease}
+@media (min-width:760px){.item.has-metric{grid-template-columns:1fr auto;align-items:start;gap:18px}}
 .item:hover{border-color:var(--border-hover)}
-.item-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
-.item-no{color:var(--leaf);font-weight:600}
-.item-title{font-family:var(--serif);font-size:1.2rem;font-weight:500;line-height:1.3;margin:0;max-width:64ch}
+.item[hidden]{display:none}
+.item-main{display:flex;flex-direction:column;gap:8px;min-width:0}
+.item-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 9px;font-family:var(--mono);font-size:.71rem;color:var(--muted)}
+.item-no{font-weight:600}
+.item-title{font-family:var(--serif);font-size:1.18rem;font-weight:500;line-height:1.3;margin:0;max-width:68ch}
 .item-title a{text-decoration:none}
 .item-title a:hover{color:var(--accent)}
-.item-sum{margin:0;font-size:.93rem;line-height:1.65;color:var(--muted);max-width:84ch}
-.item-src{align-self:flex-start;font-family:var(--mono);font-size:.73rem;color:var(--leaf);text-decoration:none}
+.item-sum{margin:0;font-size:.92rem;line-height:1.65;color:var(--muted);max-width:82ch}
+.item-foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding-top:4px;font-family:var(--mono);font-size:.71rem}
+.item-src{color:var(--leaf);text-decoration:none;font-weight:500}
 .item-src:hover{text-decoration:underline}
-.panel-empty{margin:0;padding:40px 24px;text-align:center;color:var(--muted);font-size:.875rem;background:var(--surface);border:1px dashed var(--border);border-radius:var(--r-lg)}
-.issuenav{display:grid;grid-template-columns:1fr;gap:12px;margin:44px 0 56px}
+.act-link{background:none;border:none;padding:0;font:inherit;color:var(--muted);cursor:pointer}
+.act-link:hover{color:var(--ink);text-decoration:underline}
+.item-ents{display:flex;flex-wrap:wrap;gap:5px}
+.item-ent{background:var(--surface-2);border:1px solid var(--border);border-radius:4px;padding:1px 6px;font-family:var(--sans);font-style:italic;font-size:.72rem;color:var(--muted);cursor:pointer}
+.item-ent:hover{border-color:var(--leaf);color:var(--ink)}
+
+/* Right-Margin Quantitative Metric & Bookmark */
+.item-rail{display:flex;align-items:center;gap:8px;justify-content:space-between}
+@media (min-width:760px){.item-rail{flex-direction:column;align-items:flex-end;justify-content:flex-start;min-width:118px}}
+.stat-box{padding:6px 10px;border-radius:var(--r-md);background:var(--paper);border:1px solid var(--border);text-align:left}
+@media (min-width:760px){.stat-box{text-align:right;max-width:155px}}
+.stat-val{font-family:var(--mono);font-size:.76rem;font-weight:600;color:var(--ink);line-height:1.25}
+.stat-lbl{font-family:var(--mono);font-size:.62rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.save-btn{display:inline-flex;align-items:center;gap:5px;padding:6px 9px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--paper);color:var(--muted);font-family:var(--mono);font-size:.69rem;cursor:pointer;transition:all .15s ease}
+.save-btn:hover{border-color:var(--leaf);color:var(--ink)}
+.save-btn.saved{background:var(--accent-soft);border-color:var(--leaf);color:var(--accent);font-weight:600}
+.save-btn svg{width:14px;height:14px}
+.save-btn.saved svg{fill:currentColor}
+
+/* Compact Triage Mode (BioIntel 120-item speed mode) */
+.compact-mode .items{gap:6px}
+.compact-mode .item{padding:11px 15px;gap:6px;cursor:pointer}
+.compact-mode .item-title{font-size:1rem}
+.compact-mode .item-sum,.compact-mode .item-ents,.compact-mode .stat-lbl{display:none}
+.compact-mode .item.expanded .item-sum,.compact-mode .item.expanded .item-ents{display:flex;display:block}
+.compact-mode .item.expanded .item-ents{display:flex}
+.compact-mode .item-main{cursor:pointer}
+.compact-mode .stat-box{padding:3px 8px}
+
+.panel-empty{margin:0;padding:36px 20px;text-align:center;color:var(--muted);font-size:.86rem;background:var(--surface);border:1px dashed var(--border);border-radius:var(--r-lg)}
+.issuenav{display:grid;grid-template-columns:1fr;gap:12px;margin:40px 0 54px}
 @media (min-width:640px){.issuenav{grid-template-columns:repeat(3,1fr)}}
 .navcard{display:flex;flex-direction:column;gap:3px;padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);text-decoration:none;transition:border-color .15s ease}
 .navcard:hover{border-color:var(--leaf)}
 .navcard .k{font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .navcard .v{font-size:.9rem;font-weight:500}
+
 @media print{
- .site-header,.tabstrip,.issuenav,.icon-btn{display:none!important}
- [role=tabpanel][hidden]{display:block!important}
- body{background:#fff;color:#000}
- .item,.lead-card,.note{break-inside:avoid;border-color:#ccc;box-shadow:none}
- .item-title a::after{content:" (" attr(href) ")";font:8pt var(--mono);color:#555;word-break:break-all}
+  .site-header,.dateline,.triage-dock,.intel-strip,.feed-bar,.issuenav,.icon-btn,.save-btn,.act-link,.drawer,.drawer-backdrop,.toast{display:none!important}
+  .sec-block[hidden],.item[hidden]{display:block!important}
+  .compact-mode .item-sum{display:block!important}
+  body{background:#fff;color:#000}
+  .item,.lead-card,.note-card{break-inside:avoid;border-color:#ccc;box-shadow:none}
+  .item-title a::after{content:" (" attr(href) ")";font:8pt var(--mono);color:#555;word-break:break-all}
 }
 </style></head><body>
 <header class="site-header">
@@ -142,6 +333,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
       </a>
       <nav class="nav-links" aria-label="Primary"><a href="../index.html#latest">Latest</a><a href="../index.html#archive">Archive</a><a href="../index.html#topics">Topics</a><a href="../index.html#about">About</a></nav>
       <div class="header-actions">
+        <button id="queueToggle" class="icon-btn queue-btn" type="button" aria-label="Open saved reading queue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span class="q-label">Queue</span><span id="queueBadge" class="q-badge">0</span>
+        </button>
         <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle colour theme"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
         <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
@@ -151,8 +345,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
     <nav id="mobileMenu" class="mobile-menu" aria-label="Mobile"><a href="../index.html#latest">Latest</a><a href="../index.html#archive">Archive</a><a href="../index.html#topics">Topics</a><a href="../index.html#about">About</a></nav>
   </div>
 </header>
+<div class="dateline"><div class="wrap"><div class="dateline-inner">
+  <span>Issue No. 028 &middot; Friday, 4 December 2026 &middot; 30 items checked</span>
+  <div class="dateline-links"><a href="briefing_2026_12_02.html">&#8592; Prev</a><a href="../index.html#archive">All issues</a><a href="briefing_2026_12_05.html">Next &#8594;</a></div>
+</div></div></div>
 <main>
-  <section class="issue-hero"><div class="wrap">
+  <section class="issue-hero"><div class="wrap"><div class="hero-grid">
     <article class="card lead-card">
       <div>
         <div class="meta-row">
@@ -166,14 +364,56 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
       </div>
       <div class="lead-foot">
         <a class="btn" href="https://doi.org/10.1038/s41588-026-02850-1" target="_blank" rel="noopener">Read at doi.org<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-        <span class="foot-note"><span class="dot"></span>30 items &middot; 3 sections &middot; Friday, 4 December 2026</span>
+        <span class="foot-note"><span class="dot"></span>30 items &middot; 3 sections &middot; keys 0&#8211;3 &amp; / to search</span>
       </div>
     </article>
-  </div></section>
-  <div class="wrap"><section class="notes"><div class="sec-head"><div><h2 class="sec-title">Also in this issue</h2><p class="sec-sub">What else the 30 items add up to.</p></div></div><div class="notes-grid"><article class="note"><span class="note-kicker">Plant science</span><p>Nitrogen ran through the plant section. In <i>Nature</i>, the root endophyte <i>Colletotrichum tofieldiae</i> passed nitrate directly to <i>Arabidopsis</i> and used its hyphae as a highway for a <i>Paraburkholderia</i> bacterium, with each partner restraining the other; a rice MADS box heterodimer was shown to sit where gibberellin and auxin meet to set nitrogen use efficiency; and a soybean micropeptide read from an upstream open reading frame turned up nodule glycolysis and nitrogen assimilation together.</p></article><article class="note"><span class="note-kicker">Biotech</span><p>Structure guided receptor engineering had a strong two days. Cryo-EM of the <i>Arabidopsis</i> NLR WRR4A showed it recognises unrelated white rust effectors by their shared backbone fold rather than their side chains, and the authors used that to re-engineer its specificity, while a cross species study of LysM chitin receptors laid out design rules for adding symbiotic recognition to non legumes. On the trait side, a South Asian rice <i>OsZIP10</i> allele raised grain zinc by about 25% and lowered cadmium, and fruit specific carotenoid rewiring more than doubled tomato &beta;-ionone.</p></article><article class="note"><span class="note-kicker">Prairies</span><p>Several items speak to Prairie crops. Beyond the stem rust lead, an Ethiopian spring wheat landrace yielded two stripe rust QTL with KASP markers from Washington State field trials, a <i>Nature Communications</i> paper cloned the powdery mildew gene <i>Pm7C</i> from <i>Aegilops caudata</i>, and a review of pulse rotations asks whether legume nitrogen improves wheat gluten as well as grain protein, finding the direct baking evidence thin. A Quebec study of trembling aspen, the dominant Prairie parkland tree, found 70% of stems linked by root grafts that keep otherwise vanished genotypes alive underground.</p></article></div></section></div>
-  <div class="tabstrip"><div class="wrap"><div class="tabstrip-inner" role="tablist" aria-label="Briefing sections"><button class="tab active" role="tab" id="t-plant" aria-controls="p-plant" aria-selected="true" data-k="plant">Plant Sciences<span class="n">10</span></button><button class="tab" role="tab" id="t-biotech" aria-controls="p-biotech" aria-selected="false" tabindex=-1 data-k="biotech">Biotechnology<span class="n">10</span></button><button class="tab" role="tab" id="t-ag" aria-controls="p-ag" aria-selected="false" tabindex=-1 data-k="ag">Agriculture<span class="n">10</span></button></div></div></div>
-  <div class="wrap">
-    <section class="panel" role="tabpanel" id="p-plant" aria-labelledby="t-plant"><div class="panel-head"><h2>Plant Sciences</h2><p>Physiology, genomics, pathology and development</p></div><ol class="items"><li class="item"><div class="item-top"><span class="item-no">01</span><span>Nature</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1038/s41586-026-11358-x" target="_blank" rel="noopener">A root fungus feeds plants nitrate and ferries a helper bacterium along its hyphae</a></h3><p class="item-sum">The endophyte <i>Colletotrichum tofieldiae</i> promoted growth of several plant species under nitrogen poor field and laboratory conditions, and isotope tracing in <i>Arabidopsis</i> showed it transfers nitrogen directly through a pathway that needs its regulator <i>CtAREA</i>, on top of boosting the plant's own <i>NRT2</i> uptake. Its hyphae carry <i>Paraburkholderia monticola</i>, which breaks down amino acids for an additive growth gain and also limits fungal overgrowth in hosts lacking Brassicaceae defences, while the fungus in turn limits the bacterium. The mechanism is worked out mainly in <i>Arabidopsis</i>, and the abstract gives no yield figures for crops.</p><a class="item-src" href="https://doi.org/10.1038/s41586-026-11358-x" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">02</span><span>Nature Plants</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1038/s41477-026-02476-5" target="_blank" rel="noopener">Barley spikes initiate fast and die young, and one MADS box gene sets the pace</a></h3><p class="item-sum">In indeterminate barley inflorescences, the MADS box gene <i>SIF</i> both terminates the inflorescence meristem through <i>WUSCHEL</i> and activates floral meristems through <i>Vrn-H1</i>, so it sets how many florets start and how many survive. The ancestral slow allele commits florets to maturation on time while a derived fast allele allows more initiations, and selection on these alleles after domestication gives barley populations different routes to the same yield traits. A Triticeae specific duplication of <i>SIF</i> is also linked to cold adaptation of inflorescence form.</p><a class="item-src" href="https://doi.org/10.1038/s41477-026-02476-5" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">03</span><span>Science Advances</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1126/sciadv.aeh1492" target="_blank" rel="noopener">A rice MADS box pair links gibberellin and auxin to nitrogen use efficiency</a></h3><p class="item-sum"><i>OsMADS2</i> forms a heterodimer with <i>OsMADS16</i> that switches on nitrogen metabolism and auxin biosynthesis genes, and the DELLA protein SLR1 breaks the pair apart unless gibberellin removes it. Allelic variation in <i>OsMADS2</i> contributes to the nitrogen use efficiency gap between <i>indica</i> and <i>japonica</i>, and introgressing an elite <i>indica</i> haplotype into <i>japonica</i> raised both nitrogen use efficiency and grain yield. The abstract does not give the size of the yield gain.</p><a class="item-src" href="https://doi.org/10.1126/sciadv.aeh1492" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">04</span><span>Molecular Plant</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.molp.2026.12.001" target="_blank" rel="noopener">A soybean micropeptide makes nodules burn more sugar and fix more nitrogen</a></h3><p class="item-sum">NPE1, a micropeptide encoded in an upstream open reading frame of the nodule specific transcript of <i>GmFRS13a</i>, is stabilised by phosphorylation at Ser16 and then activates glycolytic enzymes and the nitrogen assimilation enzymes <i>GmGS1&gamma;1</i> and <i>GmPGD2a</i>. Driving carbon breakdown and fixed nitrogen assimilation together improved nodule performance, growth and grain yield in soybean, and the peptide also improved nodules in common bean. Phylogenetic analysis suggests the gene is soybean specific and may have come from rhizobia.</p><a class="item-src" href="https://doi.org/10.1016/j.molp.2026.12.001" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">05</span><span>Science Advances</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1126/sciadv.aei3782" target="_blank" rel="noopener">Drought hormone made in the veins has to travel to guard cells to close stomata</a></h3><p class="item-sum">Mapping abscisic acid synthesis cell by cell in <i>Arabidopsis</i>, the authors found that adaptive responses to water stress in roots and shoots require ABA and its precursor abscisic aldehyde to move out of vascular tissue. They propose two routes, one making ABA in the vasculature and moving it to guard cells and another converting phloem derived abscisic aldehyde to ABA in epidermis or bundle sheath, and suggest tightly packed cells under leaf veins speed delivery. The work is <i>Arabidopsis</i> only.</p><a class="item-src" href="https://doi.org/10.1126/sciadv.aei3782" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">06</span><span>Science Advances</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1126/sciadv.aei0163" target="_blank" rel="noopener">The enzyme that builds cutin has done the same job for 500 million years</a></h3><p class="item-sum">Phylogenetics places genuine CUTIN SYNTHASE homologs only in bryophytes and vascular plants, and knocking out the genes in the moss <i>Physcomitrium patens</i> disrupted gametophore development and cuticle integrity. The moss enzymes sit in the apoplast and polymerise a 10,16-dihydroxyhexadecanoic acid polyester from its monoacylglycerol, the same chemistry seen in flowering plants. The authors argue the enzyme family was a key step in plants colonising land.</p><a class="item-src" href="https://doi.org/10.1126/sciadv.aei0163" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">07</span><span>Plant Physiology</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1093/plphys/kiag890" target="_blank" rel="noopener">Cold responsive genes come pre-marked, and H2A.Z moves before transcription does</a></h3><p class="item-sum">ChIP-seq for H3K27me3 and H2A.Z combined with plaNET-seq in <i>Arabidopsis</i> showed cold regulated genes already share high levels of both marks before any cold cue. Keeping H3K27me3 low at these genes through <i>REF6</i> was needed for proper induction, while H2A.Z occupancy shifted ahead of transcriptional changes and correlated with RNA polymerase II stalling, pointing to H2A.Z as the cold switch. Results are <i>Arabidopsis</i> only and from short term cold.</p><a class="item-src" href="https://doi.org/10.1093/plphys/kiag890" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">08</span><span>The Plant Journal</span><time datetime="2026-12-03">3 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/tpj.71276" target="_blank" rel="noopener">A three gene module sets rice panicle branching and grain number</a></h3><p class="item-sum">LAX1 directly activates <i>RGN1</i> to control panicle branching and grain number, and Gnp4 binds LAX1 and raises its protein level to boost that transcription. <i>RGN1</i> also has a conserved role in inflorescence development in wheat and foxtail millet. The abstract reports the module and its conservation but not grain number effect sizes. The date shown is the PubMed entry date, as the journal lists only the month.</p><a class="item-src" href="https://doi.org/10.1111/tpj.71276" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">09</span><span>The Plant Journal</span><time datetime="2026-12-04">4 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/tpj.71277" target="_blank" rel="noopener">A 220,000 nucleus grapevine atlas finds organ matters more than cell type</a></h3><p class="item-sum">A single nucleus atlas of the dwarf grapevine cultivar Pixie covered more than 220,000 nuclei from nine organs in two replicates and annotated 46 cell types and structures. Organ identity explained 65% of regulon activity variance against 17% for cell type, so epidermis and xylem parenchyma were heavily reprogrammed from organ to organ, while companion cells kept the same regulatory programme in all nine organs. The resource is aimed at cell resolved functional genomics in woody perennials. Date shown is the PubMed entry date.</p><a class="item-src" href="https://doi.org/10.1111/tpj.71277" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">10</span><span>New Phytologist</span><time datetime="2026-12-03">3 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/nph.71802" target="_blank" rel="noopener">Aspen keeps a genotype bank underground, wired together by root grafts</a></h3><p class="item-sum">In three natural trembling aspen (<i>Populus tremuloides</i>) stands in Quebec's boreal forest, dendrochronology, root excavation and 49,000 SNP markers from 421 samples showed 70% of sampled trees were joined by root grafts, including grafts to the living roots of dead stumps. Of 33 genets identified, 15 were missing from the sampled trees before disturbance but reappeared in suckers afterwards. The authors call this a subterranean genotype bank that helps explain high clonal diversity in a species that rarely reproduces from seed.</p><a class="item-src" href="https://doi.org/10.1111/nph.71802" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li></ol></section><section class="panel" role="tabpanel" id="p-biotech" aria-labelledby="t-biotech" hidden><div class="panel-head"><h2>Biotechnology</h2><p>Gene editing, biologicals, regulation and industry</p></div><ol class="items"><li class="item"><div class="item-top"><span class="item-no">01</span><span>Cell</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.cell.2026.11.005" target="_blank" rel="noopener">An immune receptor reads its targets by shape, and that let the authors rewire it</a></h3><p class="item-sum">Cryo-EM structures of the <i>Arabidopsis</i> TIR-NLR WRR4A assembled with two sequence distinct <i>Albugo candida</i> effectors showed it engages the backbone of a shared ferredoxin-like fold largely independent of side chains, explaining how one receptor recognises many divergent white rust effectors. Guided by the structures and AlphaFold models, the authors engineered WRR4A with altered recognition specificity, and the resting monomer structure informs how C-JID containing TIR-NLRs are activated. The engineering is shown in <i>Arabidopsis</i> and test systems, not yet in a crop.</p><a class="item-src" href="https://doi.org/10.1016/j.cell.2026.11.005" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">02</span><span>Plant Communications</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.xplc.2026.102209" target="_blank" rel="noopener">One amino acid change in a rice transporter favours zinc over cadmium</a></h3><p class="item-sum">A GWAS found <i>OsZIP10</i> drives natural variation in rice grain zinc, and the rare <i>OsZIP10</i> HAP3 allele, mostly confined to South Asian rice, carries a D186E substitution that increases selectivity for zinc over cadmium in yeast assays and structural models. Introgressing HAP3 into a Chinese local variety raised grain zinc by about 25% and lowered cadmium without obvious agronomic penalty under the tested conditions. Knockout and overexpression lines showed the transporter works in both root uptake and shoot translocation.</p><a class="item-src" href="https://doi.org/10.1016/j.xplc.2026.102209" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">03</span><span>Journal of Integrative Plant Biology</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/jipb.70464" target="_blank" rel="noopener">Rerouting tomato carotenoids lifted &beta;-ionone 120% and added a week of shelf life</a></h3><p class="item-sum">Explainable machine learning picked out <i>SlCCD1B</i> as a key gene for the flavour volatile &beta;-ionone, and marker free transgenic tomatoes were built with Cre/loxP that express <i>SlCCD1B</i> only in fruit and the lycopene &beta;-cyclase <i>SlCYC-B</i> throughout the plant. Fruit &beta;-ionone rose 120% and shelf life by seven days without loss of fruit weight or sugar, and seedlings were more drought and heat tolerant despite lower ABA. These are transgenic lines tested under controlled conditions.</p><a class="item-src" href="https://doi.org/10.1111/jipb.70464" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">04</span><span>Plant Communications</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.xplc.2026.102211" target="_blank" rel="noopener">A telomere to telomere walnut genome and 18 genome pangenome map oil quality loci</a></h3><p class="item-sum">The authors assembled a T2T <i>Juglans regia</i> genome and a genus level pangenome from 18 assemblies and 1,517 accessions, including a 3.3 Mb inversion on chromosome 10. Graph based GWAS on 386 accessions found 196 SNP and 31 structural variant hotspots for seven fatty acid traits, including a cluster of three tandem <i>MYB35</i> copies and <i>bHLH79</i> tied to palmitic acid. Spatial and single nucleus transcriptomics localised the regulators of unsaturated fatty acid synthesis in the developing seed.</p><a class="item-src" href="https://doi.org/10.1016/j.xplc.2026.102211" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">05</span><span>The Plant Journal</span><time datetime="2026-12-04">4 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/tpj.71273" target="_blank" rel="noopener">Short native enhancer motifs could let prime editing boost Calvin cycle genes without transgenes</a></h3><p class="item-sum">Scanning several model and crop genomes for short motifs resembling the octopine synthase enhancer, the authors found hits in every genome, including in promoters, and showed in a transient fluorescence assay that several derivatives from cowpea and soybean raised expression in different promoter contexts. The insertions created binding sites for TGA, NAC and bZIP factors. The proposal is cisgenic promoter engineering of RuBP regeneration genes by prime editing, but evidence so far is transient expression only, with no edited plants. Date shown is the PubMed entry date.</p><a class="item-src" href="https://doi.org/10.1111/tpj.71273" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">06</span><span>Journal of Integrative Plant Biology</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/jipb.70455" target="_blank" rel="noopener">A seed production system frees two line hybrid rice from the weather</a></h3><p class="item-sum">Two line hybrid rice depends on thermo sensitive genic male sterile lines whose fertility flips with temperature, which makes propagating them and producing hybrid seed risky. The iSPT system converts elite TGMS lines into stable genic male sterile lines while keeping their agronomic traits, so seed production no longer depends on temperature windows. The PubMed abstract is brief and gives no seed yield or purity figures.</p><a class="item-src" href="https://doi.org/10.1111/jipb.70455" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">07</span><span>Molecular Plant</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.molp.2026.11.016" target="_blank" rel="noopener">DeepTAN: a graph deep learning tool that builds trait aware gene networks</a></h3><p class="item-sum">DeepTAN combines guidance graph initialisation, multi scale representation learning and multi task optimisation to infer context specific gene networks, and was evaluated on <i>Arabidopsis</i>, rice and maize data. Fine tuned on flowering time, it recovered flowering modules and prioritised <i>PRK1</i> and <i>ECT5</i>, whose link through protein phosphorylation and m6A associated RNA regulation was then supported experimentally. The functional validation is in <i>Arabidopsis</i>.</p><a class="item-src" href="https://doi.org/10.1016/j.molp.2026.11.016" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">08</span><span>New Phytologist</span><time datetime="2026-12-03">3 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/nph.71793" target="_blank" rel="noopener">Chitin receptors that look alike read chitin differently, and that gives engineering rules</a></h3><p class="item-sum">Complementation assays in <i>Lotus japonicus</i> combined with structural modelling compared LysM chitin receptor ectodomains from <i>Lotus</i>, <i>Parasponia andersonii</i>, barley, <i>Arabidopsis</i> and cassava. The authors mapped the functions of the LysM1 and LysM2 domains and set out design principles for engineering new recognition capacities into receptors of non legumes, a step toward transferring symbiotic signalling. The work is a framework rather than an engineered crop.</p><a class="item-src" href="https://doi.org/10.1111/nph.71793" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">09</span><span>New Phytologist</span><time datetime="2026-12-03">3 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/nph.71797" target="_blank" rel="noopener">Knocking out a poplar DNA methylase raises syringyl lignin</a></h3><p class="item-sum">In <i>Populus trichocarpa</i>, only the promoters of <i>PtrCAld5H1</i> and <i>PtrCAld5H2</i> among lignin pathway genes are targeted by RNA directed DNA methylation at CHH sites, through <i>PtrDRM2</i> working with AGO4/6 and RDM1. CRISPR knockout of <i>PtrDRM2</i> reduced CHH methylation, derepressed the two genes and increased syringyl lignin, while overexpression of RdDM components did the reverse. That gives an epigenetic handle on wood composition for pulping and biorefining.</p><a class="item-src" href="https://doi.org/10.1111/nph.71797" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">10</span><span>Pest Management Science</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1002/ps.71546" target="_blank" rel="noopener">A drone that makes nanopesticide in flight, on demand</a></h3><p class="item-sum">The platform pairs flash nanoformation in a roughly 30 &micro;L confined impinging jet mixer with a drone mounted dispersal unit, producing up to 20 L per minute in the circulation tank (about 0.5 L per minute through the mixer). Co-precipitating chlorantraniliprole and emamectin benzoate gave composite nanoparticles of about 200 nm that stayed stable for a day with only 0.020 g/L Tween 80. The abstract reports formulation and engineering results, not field efficacy or dose reduction figures.</p><a class="item-src" href="https://doi.org/10.1002/ps.71546" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li></ol></section><section class="panel" role="tabpanel" id="p-ag" aria-labelledby="t-ag" hidden><div class="panel-head"><h2>Agriculture</h2><p>Crops, markets, policy and the prairie harvest</p></div><ol class="items"><li class="item"><div class="item-top"><span class="item-no">01</span><span>Nature Plants</span><time datetime="2026-12-03">3 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1038/s41477-026-02457-8" target="_blank" rel="noopener">A maize lipid kinase allele speeds grain dry down without costing yield</a></h3><p class="item-sum">A favourable natural allele of <i>ZmDGK4</i>, an endoplasmic reticulum diacylglycerol kinase, makes unsaturated phosphatidic acid that sustains ABA signalling and moves the kernel from filling to desiccation on time, combining higher expression with higher catalytic activity. Loss of the gene delayed maturation and raised grain water content, and introgressing the good allele consistently reduced grain water content across diverse hybrid backgrounds without hurting yield related traits. For short season maize, lower harvest moisture means lower drying costs.</p><a class="item-src" href="https://doi.org/10.1038/s41477-026-02457-8" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">02</span><span>Theoretical and Applied Genetics</span><time datetime="2026-12-04">4 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1007/s00122-026-05454-9" target="_blank" rel="noopener">An Ethiopian landrace gives spring wheat two stripe rust QTL, with markers</a></h3><p class="item-sum">In 156 recombinant inbred lines from AvS by PI 195097, tested with four predominant <i>Puccinia striiformis</i> f. sp. <i>tritici</i> races as seedlings and under natural infection at Mount Vernon and Pullman, Washington over two years, a 3AS QTL explained 7.6 to 46.9% of variation in every test, giving all stage resistance. A 3BL QTL acted only in adult plants in the field, explaining up to 13.7%. KASP markers were developed for both.</p><a class="item-src" href="https://doi.org/10.1007/s00122-026-05454-9" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">03</span><span>Nature Communications</span><time datetime="2026-11-02">2 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1038/s41467-026-79327-6" target="_blank" rel="noopener">A goatgrass powdery mildew gene with two LRR domains is cloned and ready for breeders</a></h3><p class="item-sum"><i>Pm7C</i> from <i>Aegilops caudata</i> was cloned by map based cloning, collinearity and donor transcriptomics despite structural variation and no reference genome for the species, and encodes an NLR carrying two distinct LRR domains. Mutagenesis, silencing and transgenic assays confirmed its function, and its coiled coil domain self associates and triggers cell death. The team also released introgression lines and a diagnostic marker. Electronically published 2 November; it entered PubMed inside this window.</p><a class="item-src" href="https://doi.org/10.1038/s41467-026-79327-6" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">04</span><span>Theoretical and Applied Genetics</span><time datetime="2026-12-04">4 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1007/s00122-026-05456-7" target="_blank" rel="noopener">A tandem kinase is the leading candidate for sunflower resistance to broomrape race G</a></h3><p class="item-sum">Fine mapping narrowed <i>Or<sub>Deb2</sub></i>, which gives resistance to <i>Orobanche cumana</i> race G, from 1.38 Mb to a 219.4 kb interval holding three small heat shock protein genes and three receptor like kinases. Two of the kinases are truncated, leaving RLK-2, a root expressed full length kinase pseudokinase of the tandem kinase family with variants unique to the resistant line. The gene is a candidate, not yet validated by transformation or mutants.</p><a class="item-src" href="https://doi.org/10.1007/s00122-026-05456-7" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">05</span><span>Pest Management Science</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1002/ps.71535" target="_blank" rel="noopener">Pooled amplicon sequencing finds SDHI resistance widespread in Irish Septoria</a></h3><p class="item-sum">Pooled sequencing of <i>SdhB</i>, <i>SdhC</i> and <i>SdhD</i> from Septoria tritici blotch lesions in commercial Irish winter wheat, with haplotypes called directly from reads, worked best at a 1.0% read frequency threshold and agreed largely with digital PCR and Sanger checks. Resistance associated changes, notably C-T79N and C-N86S, were widespread, often stacked within single isolates. The authors recommend routine pooled monitoring backed by targeted isolations, because some low frequency variants appeared only in isolate sequencing.</p><a class="item-src" href="https://doi.org/10.1002/ps.71535" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">06</span><span>Pest Management Science</span><time datetime="2026-12-03">3 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1002/ps.71527" target="_blank" rel="noopener">Fall armyworm feeding arms maize against corn borer but not bollworm</a></h3><p class="item-sum">In field plots, prior fall armyworm infestation reduced populations of Asian corn borer (<i>Ostrinia furnacalis</i>) and <i>Mythimna loreyi</i> but did not affect <i>Helicoverpa armigera</i>, and lab assays matched. Of 115 metabolites that shifted after armyworm feeding, methyl nicotinate rose more than tenfold and 6-methoxy-2-benzoxazolinone more than sevenfold, and several induced compounds were antifeedant or toxic to fall armyworm or <i>M. loreyi</i>. The invasion may be reshaping the rest of the maize pest community through the plant.</p><a class="item-src" href="https://doi.org/10.1002/ps.71527" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">07</span><span>The ISME Journal</span><time datetime="2026-12-03">3 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1093/ismejo/wrag300" target="_blank" rel="noopener">A maize ear rot fungus lures moths to lay eggs, then pushes the larvae to healthy plants</a></h3><p class="item-sum">In a four species system, <i>Fusarium verticillioides</i> infection in maize was associated with attracting egg laying by <i>Ostrinia furnacalis</i> while repelling the egg parasitoid <i>Trichogramma dendrolimi</i>. Infected plants accumulated fumonisin, lost stem nutrition and raised defences, which deterred larval feeding and drove larvae to move to healthy plants, spreading the fungus. The authors describe the pattern as consistent with, rather than proof of, an active transmission strategy.</p><a class="item-src" href="https://doi.org/10.1093/ismejo/wrag300" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">08</span><span>Journal of Experimental Botany</span><time datetime="2026-11-17">17 Nov 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1093/jxb/erag581" target="_blank" rel="noopener">Anther extrusion explains only half of hybrid wheat seed set, and flower architecture fills the gap</a></h3><p class="item-sum">Across 24 elite winter wheat genotypes, the authors measured anther extrusion kinetics, pollen release and floral bract architecture, all heritable and variable. Visual anther extrusion alone explained about 49% of variation in hybrid grain set, while the combined traits explained up to 77%, giving breeders a fuller way to pick male parents for hybrid seed production. Electronically published 17 November; it entered PubMed on 2 December.</p><a class="item-src" href="https://doi.org/10.1093/jxb/erag581" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">09</span><span>The Plant Genome</span><time datetime="2026-12-02">2 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1002/tpg2.70351" target="_blank" rel="noopener">Soybean may have far fewer <i>Rps</i> genes than the 40 on paper</a></h3><p class="item-sum">Close to 40 <i>Rps</i> genes or loci against <i>Phytophthora sojae</i> have been reported, but only the original set, minus <i>Rps2</i> and <i>Rps7</i>, has been matched to pathogen avirulence genes, and recent work found <i>Rps3b</i> and <i>Rps11</i> redundant. This review of 70 years of the pathosystem argues many names may describe the same genes, while pathogen populations now defeat most deployed resistance, and proposes a path to identify and deploy genuinely distinct genes. Date shown is the PubMed entry date.</p><a class="item-src" href="https://doi.org/10.1002/tpg2.70351" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li><li class="item"><div class="item-top"><span class="item-no">10</span><span>Journal of Food Science</span><time datetime="2026-12-03">3 Dec 2026</time></div><h3 class="item-title"><a href="https://doi.org/10.1111/1750-3841.71684" target="_blank" rel="noopener">Review: pulses raise the next wheat crop's protein, but evidence on gluten quality is thin</a></h3><p class="item-sum">Across rotation and intercropping studies, legumes generally raise or maintain wheat grain protein versus non legume baselines, though the response depends on legume species, residue, timing of nitrogen release, genotype and environment. Direct measurements of gliadin to glutenin balance, polymeric protein, dough rheology and baking performance after legumes remain scarce. The authors suggest quality gains are likeliest when legume nitrogen is still available from anthesis into early grain fill, and call for multiyear, multisite trials that follow the nitrogen through to the loaf. Date shown is the PubMed entry date.</p><a class="item-src" href="https://doi.org/10.1111/1750-3841.71684" target="_blank" rel="noopener">Read at doi.org &#8599;</a></li></ol></section>
+    <aside class="hero-side" aria-label="Issue pulse and quick signals">
+      <div class="card pulse-card"><div class="pulse-head"><span>Coverage Pulse</span><strong>30 items &middot; 3 domains</strong></div><div class="pulse-bar"><button type="button" class="pulse-seg" data-jump-sec="plant" style="width:33.3%;background:#1b7a50" title="Plant Sciences: 10 items" aria-label="Jump to Plant Sciences (10 items)"></button><button type="button" class="pulse-seg" data-jump-sec="biotech" style="width:33.3%;background:#b46d18" title="Biotechnology: 10 items" aria-label="Jump to Biotechnology (10 items)"></button><button type="button" class="pulse-seg" data-jump-sec="ag" style="width:33.3%;background:#8f5f24" title="Agriculture: 10 items" aria-label="Jump to Agriculture (10 items)"></button></div><div class="pulse-legend"><button type="button" class="pulse-item" data-jump-sec="plant"><span class="pulse-dot" style="background:#1b7a50"></span><span class="pulse-name">Plant Sci</span><span class="pulse-cnt">10</span></button><button type="button" class="pulse-item" data-jump-sec="biotech"><span class="pulse-dot" style="background:#b46d18"></span><span class="pulse-name">Biotech</span><span class="pulse-cnt">10</span></button><button type="button" class="pulse-item" data-jump-sec="ag"><span class="pulse-dot" style="background:#8f5f24"></span><span class="pulse-name">Agriculture</span><span class="pulse-cnt">10</span></button></div></div>
+      <div class="signals-stack"><a class="note-card" href="#s-plant" data-jump-sec="plant"><div class="note-top"><span class="note-kicker">Plant science</span><span class="note-jump">Jump &#8595;</span></div><p>Nitrogen ran through the plant section. In <i>Nature</i>, the root endophyte <i>Colletotrichum tofieldiae</i> passed nitrate directly to <i>Arabidopsis</i> and used its hyphae as a highway for a <i>Paraburkholderia</i> bacterium, with each partner restraining the other; a rice MADS box heterodimer was shown to sit where gibberellin and auxin meet to set nitrogen use efficiency; and a soybean micropeptide read from an upstream open reading frame turned up nodule glycolysis and nitrogen assimilation together.</p></a><a class="note-card" href="#s-biotech" data-jump-sec="biotech"><div class="note-top"><span class="note-kicker">Biotech</span><span class="note-jump">Jump &#8595;</span></div><p>Structure guided receptor engineering had a strong two days. Cryo-EM of the <i>Arabidopsis</i> NLR WRR4A showed it recognises unrelated white rust effectors by their shared backbone fold rather than their side chains, and the authors used that to re-engineer its specificity, while a cross species study of LysM chitin receptors laid out design rules for adding symbiotic recognition to non legumes. On the trait side, a South Asian rice <i>OsZIP10</i> allele raised grain zinc by about 25% and lowered cadmium, and fruit specific carotenoid rewiring more than doubled tomato &beta;-ionone.</p></a><a class="note-card" href="#s-ag" data-jump-sec="ag"><div class="note-top"><span class="note-kicker">Prairies</span><span class="note-jump">Jump &#8595;</span></div><p>Several items speak to Prairie crops. Beyond the stem rust lead, an Ethiopian spring wheat landrace yielded two stripe rust QTL with KASP markers from Washington State field trials, a <i>Nature Communications</i> paper cloned the powdery mildew gene <i>Pm7C</i> from <i>Aegilops caudata</i>, and a review of pulse rotations asks whether legume nitrogen improves wheat gluten as well as grain protein, finding the direct baking evidence thin. A Quebec study of trembling aspen, the dominant Prairie parkland tree, found 70% of stems linked by root grafts that keep otherwise vanished genotypes alive underground.</p></a></div>
+    </aside>
+  </div></div></section>
+
+  <div class="triage-dock" id="triageDock"><div class="wrap"><div class="triage-inner">
+    <div class="sec-pills" role="tablist" aria-label="Briefing sections"><button class="stab active" type="button" role="tab" aria-selected="true" data-sec="all">All Sections<span class="n">30</span></button><button class="stab" type="button" role="tab" aria-selected="false" data-sec="plant"><span class="sdot" style="background:#1b7a50"></span>Plant Sciences<span class="n">10</span></button><button class="stab" type="button" role="tab" aria-selected="false" data-sec="biotech"><span class="sdot" style="background:#b46d18"></span>Biotechnology<span class="n">10</span></button><button class="stab" type="button" role="tab" aria-selected="false" data-sec="ag"><span class="sdot" style="background:#8f5f24"></span>Agriculture<span class="n">10</span></button></div>
+    <div class="filter-row">
+      <div class="in-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input id="issueSearch" type="search" placeholder="Filter genes, species… (/)" autocomplete="off" aria-label="Filter items in this briefing"></div>
+      <div class="ep-chips"><button id="fPeer" class="ep-btn" type="button" aria-pressed="false">Peer-reviewed (30)</button><button id="fAra" class="ep-btn" type="button" aria-pressed="false">Crop-validated (4 Ara.)</button><button id="fSaved" class="ep-btn" type="button" aria-pressed="false">Saved only</button></div>
+      <div class="density-switch" role="group" aria-label="Card density">
+        <button id="dEditorial" class="dbtn active" type="button" aria-pressed="true">Editorial</button>
+        <button id="dCompact" class="dbtn" type="button" aria-pressed="false">Compact</button>
+      </div>
+    </div>
+  </div></div></div>
+
+  <div class="wrap" id="feedRoot">
+    <div class="card intel-strip">
+  <div class="ev-row">
+    <span class="ev-title">Evidence Mix</span>
+    <div class="ev-bar-wrap">
+      <div class="ev-bar" aria-hidden="true">
+        <span style="width:100.0%;background:#1b7a50" title="Peer-reviewed: 30"></span>
+        <span style="width:0.0%;background:#7c52c8" title="Preprints: 0"></span>
+        <span style="width:0.0%;background:#c94238" title="Company claims: 0"></span>
+        <span style="width:0.0%;background:#c78b2a" title="News / Trade / Partial: 0"></span>
+      </div>
+    </div>
+    <div class="ev-stats">
+      <span><i class="ev-sw" style="background:#1b7a50"></i>Peer 30</span>
+      <span><i class="ev-sw" style="background:#7c52c8"></i>Preprint 0</span>
+      <span><i class="ev-sw" style="background:#c94238"></i>Claim 0</span>
+      <span><i class="ev-sw" style="background:#c78b2a"></i>News/Trade 0</span>
+    </div>
+  </div>
+  <div class="spotlight-row"><span class="spot-kicker">Species &amp; Genes</span><button type="button" class="ent-pill" data-ent="Arabidopsis">Arabidopsis<span class="ec">6</span></button><button type="button" class="ent-pill" data-ent="Ostrinia furnacalis">Ostrinia furnacalis<span class="ec">2</span></button><button type="button" class="ent-pill" data-ent="Colletotrichum tofieldiae">Colletotrichum tofieldiae<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="CtAREA">CtAREA<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="NRT2">NRT2<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="Paraburkholderia monticola">Paraburkholderia monticola<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="SIF">SIF<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="WUSCHEL">WUSCHEL<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="Vrn-H1">Vrn-H1<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="OsMADS2">OsMADS2<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="OsMADS16">OsMADS16<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="indica">indica<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="japonica">japonica<span class="ec">1</span></button><button type="button" class="ent-pill" data-ent="GmFRS13a">GmFRS13a<span class="ec">1</span></button></div>
+</div>
+    <div class="feed-bar">
+      <span id="feedStatus">Showing 30 of 30 items</span>
+      <button id="clearFilters" class="clear-btn" type="button" hidden>Reset filters</button>
+    </div>
+    <section class="sec-block" id="s-plant" data-sec="plant"><div class="panel-head"><div class="panel-head-l"><span class="panel-dot" style="background:#1b7a50"></span><h2>Plant Sciences</h2></div><p>Physiology, genomics, pathology and development</p></div><ol class="items"><li class="item" data-id="20261204_plant_01" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="Colletotrichum tofieldiae|Arabidopsis|CtAREA|NRT2|Paraburkholderia monticola" data-hay="a root fungus feeds plants nitrate and ferries a helper bacterium along its hyphae the endophyte colletotrichum tofieldiae promoted growth of several plant species under nitrogen poor field and laboratory conditions, and isotope tracing in arabidopsis showed it transfers nitrogen directly through a pathway that needs its regulator ctarea, on top of boosting the plant&#x27;s own nrt2 uptake. its hyphae carry paraburkholderia monticola, which breaks down amino acids for an additive growth gain and also limits fungal overgrowth in hosts lacking brassicaceae defences, while the fungus in turn limits the bacterium. the mechanism is worked out mainly in arabidopsis, and the abstract gives no yield figures for crops. nature colletotrichum tofieldiae arabidopsis ctarea nrt2 paraburkholderia monticola  peer" data-title="A root fungus feeds plants nitrate and ferries a helper bacterium along its hyphae" data-source="Nature" data-date="2026-12-02" data-url="https://doi.org/10.1038/s41586-026-11358-x"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 01</span><span>Nature</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1038/s41586-026-11358-x" target="_blank" rel="noopener">A root fungus feeds plants nitrate and ferries a helper bacterium along its hyphae</a></h3><p class="item-sum">The endophyte <i>Colletotrichum tofieldiae</i> promoted growth of several plant species under nitrogen poor field and laboratory conditions, and isotope tracing in <i>Arabidopsis</i> showed it transfers nitrogen directly through a pathway that needs its regulator <i>CtAREA</i>, on top of boosting the plant's own <i>NRT2</i> uptake. Its hyphae carry <i>Paraburkholderia monticola</i>, which breaks down amino acids for an additive growth gain and also limits fungal overgrowth in hosts lacking Brassicaceae defences, while the fungus in turn limits the bacterium. The mechanism is worked out mainly in <i>Arabidopsis</i>, and the abstract gives no yield figures for crops.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1038/s41586-026-11358-x" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Colletotrichum tofieldiae">Colletotrichum tofieldiae</button><button type="button" class="item-ent" data-ent="Arabidopsis">Arabidopsis</button><button type="button" class="item-ent" data-ent="CtAREA">CtAREA</button><button type="button" class="item-ent" data-ent="NRT2">NRT2</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_plant_01" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_plant_02" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="SIF|WUSCHEL|Vrn-H1" data-hay="barley spikes initiate fast and die young, and one mads box gene sets the pace in indeterminate barley inflorescences, the mads box gene sif both terminates the inflorescence meristem through wuschel and activates floral meristems through vrn-h1, so it sets how many florets start and how many survive. the ancestral slow allele commits florets to maturation on time while a derived fast allele allows more initiations, and selection on these alleles after domestication gives barley populations different routes to the same yield traits. a triticeae specific duplication of sif is also linked to cold adaptation of inflorescence form. nature plants sif wuschel vrn-h1  peer" data-title="Barley spikes initiate fast and die young, and one MADS box gene sets the pace" data-source="Nature Plants" data-date="2026-12-02" data-url="https://doi.org/10.1038/s41477-026-02476-5"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 02</span><span>Nature Plants</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1038/s41477-026-02476-5" target="_blank" rel="noopener">Barley spikes initiate fast and die young, and one MADS box gene sets the pace</a></h3><p class="item-sum">In indeterminate barley inflorescences, the MADS box gene <i>SIF</i> both terminates the inflorescence meristem through <i>WUSCHEL</i> and activates floral meristems through <i>Vrn-H1</i>, so it sets how many florets start and how many survive. The ancestral slow allele commits florets to maturation on time while a derived fast allele allows more initiations, and selection on these alleles after domestication gives barley populations different routes to the same yield traits. A Triticeae specific duplication of <i>SIF</i> is also linked to cold adaptation of inflorescence form.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1038/s41477-026-02476-5" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="SIF">SIF</button><button type="button" class="item-ent" data-ent="WUSCHEL">WUSCHEL</button><button type="button" class="item-ent" data-ent="Vrn-H1">Vrn-H1</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_plant_02" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_plant_03" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="OsMADS2|OsMADS16|indica|japonica" data-hay="a rice mads box pair links gibberellin and auxin to nitrogen use efficiency osmads2 forms a heterodimer with osmads16 that switches on nitrogen metabolism and auxin biosynthesis genes, and the della protein slr1 breaks the pair apart unless gibberellin removes it. allelic variation in osmads2 contributes to the nitrogen use efficiency gap between indica and japonica, and introgressing an elite indica haplotype into japonica raised both nitrogen use efficiency and grain yield. the abstract does not give the size of the yield gain. science advances osmads2 osmads16 indica japonica  peer" data-title="A rice MADS box pair links gibberellin and auxin to nitrogen use efficiency" data-source="Science Advances" data-date="2026-12-02" data-url="https://doi.org/10.1126/sciadv.aeh1492"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 03</span><span>Science Advances</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1126/sciadv.aeh1492" target="_blank" rel="noopener">A rice MADS box pair links gibberellin and auxin to nitrogen use efficiency</a></h3><p class="item-sum"><i>OsMADS2</i> forms a heterodimer with <i>OsMADS16</i> that switches on nitrogen metabolism and auxin biosynthesis genes, and the DELLA protein SLR1 breaks the pair apart unless gibberellin removes it. Allelic variation in <i>OsMADS2</i> contributes to the nitrogen use efficiency gap between <i>indica</i> and <i>japonica</i>, and introgressing an elite <i>indica</i> haplotype into <i>japonica</i> raised both nitrogen use efficiency and grain yield. The abstract does not give the size of the yield gain.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1126/sciadv.aeh1492" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="OsMADS2">OsMADS2</button><button type="button" class="item-ent" data-ent="OsMADS16">OsMADS16</button><button type="button" class="item-ent" data-ent="indica">indica</button><button type="button" class="item-ent" data-ent="japonica">japonica</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_plant_03" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_plant_04" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="GmFRS13a|GmGS1γ1|GmPGD2a" data-hay="a soybean micropeptide makes nodules burn more sugar and fix more nitrogen npe1, a micropeptide encoded in an upstream open reading frame of the nodule specific transcript of gmfrs13a, is stabilised by phosphorylation at ser16 and then activates glycolytic enzymes and the nitrogen assimilation enzymes gmgs1γ1 and gmpgd2a. driving carbon breakdown and fixed nitrogen assimilation together improved nodule performance, growth and grain yield in soybean, and the peptide also improved nodules in common bean. phylogenetic analysis suggests the gene is soybean specific and may have come from rhizobia. molecular plant gmfrs13a gmgs1γ1 gmpgd2a  peer" data-title="A soybean micropeptide makes nodules burn more sugar and fix more nitrogen" data-source="Molecular Plant" data-date="2026-12-02" data-url="https://doi.org/10.1016/j.molp.2026.12.001"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 04</span><span>Molecular Plant</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.molp.2026.12.001" target="_blank" rel="noopener">A soybean micropeptide makes nodules burn more sugar and fix more nitrogen</a></h3><p class="item-sum">NPE1, a micropeptide encoded in an upstream open reading frame of the nodule specific transcript of <i>GmFRS13a</i>, is stabilised by phosphorylation at Ser16 and then activates glycolytic enzymes and the nitrogen assimilation enzymes <i>GmGS1&gamma;1</i> and <i>GmPGD2a</i>. Driving carbon breakdown and fixed nitrogen assimilation together improved nodule performance, growth and grain yield in soybean, and the peptide also improved nodules in common bean. Phylogenetic analysis suggests the gene is soybean specific and may have come from rhizobia.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.molp.2026.12.001" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="GmFRS13a">GmFRS13a</button><button type="button" class="item-ent" data-ent="GmGS1γ1">GmGS1γ1</button><button type="button" class="item-ent" data-ent="GmPGD2a">GmPGD2a</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_plant_04" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_plant_05" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="arabidopsis" data-ents="Arabidopsis" data-hay="drought hormone made in the veins has to travel to guard cells to close stomata mapping abscisic acid synthesis cell by cell in arabidopsis, the authors found that adaptive responses to water stress in roots and shoots require aba and its precursor abscisic aldehyde to move out of vascular tissue. they propose two routes, one making aba in the vasculature and moving it to guard cells and another converting phloem derived abscisic aldehyde to aba in epidermis or bundle sheath, and suggest tightly packed cells under leaf veins speed delivery. the work is arabidopsis only. science advances arabidopsis arabidopsis peer" data-title="Drought hormone made in the veins has to travel to guard cells to close stomata" data-source="Science Advances" data-date="2026-12-02" data-url="https://doi.org/10.1126/sciadv.aei3782"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 05</span><span>Science Advances</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span><span class="ebadge arabidopsis">Arabidopsis-only</span></div><h3 class="item-title"><a href="https://doi.org/10.1126/sciadv.aei3782" target="_blank" rel="noopener">Drought hormone made in the veins has to travel to guard cells to close stomata</a></h3><p class="item-sum">Mapping abscisic acid synthesis cell by cell in <i>Arabidopsis</i>, the authors found that adaptive responses to water stress in roots and shoots require ABA and its precursor abscisic aldehyde to move out of vascular tissue. They propose two routes, one making ABA in the vasculature and moving it to guard cells and another converting phloem derived abscisic aldehyde to ABA in epidermis or bundle sheath, and suggest tightly packed cells under leaf veins speed delivery. The work is <i>Arabidopsis</i> only.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1126/sciadv.aei3782" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Arabidopsis">Arabidopsis</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_plant_05" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_plant_06" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="Physcomitrium patens" data-hay="the enzyme that builds cutin has done the same job for 500 million years phylogenetics places genuine cutin synthase homologs only in bryophytes and vascular plants, and knocking out the genes in the moss physcomitrium patens disrupted gametophore development and cuticle integrity. the moss enzymes sit in the apoplast and polymerise a 10,16-dihydroxyhexadecanoic acid polyester from its monoacylglycerol, the same chemistry seen in flowering plants. the authors argue the enzyme family was a key step in plants colonising land. science advances physcomitrium patens  peer" data-title="The enzyme that builds cutin has done the same job for 500 million years" data-source="Science Advances" data-date="2026-12-02" data-url="https://doi.org/10.1126/sciadv.aei0163"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 06</span><span>Science Advances</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1126/sciadv.aei0163" target="_blank" rel="noopener">The enzyme that builds cutin has done the same job for 500 million years</a></h3><p class="item-sum">Phylogenetics places genuine CUTIN SYNTHASE homologs only in bryophytes and vascular plants, and knocking out the genes in the moss <i>Physcomitrium patens</i> disrupted gametophore development and cuticle integrity. The moss enzymes sit in the apoplast and polymerise a 10,16-dihydroxyhexadecanoic acid polyester from its monoacylglycerol, the same chemistry seen in flowering plants. The authors argue the enzyme family was a key step in plants colonising land.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1126/sciadv.aei0163" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Physcomitrium patens">Physcomitrium patens</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_plant_06" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_plant_07" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="arabidopsis" data-ents="Arabidopsis|REF6" data-hay="cold responsive genes come pre-marked, and h2a.z moves before transcription does chip-seq for h3k27me3 and h2a.z combined with planet-seq in arabidopsis showed cold regulated genes already share high levels of both marks before any cold cue. keeping h3k27me3 low at these genes through ref6 was needed for proper induction, while h2a.z occupancy shifted ahead of transcriptional changes and correlated with rna polymerase ii stalling, pointing to h2a.z as the cold switch. results are arabidopsis only and from short term cold. plant physiology arabidopsis ref6 arabidopsis peer" data-title="Cold responsive genes come pre-marked, and H2A.Z moves before transcription does" data-source="Plant Physiology" data-date="2026-12-02" data-url="https://doi.org/10.1093/plphys/kiag890"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 07</span><span>Plant Physiology</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span><span class="ebadge arabidopsis">Arabidopsis-only</span></div><h3 class="item-title"><a href="https://doi.org/10.1093/plphys/kiag890" target="_blank" rel="noopener">Cold responsive genes come pre-marked, and H2A.Z moves before transcription does</a></h3><p class="item-sum">ChIP-seq for H3K27me3 and H2A.Z combined with plaNET-seq in <i>Arabidopsis</i> showed cold regulated genes already share high levels of both marks before any cold cue. Keeping H3K27me3 low at these genes through <i>REF6</i> was needed for proper induction, while H2A.Z occupancy shifted ahead of transcriptional changes and correlated with RNA polymerase II stalling, pointing to H2A.Z as the cold switch. Results are <i>Arabidopsis</i> only and from short term cold.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1093/plphys/kiag890" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Arabidopsis">Arabidopsis</button><button type="button" class="item-ent" data-ent="REF6">REF6</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_plant_07" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_plant_08" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="RGN1" data-hay="a three gene module sets rice panicle branching and grain number lax1 directly activates rgn1 to control panicle branching and grain number, and gnp4 binds lax1 and raises its protein level to boost that transcription. rgn1 also has a conserved role in inflorescence development in wheat and foxtail millet. the abstract reports the module and its conservation but not grain number effect sizes. the date shown is the pubmed entry date, as the journal lists only the month. the plant journal rgn1  peer" data-title="A three gene module sets rice panicle branching and grain number" data-source="The Plant Journal" data-date="2026-12-03" data-url="https://doi.org/10.1111/tpj.71276"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 08</span><span>The Plant Journal</span><time datetime="2026-12-03">3 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/tpj.71276" target="_blank" rel="noopener">A three gene module sets rice panicle branching and grain number</a></h3><p class="item-sum">LAX1 directly activates <i>RGN1</i> to control panicle branching and grain number, and Gnp4 binds LAX1 and raises its protein level to boost that transcription. <i>RGN1</i> also has a conserved role in inflorescence development in wheat and foxtail millet. The abstract reports the module and its conservation but not grain number effect sizes. The date shown is the PubMed entry date, as the journal lists only the month.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/tpj.71276" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="RGN1">RGN1</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_plant_08" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261204_plant_09" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="" data-hay="a 220,000 nucleus grapevine atlas finds organ matters more than cell type a single nucleus atlas of the dwarf grapevine cultivar pixie covered more than 220,000 nuclei from nine organs in two replicates and annotated 46 cell types and structures. organ identity explained 65% of regulon activity variance against 17% for cell type, so epidermis and xylem parenchyma were heavily reprogrammed from organ to organ, while companion cells kept the same regulatory programme in all nine organs. the resource is aimed at cell resolved functional genomics in woody perennials. date shown is the pubmed entry date. the plant journal   peer" data-title="A 220,000 nucleus grapevine atlas finds organ matters more than cell type" data-source="The Plant Journal" data-date="2026-12-04" data-url="https://doi.org/10.1111/tpj.71277"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 09</span><span>The Plant Journal</span><time datetime="2026-12-04">4 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/tpj.71277" target="_blank" rel="noopener">A 220,000 nucleus grapevine atlas finds organ matters more than cell type</a></h3><p class="item-sum">A single nucleus atlas of the dwarf grapevine cultivar Pixie covered more than 220,000 nuclei from nine organs in two replicates and annotated 46 cell types and structures. Organ identity explained 65% of regulon activity variance against 17% for cell type, so epidermis and xylem parenchyma were heavily reprogrammed from organ to organ, while companion cells kept the same regulatory programme in all nine organs. The resource is aimed at cell resolved functional genomics in woody perennials. Date shown is the PubMed entry date.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/tpj.71277" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">65%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261204_plant_09" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261204_plant_10" data-sec="plant" data-secname="Plant Sci" data-ev="peer" data-flags="" data-ents="Populus tremuloides" data-hay="aspen keeps a genotype bank underground, wired together by root grafts in three natural trembling aspen (populus tremuloides) stands in quebec&#x27;s boreal forest, dendrochronology, root excavation and 49,000 snp markers from 421 samples showed 70% of sampled trees were joined by root grafts, including grafts to the living roots of dead stumps. of 33 genets identified, 15 were missing from the sampled trees before disturbance but reappeared in suckers afterwards. the authors call this a subterranean genotype bank that helps explain high clonal diversity in a species that rarely reproduces from seed. new phytologist populus tremuloides  peer" data-title="Aspen keeps a genotype bank underground, wired together by root grafts" data-source="New Phytologist" data-date="2026-12-03" data-url="https://doi.org/10.1111/nph.71802"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#1b7a50">PLANT SCI &middot; 10</span><span>New Phytologist</span><time datetime="2026-12-03">3 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/nph.71802" target="_blank" rel="noopener">Aspen keeps a genotype bank underground, wired together by root grafts</a></h3><p class="item-sum">In three natural trembling aspen (<i>Populus tremuloides</i>) stands in Quebec's boreal forest, dendrochronology, root excavation and 49,000 SNP markers from 421 samples showed 70% of sampled trees were joined by root grafts, including grafts to the living roots of dead stumps. Of 33 genets identified, 15 were missing from the sampled trees before disturbance but reappeared in suckers afterwards. The authors call this a subterranean genotype bank that helps explain high clonal diversity in a species that rarely reproduces from seed.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/nph.71802" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Populus tremuloides">Populus tremuloides</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">70%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261204_plant_10" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li></ol><p class="panel-empty" hidden>No items in Plant Sciences match your active filters.</p></section><section class="sec-block" id="s-biotech" data-sec="biotech"><div class="panel-head"><div class="panel-head-l"><span class="panel-dot" style="background:#b46d18"></span><h2>Biotechnology</h2></div><p>Gene editing, biologicals, regulation and industry</p></div><ol class="items"><li class="item" data-id="20261204_biotech_01" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="arabidopsis" data-ents="Arabidopsis|Albugo candida" data-hay="an immune receptor reads its targets by shape, and that let the authors rewire it cryo-em structures of the arabidopsis tir-nlr wrr4a assembled with two sequence distinct albugo candida effectors showed it engages the backbone of a shared ferredoxin-like fold largely independent of side chains, explaining how one receptor recognises many divergent white rust effectors. guided by the structures and alphafold models, the authors engineered wrr4a with altered recognition specificity, and the resting monomer structure informs how c-jid containing tir-nlrs are activated. the engineering is shown in arabidopsis and test systems, not yet in a crop. cell arabidopsis albugo candida arabidopsis peer" data-title="An immune receptor reads its targets by shape, and that let the authors rewire it" data-source="Cell" data-date="2026-12-02" data-url="https://doi.org/10.1016/j.cell.2026.11.005"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 01</span><span>Cell</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span><span class="ebadge arabidopsis">Arabidopsis-only</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.cell.2026.11.005" target="_blank" rel="noopener">An immune receptor reads its targets by shape, and that let the authors rewire it</a></h3><p class="item-sum">Cryo-EM structures of the <i>Arabidopsis</i> TIR-NLR WRR4A assembled with two sequence distinct <i>Albugo candida</i> effectors showed it engages the backbone of a shared ferredoxin-like fold largely independent of side chains, explaining how one receptor recognises many divergent white rust effectors. Guided by the structures and AlphaFold models, the authors engineered WRR4A with altered recognition specificity, and the resting monomer structure informs how C-JID containing TIR-NLRs are activated. The engineering is shown in <i>Arabidopsis</i> and test systems, not yet in a crop.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.cell.2026.11.005" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Arabidopsis">Arabidopsis</button><button type="button" class="item-ent" data-ent="Albugo candida">Albugo candida</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_biotech_01" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261204_biotech_02" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="OsZIP10" data-hay="one amino acid change in a rice transporter favours zinc over cadmium a gwas found oszip10 drives natural variation in rice grain zinc, and the rare oszip10 hap3 allele, mostly confined to south asian rice, carries a d186e substitution that increases selectivity for zinc over cadmium in yeast assays and structural models. introgressing hap3 into a chinese local variety raised grain zinc by about 25% and lowered cadmium without obvious agronomic penalty under the tested conditions. knockout and overexpression lines showed the transporter works in both root uptake and shoot translocation. plant communications oszip10  peer" data-title="One amino acid change in a rice transporter favours zinc over cadmium" data-source="Plant Communications" data-date="2026-12-02" data-url="https://doi.org/10.1016/j.xplc.2026.102209"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 02</span><span>Plant Communications</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.xplc.2026.102209" target="_blank" rel="noopener">One amino acid change in a rice transporter favours zinc over cadmium</a></h3><p class="item-sum">A GWAS found <i>OsZIP10</i> drives natural variation in rice grain zinc, and the rare <i>OsZIP10</i> HAP3 allele, mostly confined to South Asian rice, carries a D186E substitution that increases selectivity for zinc over cadmium in yeast assays and structural models. Introgressing HAP3 into a Chinese local variety raised grain zinc by about 25% and lowered cadmium without obvious agronomic penalty under the tested conditions. Knockout and overexpression lines showed the transporter works in both root uptake and shoot translocation.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.xplc.2026.102209" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="OsZIP10">OsZIP10</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">25%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261204_biotech_02" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261204_biotech_03" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="SlCCD1B|SlCYC-B" data-hay="rerouting tomato carotenoids lifted β-ionone 120% and added a week of shelf life explainable machine learning picked out slccd1b as a key gene for the flavour volatile β-ionone, and marker free transgenic tomatoes were built with cre/loxp that express slccd1b only in fruit and the lycopene β-cyclase slcyc-b throughout the plant. fruit β-ionone rose 120% and shelf life by seven days without loss of fruit weight or sugar, and seedlings were more drought and heat tolerant despite lower aba. these are transgenic lines tested under controlled conditions. journal of integrative plant biology slccd1b slcyc-b  peer" data-title="Rerouting tomato carotenoids lifted β-ionone 120% and added a week of shelf life" data-source="Journal of Integrative Plant Biology" data-date="2026-12-02" data-url="https://doi.org/10.1111/jipb.70464"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 03</span><span>Journal of Integrative Plant Biology</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/jipb.70464" target="_blank" rel="noopener">Rerouting tomato carotenoids lifted &beta;-ionone 120% and added a week of shelf life</a></h3><p class="item-sum">Explainable machine learning picked out <i>SlCCD1B</i> as a key gene for the flavour volatile &beta;-ionone, and marker free transgenic tomatoes were built with Cre/loxP that express <i>SlCCD1B</i> only in fruit and the lycopene &beta;-cyclase <i>SlCYC-B</i> throughout the plant. Fruit &beta;-ionone rose 120% and shelf life by seven days without loss of fruit weight or sugar, and seedlings were more drought and heat tolerant despite lower ABA. These are transgenic lines tested under controlled conditions.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/jipb.70464" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="SlCCD1B">SlCCD1B</button><button type="button" class="item-ent" data-ent="SlCYC-B">SlCYC-B</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">120%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261204_biotech_03" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261204_biotech_04" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="Juglans regia|MYB35|bHLH79" data-hay="a telomere to telomere walnut genome and 18 genome pangenome map oil quality loci the authors assembled a t2t juglans regia genome and a genus level pangenome from 18 assemblies and 1,517 accessions, including a 3.3 mb inversion on chromosome 10. graph based gwas on 386 accessions found 196 snp and 31 structural variant hotspots for seven fatty acid traits, including a cluster of three tandem myb35 copies and bhlh79 tied to palmitic acid. spatial and single nucleus transcriptomics localised the regulators of unsaturated fatty acid synthesis in the developing seed. plant communications juglans regia myb35 bhlh79  peer" data-title="A telomere to telomere walnut genome and 18 genome pangenome map oil quality loci" data-source="Plant Communications" data-date="2026-12-02" data-url="https://doi.org/10.1016/j.xplc.2026.102211"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 04</span><span>Plant Communications</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.xplc.2026.102211" target="_blank" rel="noopener">A telomere to telomere walnut genome and 18 genome pangenome map oil quality loci</a></h3><p class="item-sum">The authors assembled a T2T <i>Juglans regia</i> genome and a genus level pangenome from 18 assemblies and 1,517 accessions, including a 3.3 Mb inversion on chromosome 10. Graph based GWAS on 386 accessions found 196 SNP and 31 structural variant hotspots for seven fatty acid traits, including a cluster of three tandem <i>MYB35</i> copies and <i>bHLH79</i> tied to palmitic acid. Spatial and single nucleus transcriptomics localised the regulators of unsaturated fatty acid synthesis in the developing seed.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.xplc.2026.102211" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Juglans regia">Juglans regia</button><button type="button" class="item-ent" data-ent="MYB35">MYB35</button><button type="button" class="item-ent" data-ent="bHLH79">bHLH79</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">1,517 accessions</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261204_biotech_04" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_biotech_05" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="" data-hay="short native enhancer motifs could let prime editing boost calvin cycle genes without transgenes scanning several model and crop genomes for short motifs resembling the octopine synthase enhancer, the authors found hits in every genome, including in promoters, and showed in a transient fluorescence assay that several derivatives from cowpea and soybean raised expression in different promoter contexts. the insertions created binding sites for tga, nac and bzip factors. the proposal is cisgenic promoter engineering of rubp regeneration genes by prime editing, but evidence so far is transient expression only, with no edited plants. date shown is the pubmed entry date. the plant journal   peer" data-title="Short native enhancer motifs could let prime editing boost Calvin cycle genes without transgenes" data-source="The Plant Journal" data-date="2026-12-04" data-url="https://doi.org/10.1111/tpj.71273"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 05</span><span>The Plant Journal</span><time datetime="2026-12-04">4 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/tpj.71273" target="_blank" rel="noopener">Short native enhancer motifs could let prime editing boost Calvin cycle genes without transgenes</a></h3><p class="item-sum">Scanning several model and crop genomes for short motifs resembling the octopine synthase enhancer, the authors found hits in every genome, including in promoters, and showed in a transient fluorescence assay that several derivatives from cowpea and soybean raised expression in different promoter contexts. The insertions created binding sites for TGA, NAC and bZIP factors. The proposal is cisgenic promoter engineering of RuBP regeneration genes by prime editing, but evidence so far is transient expression only, with no edited plants. Date shown is the PubMed entry date.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/tpj.71273" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_biotech_05" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_biotech_06" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="" data-hay="a seed production system frees two line hybrid rice from the weather two line hybrid rice depends on thermo sensitive genic male sterile lines whose fertility flips with temperature, which makes propagating them and producing hybrid seed risky. the ispt system converts elite tgms lines into stable genic male sterile lines while keeping their agronomic traits, so seed production no longer depends on temperature windows. the pubmed abstract is brief and gives no seed yield or purity figures. journal of integrative plant biology   peer" data-title="A seed production system frees two line hybrid rice from the weather" data-source="Journal of Integrative Plant Biology" data-date="2026-12-02" data-url="https://doi.org/10.1111/jipb.70455"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 06</span><span>Journal of Integrative Plant Biology</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/jipb.70455" target="_blank" rel="noopener">A seed production system frees two line hybrid rice from the weather</a></h3><p class="item-sum">Two line hybrid rice depends on thermo sensitive genic male sterile lines whose fertility flips with temperature, which makes propagating them and producing hybrid seed risky. The iSPT system converts elite TGMS lines into stable genic male sterile lines while keeping their agronomic traits, so seed production no longer depends on temperature windows. The PubMed abstract is brief and gives no seed yield or purity figures.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/jipb.70455" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_biotech_06" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_biotech_07" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="Arabidopsis|PRK1|ECT5" data-hay="deeptan: a graph deep learning tool that builds trait aware gene networks deeptan combines guidance graph initialisation, multi scale representation learning and multi task optimisation to infer context specific gene networks, and was evaluated on arabidopsis, rice and maize data. fine tuned on flowering time, it recovered flowering modules and prioritised prk1 and ect5, whose link through protein phosphorylation and m6a associated rna regulation was then supported experimentally. the functional validation is in arabidopsis. molecular plant arabidopsis prk1 ect5  peer" data-title="DeepTAN: a graph deep learning tool that builds trait aware gene networks" data-source="Molecular Plant" data-date="2026-12-02" data-url="https://doi.org/10.1016/j.molp.2026.11.016"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 07</span><span>Molecular Plant</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1016/j.molp.2026.11.016" target="_blank" rel="noopener">DeepTAN: a graph deep learning tool that builds trait aware gene networks</a></h3><p class="item-sum">DeepTAN combines guidance graph initialisation, multi scale representation learning and multi task optimisation to infer context specific gene networks, and was evaluated on <i>Arabidopsis</i>, rice and maize data. Fine tuned on flowering time, it recovered flowering modules and prioritised <i>PRK1</i> and <i>ECT5</i>, whose link through protein phosphorylation and m6A associated RNA regulation was then supported experimentally. The functional validation is in <i>Arabidopsis</i>.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1016/j.molp.2026.11.016" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Arabidopsis">Arabidopsis</button><button type="button" class="item-ent" data-ent="PRK1">PRK1</button><button type="button" class="item-ent" data-ent="ECT5">ECT5</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_biotech_07" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_biotech_08" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="arabidopsis" data-ents="Lotus japonicus|Lotus|Parasponia andersonii|Arabidopsis" data-hay="chitin receptors that look alike read chitin differently, and that gives engineering rules complementation assays in lotus japonicus combined with structural modelling compared lysm chitin receptor ectodomains from lotus, parasponia andersonii, barley, arabidopsis and cassava. the authors mapped the functions of the lysm1 and lysm2 domains and set out design principles for engineering new recognition capacities into receptors of non legumes, a step toward transferring symbiotic signalling. the work is a framework rather than an engineered crop. new phytologist lotus japonicus lotus parasponia andersonii arabidopsis arabidopsis peer" data-title="Chitin receptors that look alike read chitin differently, and that gives engineering rules" data-source="New Phytologist" data-date="2026-12-03" data-url="https://doi.org/10.1111/nph.71793"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 08</span><span>New Phytologist</span><time datetime="2026-12-03">3 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span><span class="ebadge arabidopsis">Arabidopsis-only</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/nph.71793" target="_blank" rel="noopener">Chitin receptors that look alike read chitin differently, and that gives engineering rules</a></h3><p class="item-sum">Complementation assays in <i>Lotus japonicus</i> combined with structural modelling compared LysM chitin receptor ectodomains from <i>Lotus</i>, <i>Parasponia andersonii</i>, barley, <i>Arabidopsis</i> and cassava. The authors mapped the functions of the LysM1 and LysM2 domains and set out design principles for engineering new recognition capacities into receptors of non legumes, a step toward transferring symbiotic signalling. The work is a framework rather than an engineered crop.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/nph.71793" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Lotus japonicus">Lotus japonicus</button><button type="button" class="item-ent" data-ent="Lotus">Lotus</button><button type="button" class="item-ent" data-ent="Parasponia andersonii">Parasponia andersonii</button><button type="button" class="item-ent" data-ent="Arabidopsis">Arabidopsis</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_biotech_08" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_biotech_09" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="Populus trichocarpa|PtrCAld5H1|PtrCAld5H2|PtrDRM2" data-hay="knocking out a poplar dna methylase raises syringyl lignin in populus trichocarpa, only the promoters of ptrcald5h1 and ptrcald5h2 among lignin pathway genes are targeted by rna directed dna methylation at chh sites, through ptrdrm2 working with ago4/6 and rdm1. crispr knockout of ptrdrm2 reduced chh methylation, derepressed the two genes and increased syringyl lignin, while overexpression of rddm components did the reverse. that gives an epigenetic handle on wood composition for pulping and biorefining. new phytologist populus trichocarpa ptrcald5h1 ptrcald5h2 ptrdrm2  peer" data-title="Knocking out a poplar DNA methylase raises syringyl lignin" data-source="New Phytologist" data-date="2026-12-03" data-url="https://doi.org/10.1111/nph.71797"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 09</span><span>New Phytologist</span><time datetime="2026-12-03">3 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/nph.71797" target="_blank" rel="noopener">Knocking out a poplar DNA methylase raises syringyl lignin</a></h3><p class="item-sum">In <i>Populus trichocarpa</i>, only the promoters of <i>PtrCAld5H1</i> and <i>PtrCAld5H2</i> among lignin pathway genes are targeted by RNA directed DNA methylation at CHH sites, through <i>PtrDRM2</i> working with AGO4/6 and RDM1. CRISPR knockout of <i>PtrDRM2</i> reduced CHH methylation, derepressed the two genes and increased syringyl lignin, while overexpression of RdDM components did the reverse. That gives an epigenetic handle on wood composition for pulping and biorefining.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/nph.71797" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Populus trichocarpa">Populus trichocarpa</button><button type="button" class="item-ent" data-ent="PtrCAld5H1">PtrCAld5H1</button><button type="button" class="item-ent" data-ent="PtrCAld5H2">PtrCAld5H2</button><button type="button" class="item-ent" data-ent="PtrDRM2">PtrDRM2</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_biotech_09" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_biotech_10" data-sec="biotech" data-secname="Biotech" data-ev="peer" data-flags="" data-ents="" data-hay="a drone that makes nanopesticide in flight, on demand the platform pairs flash nanoformation in a roughly 30 µl confined impinging jet mixer with a drone mounted dispersal unit, producing up to 20 l per minute in the circulation tank (about 0.5 l per minute through the mixer). co-precipitating chlorantraniliprole and emamectin benzoate gave composite nanoparticles of about 200 nm that stayed stable for a day with only 0.020 g/l tween 80. the abstract reports formulation and engineering results, not field efficacy or dose reduction figures. pest management science   peer" data-title="A drone that makes nanopesticide in flight, on demand" data-source="Pest Management Science" data-date="2026-12-02" data-url="https://doi.org/10.1002/ps.71546"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#b46d18">BIOTECH &middot; 10</span><span>Pest Management Science</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1002/ps.71546" target="_blank" rel="noopener">A drone that makes nanopesticide in flight, on demand</a></h3><p class="item-sum">The platform pairs flash nanoformation in a roughly 30 &micro;L confined impinging jet mixer with a drone mounted dispersal unit, producing up to 20 L per minute in the circulation tank (about 0.5 L per minute through the mixer). Co-precipitating chlorantraniliprole and emamectin benzoate gave composite nanoparticles of about 200 nm that stayed stable for a day with only 0.020 g/L Tween 80. The abstract reports formulation and engineering results, not field efficacy or dose reduction figures.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1002/ps.71546" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_biotech_10" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li></ol><p class="panel-empty" hidden>No items in Biotechnology match your active filters.</p></section><section class="sec-block" id="s-ag" data-sec="ag"><div class="panel-head"><div class="panel-head-l"><span class="panel-dot" style="background:#8f5f24"></span><h2>Agriculture</h2></div><p>Crops, markets, policy and the prairie harvest</p></div><ol class="items"><li class="item" data-id="20261204_ag_01" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="ZmDGK4" data-hay="a maize lipid kinase allele speeds grain dry down without costing yield a favourable natural allele of zmdgk4, an endoplasmic reticulum diacylglycerol kinase, makes unsaturated phosphatidic acid that sustains aba signalling and moves the kernel from filling to desiccation on time, combining higher expression with higher catalytic activity. loss of the gene delayed maturation and raised grain water content, and introgressing the good allele consistently reduced grain water content across diverse hybrid backgrounds without hurting yield related traits. for short season maize, lower harvest moisture means lower drying costs. nature plants zmdgk4  peer" data-title="A maize lipid kinase allele speeds grain dry down without costing yield" data-source="Nature Plants" data-date="2026-12-03" data-url="https://doi.org/10.1038/s41477-026-02457-8"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 01</span><span>Nature Plants</span><time datetime="2026-12-03">3 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1038/s41477-026-02457-8" target="_blank" rel="noopener">A maize lipid kinase allele speeds grain dry down without costing yield</a></h3><p class="item-sum">A favourable natural allele of <i>ZmDGK4</i>, an endoplasmic reticulum diacylglycerol kinase, makes unsaturated phosphatidic acid that sustains ABA signalling and moves the kernel from filling to desiccation on time, combining higher expression with higher catalytic activity. Loss of the gene delayed maturation and raised grain water content, and introgressing the good allele consistently reduced grain water content across diverse hybrid backgrounds without hurting yield related traits. For short season maize, lower harvest moisture means lower drying costs.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1038/s41477-026-02457-8" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="ZmDGK4">ZmDGK4</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_ag_01" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261204_ag_02" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="Puccinia striiformis|tritici" data-hay="an ethiopian landrace gives spring wheat two stripe rust qtl, with markers in 156 recombinant inbred lines from avs by pi 195097, tested with four predominant puccinia striiformis f. sp. tritici races as seedlings and under natural infection at mount vernon and pullman, washington over two years, a 3as qtl explained 7.6 to 46.9% of variation in every test, giving all stage resistance. a 3bl qtl acted only in adult plants in the field, explaining up to 13.7%. kasp markers were developed for both. theoretical and applied genetics puccinia striiformis tritici  peer" data-title="An Ethiopian landrace gives spring wheat two stripe rust QTL, with markers" data-source="Theoretical and Applied Genetics" data-date="2026-12-04" data-url="https://doi.org/10.1007/s00122-026-05454-9"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 02</span><span>Theoretical and Applied Genetics</span><time datetime="2026-12-04">4 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1007/s00122-026-05454-9" target="_blank" rel="noopener">An Ethiopian landrace gives spring wheat two stripe rust QTL, with markers</a></h3><p class="item-sum">In 156 recombinant inbred lines from AvS by PI 195097, tested with four predominant <i>Puccinia striiformis</i> f. sp. <i>tritici</i> races as seedlings and under natural infection at Mount Vernon and Pullman, Washington over two years, a 3AS QTL explained 7.6 to 46.9% of variation in every test, giving all stage resistance. A 3BL QTL acted only in adult plants in the field, explaining up to 13.7%. KASP markers were developed for both.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1007/s00122-026-05454-9" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Puccinia striiformis">Puccinia striiformis</button><button type="button" class="item-ent" data-ent="tritici">tritici</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">46.9%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261204_ag_02" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_ag_03" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="Pm7C|Aegilops caudata" data-hay="a goatgrass powdery mildew gene with two lrr domains is cloned and ready for breeders pm7c from aegilops caudata was cloned by map based cloning, collinearity and donor transcriptomics despite structural variation and no reference genome for the species, and encodes an nlr carrying two distinct lrr domains. mutagenesis, silencing and transgenic assays confirmed its function, and its coiled coil domain self associates and triggers cell death. the team also released introgression lines and a diagnostic marker. electronically published 2 november; it entered pubmed inside this window. nature communications pm7c aegilops caudata  peer" data-title="A goatgrass powdery mildew gene with two LRR domains is cloned and ready for breeders" data-source="Nature Communications" data-date="2026-11-02" data-url="https://doi.org/10.1038/s41467-026-79327-6"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 03</span><span>Nature Communications</span><time datetime="2026-11-02">2 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1038/s41467-026-79327-6" target="_blank" rel="noopener">A goatgrass powdery mildew gene with two LRR domains is cloned and ready for breeders</a></h3><p class="item-sum"><i>Pm7C</i> from <i>Aegilops caudata</i> was cloned by map based cloning, collinearity and donor transcriptomics despite structural variation and no reference genome for the species, and encodes an NLR carrying two distinct LRR domains. Mutagenesis, silencing and transgenic assays confirmed its function, and its coiled coil domain self associates and triggers cell death. The team also released introgression lines and a diagnostic marker. Electronically published 2 November; it entered PubMed inside this window.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1038/s41467-026-79327-6" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Pm7C">Pm7C</button><button type="button" class="item-ent" data-ent="Aegilops caudata">Aegilops caudata</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_ag_03" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261204_ag_04" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="Orobanche cumana" data-hay="a tandem kinase is the leading candidate for sunflower resistance to broomrape race g fine mapping narrowed ordeb2, which gives resistance to orobanche cumana race g, from 1.38 mb to a 219.4 kb interval holding three small heat shock protein genes and three receptor like kinases. two of the kinases are truncated, leaving rlk-2, a root expressed full length kinase pseudokinase of the tandem kinase family with variants unique to the resistant line. the gene is a candidate, not yet validated by transformation or mutants. theoretical and applied genetics orobanche cumana  peer" data-title="A tandem kinase is the leading candidate for sunflower resistance to broomrape race G" data-source="Theoretical and Applied Genetics" data-date="2026-12-04" data-url="https://doi.org/10.1007/s00122-026-05456-7"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 04</span><span>Theoretical and Applied Genetics</span><time datetime="2026-12-04">4 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1007/s00122-026-05456-7" target="_blank" rel="noopener">A tandem kinase is the leading candidate for sunflower resistance to broomrape race G</a></h3><p class="item-sum">Fine mapping narrowed <i>Or<sub>Deb2</sub></i>, which gives resistance to <i>Orobanche cumana</i> race G, from 1.38 Mb to a 219.4 kb interval holding three small heat shock protein genes and three receptor like kinases. Two of the kinases are truncated, leaving RLK-2, a root expressed full length kinase pseudokinase of the tandem kinase family with variants unique to the resistant line. The gene is a candidate, not yet validated by transformation or mutants.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1007/s00122-026-05456-7" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Orobanche cumana">Orobanche cumana</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">1.38 Mb</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261204_ag_04" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261204_ag_05" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="SdhB|SdhC|SdhD" data-hay="pooled amplicon sequencing finds sdhi resistance widespread in irish septoria pooled sequencing of sdhb, sdhc and sdhd from septoria tritici blotch lesions in commercial irish winter wheat, with haplotypes called directly from reads, worked best at a 1.0% read frequency threshold and agreed largely with digital pcr and sanger checks. resistance associated changes, notably c-t79n and c-n86s, were widespread, often stacked within single isolates. the authors recommend routine pooled monitoring backed by targeted isolations, because some low frequency variants appeared only in isolate sequencing. pest management science sdhb sdhc sdhd  peer" data-title="Pooled amplicon sequencing finds SDHI resistance widespread in Irish Septoria" data-source="Pest Management Science" data-date="2026-12-02" data-url="https://doi.org/10.1002/ps.71535"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 05</span><span>Pest Management Science</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1002/ps.71535" target="_blank" rel="noopener">Pooled amplicon sequencing finds SDHI resistance widespread in Irish Septoria</a></h3><p class="item-sum">Pooled sequencing of <i>SdhB</i>, <i>SdhC</i> and <i>SdhD</i> from Septoria tritici blotch lesions in commercial Irish winter wheat, with haplotypes called directly from reads, worked best at a 1.0% read frequency threshold and agreed largely with digital PCR and Sanger checks. Resistance associated changes, notably C-T79N and C-N86S, were widespread, often stacked within single isolates. The authors recommend routine pooled monitoring backed by targeted isolations, because some low frequency variants appeared only in isolate sequencing.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1002/ps.71535" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="SdhB">SdhB</button><button type="button" class="item-ent" data-ent="SdhC">SdhC</button><button type="button" class="item-ent" data-ent="SdhD">SdhD</button></div></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">1.0%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261204_ag_05" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_ag_06" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="Ostrinia furnacalis|Mythimna loreyi|Helicoverpa armigera|M. loreyi" data-hay="fall armyworm feeding arms maize against corn borer but not bollworm in field plots, prior fall armyworm infestation reduced populations of asian corn borer (ostrinia furnacalis) and mythimna loreyi but did not affect helicoverpa armigera, and lab assays matched. of 115 metabolites that shifted after armyworm feeding, methyl nicotinate rose more than tenfold and 6-methoxy-2-benzoxazolinone more than sevenfold, and several induced compounds were antifeedant or toxic to fall armyworm or m. loreyi. the invasion may be reshaping the rest of the maize pest community through the plant. pest management science ostrinia furnacalis mythimna loreyi helicoverpa armigera m. loreyi  peer" data-title="Fall armyworm feeding arms maize against corn borer but not bollworm" data-source="Pest Management Science" data-date="2026-12-03" data-url="https://doi.org/10.1002/ps.71527"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 06</span><span>Pest Management Science</span><time datetime="2026-12-03">3 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1002/ps.71527" target="_blank" rel="noopener">Fall armyworm feeding arms maize against corn borer but not bollworm</a></h3><p class="item-sum">In field plots, prior fall armyworm infestation reduced populations of Asian corn borer (<i>Ostrinia furnacalis</i>) and <i>Mythimna loreyi</i> but did not affect <i>Helicoverpa armigera</i>, and lab assays matched. Of 115 metabolites that shifted after armyworm feeding, methyl nicotinate rose more than tenfold and 6-methoxy-2-benzoxazolinone more than sevenfold, and several induced compounds were antifeedant or toxic to fall armyworm or <i>M. loreyi</i>. The invasion may be reshaping the rest of the maize pest community through the plant.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1002/ps.71527" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Ostrinia furnacalis">Ostrinia furnacalis</button><button type="button" class="item-ent" data-ent="Mythimna loreyi">Mythimna loreyi</button><button type="button" class="item-ent" data-ent="Helicoverpa armigera">Helicoverpa armigera</button><button type="button" class="item-ent" data-ent="M. loreyi">M. loreyi</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_ag_06" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_ag_07" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="Fusarium verticillioides|Ostrinia furnacalis|Trichogramma dendrolimi" data-hay="a maize ear rot fungus lures moths to lay eggs, then pushes the larvae to healthy plants in a four species system, fusarium verticillioides infection in maize was associated with attracting egg laying by ostrinia furnacalis while repelling the egg parasitoid trichogramma dendrolimi. infected plants accumulated fumonisin, lost stem nutrition and raised defences, which deterred larval feeding and drove larvae to move to healthy plants, spreading the fungus. the authors describe the pattern as consistent with, rather than proof of, an active transmission strategy. the isme journal fusarium verticillioides ostrinia furnacalis trichogramma dendrolimi  peer" data-title="A maize ear rot fungus lures moths to lay eggs, then pushes the larvae to healthy plants" data-source="The ISME Journal" data-date="2026-12-03" data-url="https://doi.org/10.1093/ismejo/wrag300"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 07</span><span>The ISME Journal</span><time datetime="2026-12-03">3 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1093/ismejo/wrag300" target="_blank" rel="noopener">A maize ear rot fungus lures moths to lay eggs, then pushes the larvae to healthy plants</a></h3><p class="item-sum">In a four species system, <i>Fusarium verticillioides</i> infection in maize was associated with attracting egg laying by <i>Ostrinia furnacalis</i> while repelling the egg parasitoid <i>Trichogramma dendrolimi</i>. Infected plants accumulated fumonisin, lost stem nutrition and raised defences, which deterred larval feeding and drove larvae to move to healthy plants, spreading the fungus. The authors describe the pattern as consistent with, rather than proof of, an active transmission strategy.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1093/ismejo/wrag300" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Fusarium verticillioides">Fusarium verticillioides</button><button type="button" class="item-ent" data-ent="Ostrinia furnacalis">Ostrinia furnacalis</button><button type="button" class="item-ent" data-ent="Trichogramma dendrolimi">Trichogramma dendrolimi</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_ag_07" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item has-metric" data-id="20261204_ag_08" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="" data-hay="anther extrusion explains only half of hybrid wheat seed set, and flower architecture fills the gap across 24 elite winter wheat genotypes, the authors measured anther extrusion kinetics, pollen release and floral bract architecture, all heritable and variable. visual anther extrusion alone explained about 49% of variation in hybrid grain set, while the combined traits explained up to 77%, giving breeders a fuller way to pick male parents for hybrid seed production. electronically published 17 november; it entered pubmed on 2 december. journal of experimental botany   peer" data-title="Anther extrusion explains only half of hybrid wheat seed set, and flower architecture fills the gap" data-source="Journal of Experimental Botany" data-date="2026-11-17" data-url="https://doi.org/10.1093/jxb/erag581"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 08</span><span>Journal of Experimental Botany</span><time datetime="2026-11-17">17 Nov 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1093/jxb/erag581" target="_blank" rel="noopener">Anther extrusion explains only half of hybrid wheat seed set, and flower architecture fills the gap</a></h3><p class="item-sum">Across 24 elite winter wheat genotypes, the authors measured anther extrusion kinetics, pollen release and floral bract architecture, all heritable and variable. Visual anther extrusion alone explained about 49% of variation in hybrid grain set, while the combined traits explained up to 77%, giving breeders a fuller way to pick male parents for hybrid seed production. Electronically published 17 November; it entered PubMed on 2 December.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1093/jxb/erag581" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><div class="stat-box"><div class="stat-val">49%</div><div class="stat-lbl">Key figure</div></div><button type="button" class="save-btn" data-id="20261204_ag_08" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_ag_09" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="Rps|Phytophthora sojae|Rps2|Rps7|Rps3b|Rps11" data-hay="soybean may have far fewer rps genes than the 40 on paper close to 40 rps genes or loci against phytophthora sojae have been reported, but only the original set, minus rps2 and rps7, has been matched to pathogen avirulence genes, and recent work found rps3b and rps11 redundant. this review of 70 years of the pathosystem argues many names may describe the same genes, while pathogen populations now defeat most deployed resistance, and proposes a path to identify and deploy genuinely distinct genes. date shown is the pubmed entry date. the plant genome rps phytophthora sojae rps2 rps7 rps3b rps11  peer" data-title="Soybean may have far fewer Rps genes than the 40 on paper" data-source="The Plant Genome" data-date="2026-12-02" data-url="https://doi.org/10.1002/tpg2.70351"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 09</span><span>The Plant Genome</span><time datetime="2026-12-02">2 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1002/tpg2.70351" target="_blank" rel="noopener">Soybean may have far fewer <i>Rps</i> genes than the 40 on paper</a></h3><p class="item-sum">Close to 40 <i>Rps</i> genes or loci against <i>Phytophthora sojae</i> have been reported, but only the original set, minus <i>Rps2</i> and <i>Rps7</i>, has been matched to pathogen avirulence genes, and recent work found <i>Rps3b</i> and <i>Rps11</i> redundant. This review of 70 years of the pathosystem argues many names may describe the same genes, while pathogen populations now defeat most deployed resistance, and proposes a path to identify and deploy genuinely distinct genes. Date shown is the PubMed entry date.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1002/tpg2.70351" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button><div class=item-ents><button type="button" class="item-ent" data-ent="Rps">Rps</button><button type="button" class="item-ent" data-ent="Phytophthora sojae">Phytophthora sojae</button><button type="button" class="item-ent" data-ent="Rps2">Rps2</button><button type="button" class="item-ent" data-ent="Rps7">Rps7</button></div></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_ag_09" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li><li class="item" data-id="20261204_ag_10" data-sec="ag" data-secname="Agriculture" data-ev="peer" data-flags="" data-ents="" data-hay="review: pulses raise the next wheat crop&#x27;s protein, but evidence on gluten quality is thin across rotation and intercropping studies, legumes generally raise or maintain wheat grain protein versus non legume baselines, though the response depends on legume species, residue, timing of nitrogen release, genotype and environment. direct measurements of gliadin to glutenin balance, polymeric protein, dough rheology and baking performance after legumes remain scarce. the authors suggest quality gains are likeliest when legume nitrogen is still available from anthesis into early grain fill, and call for multiyear, multisite trials that follow the nitrogen through to the loaf. date shown is the pubmed entry date. journal of food science   peer" data-title="Review: pulses raise the next wheat crop&#x27;s protein, but evidence on gluten quality is thin" data-source="Journal of Food Science" data-date="2026-12-03" data-url="https://doi.org/10.1111/1750-3841.71684"><div class="item-main"><div class="item-top"><span class="item-no" style="color:#8f5f24">AGRICULTURE &middot; 10</span><span>Journal of Food Science</span><time datetime="2026-12-03">3 Dec 2026</time><span class="ebadge peer">Peer-reviewed</span></div><h3 class="item-title"><a href="https://doi.org/10.1111/1750-3841.71684" target="_blank" rel="noopener">Review: pulses raise the next wheat crop's protein, but evidence on gluten quality is thin</a></h3><p class="item-sum">Across rotation and intercropping studies, legumes generally raise or maintain wheat grain protein versus non legume baselines, though the response depends on legume species, residue, timing of nitrogen release, genotype and environment. Direct measurements of gliadin to glutenin balance, polymeric protein, dough rheology and baking performance after legumes remain scarce. The authors suggest quality gains are likeliest when legume nitrogen is still available from anthesis into early grain fill, and call for multiyear, multisite trials that follow the nitrogen through to the loaf. Date shown is the PubMed entry date.</p><div class="item-foot"><a class="item-src" href="https://doi.org/10.1111/1750-3841.71684" target="_blank" rel="noopener">Read at doi.org &#8599;</a><button type="button" class="act-link act-bib">BibTeX</button><button type="button" class="act-link act-md">Markdown</button></div></div><div class="item-rail"><button type="button" class="save-btn" data-id="20261204_ag_10" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span>Save</span></button></div></li></ol><p class="panel-empty" hidden>No items in Agriculture match your active filters.</p></section>
+    <div id="emptyAll" class="panel-empty" hidden>
+      No items match your active filters. <button id="resetEmptyAll" class="clear-btn" type="button" style="margin-left:8px">Reset filters</button>
+    </div>
     <nav class="issuenav" aria-label="Issues"><a class="navcard" href="briefing_2026_12_02.html"><span class="k">Previous issue</span><span class="v">No. 27 · 2 Dec 2026</span></a><a class="navcard" href="../index.html#archive"><span class="k">Archive</span><span class="v">All 38 briefings</span></a><a class="navcard" href="briefing_2026_12_05.html"><span class="k">Next issue</span><span class="v">No. 29 · 5 Dec 2026</span></a></nav>
   </div>
 </main>
@@ -186,21 +426,49 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
       </div>
       <div>
         <h2 class="footer-h">Sections</h2>
-        <ul class="footer-list"><li><a href="#latest">Latest issue</a></li><li><a href="#archive">Archive</a></li><li><a href="#topics">Coverage pillars</a></li></ul>
+        <ul class="footer-list">
+          <li><a href="../index.html#latest">Latest issue</a></li>
+          <li><a href="../index.html#archive">Archive</a></li>
+          <li><a href="../index.html#topics">Coverage pillars</a></li>
+        </ul>
       </div>
       <div>
         <h2 class="footer-h">Record</h2>
-        <ul class="footer-list"><li>38 issues published</li><li>1397 items reviewed</li><li>Since 19 Oct 2026</li></ul>
+        <ul class="footer-list">
+          <li>38 issues published</li>
+          <li>1,397 items reviewed</li>
+          <li>Since 19 Oct 2026</li>
+        </ul>
       </div>
     </div>
     <div class="footer-bar">
       <span>Published daily at 9:00 CST</span>
-      <span><a href="../index.html" style="text-decoration:none">Latest: No. 38 &#8594;</a></span>
+      <span><a href="briefing_2026_12_15.html" style="text-decoration:none">Latest: No. 38 &#8594;</a></span>
     </div>
   </div>
 </footer>
+<div id="drawerBackdrop" class="drawer-backdrop"></div>
+<aside id="queueDrawer" class="drawer" role="dialog" aria-modal="true" aria-label="Saved reading queue" aria-hidden="true">
+  <div class="drawer-head">
+    <div>
+      <h2>Reading Queue</h2>
+      <p>Saved across issues in this browser. Export anytime.</p>
+    </div>
+    <button id="drawerClose" class="icon-btn" type="button" aria-label="Close reading queue">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div id="queueBody" class="drawer-body"></div>
+  <div class="drawer-foot">
+    <button id="queueCopyMd" class="btn" type="button">Copy Markdown</button>
+    <button id="queueCopyBib" class="btn-sm" type="button">BibTeX</button>
+    <button id="queueClear" class="btn-sm" type="button">Clear</button>
+  </div>
+</aside>
+<div id="abtToast" class="toast" role="status" aria-live="polite"></div>
 <script>
 (function(){
+var QUEUE_KEY='abt-queue-v1';
 var btn=document.getElementById('themeToggle');
 if(btn)btn.addEventListener('click',function(){
   var dark=document.documentElement.getAttribute('data-theme')==='dark';
@@ -217,36 +485,406 @@ if(mb&&mm){
   });
   mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mm.classList.remove('open');mb.setAttribute('aria-expanded','false')})});
 }
+
+function escHtml(s){
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function loadQueue(){
+  try{var raw=localStorage.getItem(QUEUE_KEY);return raw?JSON.parse(raw):[]}catch(e){return []}
+}
+function saveQueue(list){
+  try{localStorage.setItem(QUEUE_KEY,JSON.stringify(list))}catch(e){}
+}
+var toastTimer=null;
+function toast(msg){
+  var el=document.getElementById('abtToast');
+  if(!el)return;
+  el.textContent=msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){el.classList.remove('show')},2200);
+}
+function copyText(txt,okMsg){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(function(){toast(okMsg)}).catch(function(){fallbackCopy(txt,okMsg)});
+  }else{fallbackCopy(txt,okMsg)}
+}
+function fallbackCopy(txt,okMsg){
+  var ta=document.createElement('textarea');
+  ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');toast(okMsg)}catch(e){toast('Copy failed')}
+  document.body.removeChild(ta);
+}
+function formatBibtex(it){
+  var slug=(it.id||'item').replace(/[^a-zA-Z0-9_]/g,'_');
+  var yr=(it.date||'2026').slice(0,4);
+  return '@article{agbiotech_'+slug+',\n  title = {'+it.title+'},\n  journal = {'+it.source+'},\n  year = {'+yr+'},\n  url = {'+it.url+'}\n}';
+}
+function renderQueueUI(){
+  var q=loadQueue();
+  var badge=document.getElementById('queueBadge');
+  if(badge){
+    badge.textContent=String(q.length);
+    badge.classList.toggle('has-items',q.length>0);
+  }
+  var body=document.getElementById('queueBody');
+  if(body){
+    if(!q.length){
+      body.innerHTML='<div class="drawer-empty">No saved papers yet.<br>Click <strong>Save</strong> on any briefing item to build a cross-issue reading list.</div>';
+    }else{
+      body.innerHTML=q.map(function(it){
+        return '<div class="q-item"><div class="q-item-top"><span>'+escHtml(it.section)+' &middot; '+escHtml(it.source)+'</span><span>'+escHtml(it.issue||'')+'</span></div>'
+          +'<a class="q-item-title" href="'+escHtml(it.url)+'" target="_blank" rel="noopener">'+escHtml(it.title)+'</a>'
+          +'<div class="q-item-acts"><button type="button" data-qbib="'+escHtml(it.id)+'">BibTeX</button>'
+          +'<button type="button" data-qmd="'+escHtml(it.id)+'">Markdown</button>'
+          +'<button type="button" class="rm" data-qrm="'+escHtml(it.id)+'">Remove</button></div></div>';
+      }).join('');
+    }
+  }
+  document.querySelectorAll('.save-btn[data-id]').forEach(function(b){
+    var has=q.some(function(x){return x.id===b.dataset.id});
+    b.classList.toggle('saved',has);
+    b.setAttribute('aria-pressed',has?'true':'false');
+    var sp=b.querySelector('span');
+    if(sp)sp.textContent=has?'Saved':'Save';
+  });
+}
+function openDrawer(on){
+  var bd=document.getElementById('drawerBackdrop'),dr=document.getElementById('queueDrawer');
+  if(!bd||!dr)return;
+  if(on)renderQueueUI();
+  bd.classList.toggle('open',on);
+  dr.classList.toggle('open',on);
+  dr.setAttribute('aria-hidden',on?'false':'true');
+}
+var qBtn=document.getElementById('queueToggle');
+if(qBtn)qBtn.addEventListener('click',function(){openDrawer(true)});
+var qClose=document.getElementById('drawerClose');
+if(qClose)qClose.addEventListener('click',function(){openDrawer(false)});
+var qBd=document.getElementById('drawerBackdrop');
+if(qBd)qBd.addEventListener('click',function(){openDrawer(false)});
+var qBody=document.getElementById('queueBody');
+if(qBody)qBody.addEventListener('click',function(e){
+  var t=e.target;
+  var q=loadQueue();
+  if(t.dataset.qrm){
+    q=q.filter(function(x){return x.id!==t.dataset.qrm});
+    saveQueue(q);renderQueueUI();
+    if(window.__abtRefreshSaved)window.__abtRefreshSaved();
+    toast('Removed from reading queue');
+  }else if(t.dataset.qbib){
+    var it=q.find(function(x){return x.id===t.dataset.qbib});
+    if(it)copyText(formatBibtex(it),'Copied BibTeX');
+  }else if(t.dataset.qmd){
+    var it2=q.find(function(x){return x.id===t.dataset.qmd});
+    if(it2)copyText('- **'+it2.title+'** (*'+it2.source+'*, '+it2.date+') — '+it2.url,'Copied Markdown');
+  }
+});
+var btnCopyMd=document.getElementById('queueCopyMd');
+if(btnCopyMd)btnCopyMd.addEventListener('click',function(){
+  var q=loadQueue();
+  if(!q.length){toast('Queue is empty');return}
+  var md='### AgBioTech Reading Queue\n'+q.map(function(it){
+    return '- **'+it.title+'** (*'+it.source+'*, '+it.date+') — '+it.url;
+  }).join('\n');
+  copyText(md,'Copied '+q.length+' items as Markdown');
+});
+var btnCopyBib=document.getElementById('queueCopyBib');
+if(btnCopyBib)btnCopyBib.addEventListener('click',function(){
+  var q=loadQueue();
+  if(!q.length){toast('Queue is empty');return}
+  copyText(q.map(formatBibtex).join('\n\n'),'Copied '+q.length+' BibTeX entries');
+});
+var btnClear=document.getElementById('queueClear');
+if(btnClear)btnClear.addEventListener('click',function(){
+  saveQueue([]);renderQueueUI();
+  if(window.__abtRefreshSaved)window.__abtRefreshSaved();
+  toast('Reading queue cleared');
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape')openDrawer(false);
+});
+window.ABT={loadQueue:loadQueue,saveQueue:saveQueue,renderQueueUI:renderQueueUI,toast:toast,copyText:copyText,formatBibtex:formatBibtex};
+renderQueueUI();
 })();
 
 (function(){
-var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
-if(!tabs.length)return;
-function show(t,focus){
-  tabs.forEach(function(x){
-    var on=x===t;
-    x.setAttribute('aria-selected',on);
-    x.classList.toggle('active',on);
-    x.tabIndex=on?0:-1;
-    document.getElementById('p-'+x.dataset.k).hidden=!on;
-  });
-  if(focus)t.focus();
-  try{history.replaceState(null,'','#'+t.dataset.k)}catch(e){}
+var ISSUE_LABEL = "No. 028 (4 Dec 2026)";
+var st = {
+  sec: 'all',
+  q: '',
+  peerOnly: false,
+  hidePre: false,
+  hideClaim: false,
+  hideAra: false,
+  savedOnly: false,
+  entity: '',
+  compact: false
+};
+var tabs = [].slice.call(document.querySelectorAll('.stab[data-sec]'));
+var blocks = [].slice.call(document.querySelectorAll('.sec-block[data-sec]'));
+var items = [].slice.call(document.querySelectorAll('li.item[data-id]'));
+var feedRoot = document.getElementById('feedRoot');
+var elSearch = document.getElementById('issueSearch');
+var elStatus = document.getElementById('feedStatus');
+var elClear = document.getElementById('clearFilters');
+var elEmptyAll = document.getElementById('emptyAll');
+
+function savedSet(){
+  var q = window.ABT ? window.ABT.loadQueue() : [];
+  var s = new Set();
+  q.forEach(function(x){ s.add(x.id); });
+  return s;
 }
-tabs.forEach(function(t,i){
-  t.addEventListener('click',function(){show(t)});
-  t.addEventListener('keydown',function(e){
-    var j={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
-    if(j===undefined)return;
-    e.preventDefault();show(tabs[(j+tabs.length)%tabs.length],true);
+
+function itemMatches(li, saved){
+  if (st.peerOnly && li.dataset.ev !== 'peer') return false;
+  var fl = (li.dataset.flags || '').split(',').filter(Boolean);
+  if (st.hidePre && fl.indexOf('preprint') !== -1) return false;
+  if (st.hideClaim && fl.indexOf('claim') !== -1) return false;
+  if (st.hideAra && fl.indexOf('arabidopsis') !== -1) return false;
+  if (st.savedOnly && !saved.has(li.dataset.id)) return false;
+  if (st.entity){
+    var ents = (li.dataset.ents || '').toLowerCase().split('|');
+    if (ents.indexOf(st.entity.toLowerCase()) === -1) return false;
+  }
+  if (st.q){
+    if ((li.dataset.hay || '').indexOf(st.q) === -1) return false;
+  }
+  return true;
+}
+
+function apply(){
+  var saved = savedSet();
+  var totalMatch = 0;
+  var countsBySec = {};
+  var totalsBySec = {};
+
+  blocks.forEach(function(b){
+    var k = b.dataset.sec;
+    countsBySec[k] = 0;
+    totalsBySec[k] = 0;
+  });
+
+  items.forEach(function(li){
+    var k = li.dataset.sec;
+    totalsBySec[k] = (totalsBySec[k] || 0) + 1;
+    var ok = itemMatches(li, saved);
+    if (ok) countsBySec[k] = (countsBySec[k] || 0) + 1;
+    var visible = ok && (st.sec === 'all' || st.sec === k);
+    li.hidden = !visible;
+    if (visible) totalMatch++;
+  });
+
+  var hasFilter = !!(st.q || st.peerOnly || st.hidePre || st.hideClaim || st.hideAra || st.savedOnly || st.entity);
+  var allFilteredTotal = Object.keys(countsBySec).reduce(function(a, k){ return a + countsBySec[k]; }, 0);
+
+  blocks.forEach(function(b){
+    var k = b.dataset.sec;
+    var secVis = (st.sec === 'all' || st.sec === k);
+    var c = countsBySec[k] || 0;
+    if (st.sec === 'all' && hasFilter && c === 0){
+      b.hidden = true;
+    } else {
+      b.hidden = !secVis;
+    }
+    var emptyP = b.querySelector('.panel-empty');
+    if (emptyP) emptyP.hidden = !(secVis && c === 0 && totalsBySec[k] > 0);
+  });
+
+  tabs.forEach(function(t){
+    var k = t.dataset.sec;
+    var on = (st.sec === k);
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', on ? 'true' : 'false');
+    var nEl = t.querySelector('.n');
+    if (nEl){
+      if (k === 'all'){
+        nEl.textContent = hasFilter ? (allFilteredTotal + '/' + items.length) : String(items.length);
+      } else {
+        var tot = totalsBySec[k] || 0;
+        var cur = countsBySec[k] || 0;
+        nEl.textContent = hasFilter ? (cur + '/' + tot) : String(tot);
+      }
+    }
+  });
+
+  // Update epistemic buttons
+  var mapBtn = [
+    ['fPeer', st.peerOnly, 'active-peer'],
+    ['fPre', st.hidePre, 'active-pre'],
+    ['fClaim', st.hideClaim, 'active-claim'],
+    ['fAra', st.hideAra, 'active-ara'],
+    ['fSaved', st.savedOnly, 'active-saved']
+  ];
+  mapBtn.forEach(function(r){
+    var el = document.getElementById(r[0]);
+    if (!el) return;
+    el.classList.toggle(r[2], r[1]);
+    el.setAttribute('aria-pressed', r[1] ? 'true' : 'false');
+  });
+
+  // Update spotlight pills
+  document.querySelectorAll('.ent-pill[data-ent]').forEach(function(p){
+    p.classList.toggle('active', st.entity && p.dataset.ent.toLowerCase() === st.entity.toLowerCase());
+  });
+
+  if (elStatus){
+    var parts = ['Showing ' + totalMatch + ' of ' + items.length + ' items'];
+    if (st.entity) parts.push('entity: ' + st.entity);
+    if (st.q) parts.push('query: "' + st.q + '"');
+    elStatus.textContent = parts.join(' · ');
+  }
+  if (elClear) elClear.hidden = !(hasFilter || st.sec !== 'all');
+  if (elEmptyAll) elEmptyAll.hidden = totalMatch > 0;
+}
+
+function setSec(k, scrollToFeed){
+  st.sec = k;
+  apply();
+  try { history.replaceState(null, '', k === 'all' ? location.pathname + location.search : '#' + k); } catch(e) {}
+  if (scrollToFeed && feedRoot){
+    var dock = document.getElementById('triageDock');
+    if (dock) dock.scrollIntoView({behavior: 'smooth', block: 'start'});
+  }
+}
+
+tabs.forEach(function(t){
+  t.addEventListener('click', function(){ setSec(t.dataset.sec, false); });
+});
+
+// Coverage pulse & clickable signal notes jump straight to section
+document.querySelectorAll('[data-jump-sec]').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.preventDefault();
+    setSec(el.dataset.jumpSec, true);
   });
 });
-document.addEventListener('keydown',function(e){
-  if(e.metaKey||e.ctrlKey||e.altKey||/input|textarea/i.test(e.target.tagName))return;
-  var n=+e.key;if(n>=1&&n<=tabs.length)show(tabs[n-1]);
+
+if (elSearch){
+  elSearch.addEventListener('input', function(){
+    st.q = elSearch.value.trim().toLowerCase();
+    apply();
+  });
+}
+
+function bindToggle(id, prop){
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.addEventListener('click', function(){
+    st[prop] = !st[prop];
+    if (prop === 'peerOnly' && st.peerOnly){ st.hidePre = false; st.hideClaim = false; }
+    else if ((prop === 'hidePre' || prop === 'hideClaim') && st[prop]){ st.peerOnly = false; }
+    apply();
+  });
+}
+bindToggle('fPeer', 'peerOnly');
+bindToggle('fPre', 'hidePre');
+bindToggle('fClaim', 'hideClaim');
+bindToggle('fAra', 'hideAra');
+bindToggle('fSaved', 'savedOnly');
+
+// Species / Gene spotlight & inline entity pills
+document.addEventListener('click', function(e){
+  var ep = e.target.closest('.ent-pill[data-ent], .item-ent[data-ent]');
+  if (ep){
+    var val = ep.dataset.ent;
+    st.entity = (st.entity.toLowerCase() === val.toLowerCase()) ? '' : val;
+    apply();
+    return;
+  }
+  var saveBtn = e.target.closest('.save-btn[data-id]');
+  if (saveBtn && window.ABT){
+    var li = saveBtn.closest('li.item');
+    var q = window.ABT.loadQueue();
+    var idx = q.findIndex(function(x){ return x.id === saveBtn.dataset.id; });
+    if (idx !== -1){
+      q.splice(idx, 1);
+      window.ABT.toast('Removed from reading queue');
+    } else {
+      q.unshift({
+        id: saveBtn.dataset.id,
+        title: li.dataset.title,
+        source: li.dataset.source,
+        date: li.dataset.date,
+        url: li.dataset.url,
+        section: li.dataset.secname,
+        issue: ISSUE_LABEL
+      });
+      window.ABT.toast('Saved to reading queue');
+    }
+    window.ABT.saveQueue(q);
+    window.ABT.renderQueueUI();
+    if (st.savedOnly) apply();
+    return;
+  }
+  var bibBtn = e.target.closest('.act-bib');
+  if (bibBtn && window.ABT){
+    var li2 = bibBtn.closest('li.item');
+    window.ABT.copyText(window.ABT.formatBibtex({
+      id: li2.dataset.id, title: li2.dataset.title, source: li2.dataset.source, date: li2.dataset.date, url: li2.dataset.url
+    }), 'Copied BibTeX');
+    return;
+  }
+  var mdBtn = e.target.closest('.act-md');
+  if (mdBtn && window.ABT){
+    var li3 = mdBtn.closest('li.item');
+    window.ABT.copyText('- **' + li3.dataset.title + '** (*' + li3.dataset.source + '*, ' + li3.dataset.date + ') — ' + li3.dataset.url, 'Copied Markdown');
+    return;
+  }
+  // In compact mode, clicking anywhere on item card (outside links/buttons) toggles summary expansion
+  if (st.compact){
+    var cardLi = e.target.closest('li.item');
+    if (cardLi && !e.target.closest('a,button')){
+      cardLi.classList.toggle('expanded');
+    }
+  }
 });
-var h=(location.hash||'').slice(1);
-tabs.forEach(function(t){if(t.dataset.k===h)show(t)});
+
+if (elClear){
+  elClear.addEventListener('click', function(){
+    st.sec = 'all'; st.q = ''; st.peerOnly = false; st.hidePre = false; st.hideClaim = false; st.hideAra = false; st.savedOnly = false; st.entity = '';
+    if (elSearch) elSearch.value = '';
+    apply();
+  });
+}
+var resetEmptyBtn = document.getElementById('resetEmptyAll');
+if (resetEmptyBtn && elClear) resetEmptyBtn.addEventListener('click', function(){ elClear.click(); });
+
+// Density toggle
+var dEdit = document.getElementById('dEditorial'), dComp = document.getElementById('dCompact');
+function setDensity(isCompact){
+  st.compact = isCompact;
+  if (feedRoot) feedRoot.classList.toggle('compact-mode', isCompact);
+  if (dEdit){ dEdit.classList.toggle('active', !isCompact); dEdit.setAttribute('aria-pressed', !isCompact ? 'true' : 'false'); }
+  if (dComp){ dComp.classList.toggle('active', isCompact); dComp.setAttribute('aria-pressed', isCompact ? 'true' : 'false'); }
+  try { localStorage.setItem('abt-density', isCompact ? 'compact' : 'editorial'); } catch(e) {}
+}
+if (dEdit) dEdit.addEventListener('click', function(){ setDensity(false); });
+if (dComp) dComp.addEventListener('click', function(){ setDensity(true); });
+try { setDensity(localStorage.getItem('abt-density') === 'compact'); } catch(e) {}
+
+// Keyboard shortcuts: / search, 0 = All, 1..6 = sections
+document.addEventListener('keydown', function(e){
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  var inInput = /input|textarea/i.test(e.target.tagName);
+  if (e.key === '/' && !inInput && elSearch){ e.preventDefault(); elSearch.focus(); return; }
+  if (e.key === 'Escape' && document.activeElement === elSearch){ elSearch.value = ''; st.q = ''; elSearch.blur(); apply(); return; }
+  if (inInput) return;
+  if (e.key === '0'){ setSec('all', false); return; }
+  var n = +e.key;
+  if (n >= 1 && n < tabs.length){ setSec(tabs[n].dataset.sec, false); }
+});
+
+window.__abtRefreshSaved = function(){ if (st.savedOnly) apply(); };
+
+// Honor initial hash (#plant, #biotech, etc.)
+var h = (location.hash || '').slice(1);
+if (h && tabs.some(function(t){ return t.dataset.sec === h; })){
+  st.sec = h;
+}
+apply();
 })();
 </script>
 </body></html>
