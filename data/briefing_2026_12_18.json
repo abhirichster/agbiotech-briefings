@@ -1,0 +1,631 @@
+{
+  "date": "2026-12-18",
+  "lead": {
+    "title": "US Senate votes 92 to 7 to close farm bill debate, putting a five-year bill with year-round E15 one vote from the President",
+    "url": "https://ethanolproducer.com/articles/farm-bill-clears-final-procedural-step-in-senate-vote-expected-soon",
+    "summary": "On 17 December the Senate invoked cloture 92 to 7 on H.R. 11270, the Farm, Food and National Security Act of 2026, capping remaining debate and leaving only a final passage vote, expected on 18 December before the Senate adjourns. The House passed the same text 376 to 43 on 11 December, so the bill goes to the President if the Senate makes no changes. It authorizes permanent, nationwide year-round E15 sales, which matters for corn and ethanol demand, while a separate $20 to 25 billion disaster aid package is still unresolved. For Canada, the House text also carries the beef origin labels the Canadian cattle sector has warned about.",
+    "pills": [
+      {
+        "text": "Cloture 92 to 7",
+        "kind": "accent"
+      },
+      {
+        "text": "Year-round E15 included",
+        "kind": "plain"
+      },
+      {
+        "text": "Final vote still pending at press time",
+        "kind": "warn"
+      }
+    ],
+    "notes": [
+      {
+        "label": "Plant science",
+        "text": "In <i>New Phytologist</i>, elevated CO<sub>2</sub> was shown to raise nodule numbers in <i>Medicago truncatula</i> through a shoot-to-root CRA2 to CEPD signal that sucrose alone can trigger, linking carbon status to nitrogen fixation. A second paper found salt stress degrades the channel CNGC10, releasing the <i>HKT1</i> sodium transporter to keep Na+ out of shoots (<i>Arabidopsis</i> only)."
+      },
+      {
+        "label": "Biotech",
+        "text": "An Embrapa survey of 989 Brazilian maize samples found fumonisins in 70.4% and 10.5% over the legal limit, with no <i>Bt</i> protein consistently lowering contamination (2015 and 2016 samples). Selenium-loaded lignin carbon dots sprayed on soybean raised field yield 17.2% and grain selenium to 1.65 mg/kg."
+      },
+      {
+        "label": "Prairies",
+        "text": "ICE March canola rose C$19.60 to C$778.90/t on 17 December, a second day up from the C$739.30 low on 15 December, and Moose Jaw cash canola climbed back above C$700/t. Analysts expect canola area to grow again in 2027, possibly past 23 million acres, as cereals and pulses lose their appeal."
+      }
+    ]
+  },
+  "sections": {
+    "plant": [
+      {
+        "date": "2026-12-18",
+        "source": "Journal of Experimental Botany",
+        "url": "https://doi.org/10.1093/jxb/erag642",
+        "title": "A 1.7 kb promoter insertion explains why some kale leaves are feathered and others smooth",
+        "summary": "A 1,738 bp insertion/deletion in the promoter of the homeobox gene <i>BoRCO</i> separates feathered-leaved from smooth-leaved kale (<i>Brassica oleracea</i> var. <i>acephala</i>) lines, with lower <i>BoRCO</i> activity in the smooth line. Overexpressing <i>BoRCO</i> gave serrated leaves and knockouts reduced margin complexity; the GARP repressor <i>BoKAN1.1</i> binds the insertion to repress <i>BoRCO</i>, which in turn represses the smooth-margin gene <i>BoALG10</i> via an ATAATTAT motif. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Plant Physiology",
+        "url": "https://doi.org/10.1093/plphys/kiag942",
+        "title": "Rice needs an arginine-methylating enzyme to build mitochondrial complex I and fill its seeds",
+        "summary": "A seedling-lethal rice mutant with floury endosperm, retarded embryos and poor seed viability carries a Gly193Arg change in the mitochondrial methyltransferase <i>OsNDUFAF7</i>, found by MutMap+. The enzyme symmetrically dimethylates complex I subunit Nad7 at Arg-49; the mutation weakens Nad7 binding about 55-fold, cutting methylation, mature complex I, complex I activity and ATP. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "New Phytologist",
+        "url": "https://doi.org/10.1111/nph.71847",
+        "title": "Salt stress destroys a channel protein that holds back the HKT1 sodium pump, protecting shoots",
+        "summary": "In <i>Arabidopsis thaliana</i>, the cyclic nucleotide-gated channel <i>CNGC10</i> binds <i>HKT1</i> at the plasma membrane and, through its transmembrane domain, suppresses HKT1 sodium currents in <i>Xenopus</i> oocytes. <i>cngc10</i> loss improved salt tolerance and cut shoot Na<sup>+</sup>, overexpression did the reverse in an <i>HKT1</i>-dependent way, and salt triggers proteasome-dependent CNGC10 degradation to release xylem Na<sup>+</sup> retrieval. Arabidopsis-only result. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "New Phytologist",
+        "url": "https://doi.org/10.1111/nph.71842",
+        "title": "Elevated CO2 boosts legume nodulation through a shoot-to-root CRA2 to CEPD signal",
+        "summary": "In <i>Medicago truncatula</i>, the nodule-number increase under elevated CO<sub>2</sub> disappeared in <i>cra2</i> mutants and in CRISPR <i>cepd1/cepd2</i> mutants, while the CO<sub>2</sub> boost to lateral roots was unaffected. Elevated CO<sub>2</sub> rapidly induced the phloem-expressed <i>CEPD1</i> and <i>CEPD2</i> in shoots in a CRA2-dependent way, and sucrose alone induced <i>CEPD</i> expression, tying carbon status to systemic control of nitrogen-fixing symbiosis. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "New Phytologist",
+        "url": "https://doi.org/10.1111/nph.71816",
+        "title": "24 new genomes show orchid fungi keep cell-wall-degrading enzymes that ectomycorrhizal fungi lost",
+        "summary": "Comparing 65 fungal genomes, including 24 newly sequenced <i>Rhizoctonia</i>-like orchid mycorrhizal isolates (Sebacinales and Cantharellales), the authors found ectomycorrhizal fungi convergently lost plant-cell-wall-degrading enzymes, whereas orchid fungi retained or expanded them, including AA9 lytic polysaccharide monooxygenases. Lineages differ (<i>Serendipita</i> has the most genus-specific genes, <i>Tulasnella</i> is enriched in CBM1 and AA9, <i>Ceratobasidium</i> in proteases and expansins), pointing to a soil organic-matter-mining strategy in orchid symbiosis. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "New Phytologist",
+        "url": "https://doi.org/10.1111/nph.71821",
+        "title": "Across nine riparian plant species, genetic diversity rises downstream in a free-flowing river network",
+        "summary": "Genome-wide SNP data from more than 1,000 individuals of nine native riparian forest species in a near-natural central European river network showed that hydrological distance most often best explained genetic differentiation, although Euclidean or altitudinal distance won for some species. Despite species-specific connectivity, all species showed increasing genetic diversity downstream, suggesting downstream populations are especially valuable for conservation. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Plant, Cell &amp; Environment",
+        "url": "https://doi.org/10.1111/pce.71138",
+        "title": "Sweetpotato E3 ligases boost salt tolerance by destroying a brake on ABA signalling",
+        "summary": "The salt-induced U-box E3 ligases <i>IbPUB56</i> and <i>IbPUB57</i> raised salt tolerance when overexpressed in sweetpotato and lowered it when silenced. IbPUB56 ubiquitinates the type-B response regulator IbRR28 for proteasomal degradation; IbRR28 otherwise promotes breakdown of the ABA kinase IbSnRK2.6, and silencing <i>IbRR28</i> itself improved salt tolerance. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Plant, Cell &amp; Environment",
+        "url": "https://doi.org/10.1111/pce.71116",
+        "title": "An m6A reader in apple amplifies an RNA helicase and cold-shock protein to raise frost tolerance",
+        "summary": "The m<sup>6</sup>A reader <i>MhYTP2</i> positively regulates apple cold tolerance by binding <i>MdRH20</i> mRNA, raising its m<sup>6</sup>A levels and steering splicing and export toward productive variants, and also binds the RH20 proteins to boost their RNA-unwinding activity. MdRH20 variants raised cold tolerance in tomato by unwinding <i>MdGRP2</i> mRNA and increasing the glycine-rich cold-shock protein, itself also an m<sup>6</sup>A target of MhYTP2. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Journal of Integrative Plant Biology",
+        "url": "https://doi.org/10.1111/jipb.70485",
+        "title": "Soybean NF-YA and MYB partners switch on florigen genes, and promoter haplotypes track latitude",
+        "summary": "<i>GmNFYA</i> and its partner <i>GmMYB521</i> bind the promoters of the florigen genes <i>GmFT2a</i> and <i>GmFT5a</i>, individually and as a complex, to accelerate flowering in soybean (<i>Glycine max</i>). The late-flowering promoter haplotype Hap6 dominates wild soybean, while landraces and cultivars mostly carry early-flowering Hap1 to Hap3, which are enriched at high latitudes, implicating this module in domestication and spread. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "The Plant Journal",
+        "url": "https://doi.org/10.1111/tpj.71300",
+        "title": "Sensing bacterial flagellin makes leaves shut internal water flow to starve invading bacteria",
+        "summary": "The flagellin peptide flg22 induced a rapid drought-like hydraulic state in well-watered <i>Arabidopsis</i> leaves, lowering mesophyll and bundle-sheath water permeability and leaf hydraulic conductance and making leaf water potential more negative, dependent on FLS2-BAK1 and PIP1 aquaporins. Virulent <i>Pseudomonas syringae</i> pv. <i>tomato</i> DC3000 did the opposite, and flg22 pretreatment countered pathogen-induced hydration and reduced bacterial growth. Arabidopsis-only result; date is the PubMed entry date (issue dated December 2026). (abstract-only read)"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "The Plant Journal",
+        "url": "https://doi.org/10.1111/tpj.71286",
+        "title": "In vitro fertilization gives wheat plants carrying pearl millet mitochondrial DNA",
+        "summary": "Researchers established gamete isolation from unpollinated pearl millet (<i>Cenchrus americanus</i>) flowers, fused pearl millet and wheat (<i>Triticum aestivum</i>) gametes by in vitro fertilization, and regenerated wheat cybrids (<sup>Cenchrus</sup>wheat) holding pearl millet mitochondrial DNA. This adds to earlier wheat-rice and wheat-maize cybrids and opens heat- and drought-tolerant pearl millet cytoplasm to mitochondrial breeding. Date is the PubMed entry date (issue dated December 2026). (abstract-only read)"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Plant Molecular Biology",
+        "url": "https://doi.org/10.1007/s11103-026-01783-x",
+        "title": "Common bean has 49 SET-domain histone methyltransferase genes, three tied to salt and drought tolerance",
+        "summary": "A genome-wide survey found 49 SET-domain genes in <i>Phaseolus vulgaris</i> in three classes, evolving under purifying selection. qRT-PCR showed <i>PhvulSET-34</i> and <i>-36</i> rose under salt and drought, and <i>PhvulSET-45</i> under salt, in the tolerant cultivar Elkoca-05, while all fell in the sensitive Serra genotype; functional tests are still needed. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-16",
+        "source": "PNAS",
+        "url": "https://doi.org/10.1073/pnas.2622971123",
+        "title": "A predatory centrohelid lineage appears to have acquired a permanent plastid",
+        "summary": "Single-cell genomics and double CARD-FISH on the marine centrohelid <i>Meringosphaera</i> showed that a large clade (MER-2) almost always carries dictyochophyte-derived plastids, with host and plastid phylogenies perfectly congruent, consistent with vertical transmission. Hosts also encode many plastid-targeted genes of mixed origin, making this the first algal lineage reported among otherwise heterotrophic centrohelids and a new model for endosymbiont-to-organelle transitions. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-16",
+        "source": "Annals of Botany",
+        "url": "https://doi.org/10.1093/aob/mcag395",
+        "title": "Sweet cherry frost hardiness dips at open cluster, then recovers, overturning the standard risk model",
+        "summary": "Thermal analysis of two six-cultivar sweet cherry (<i>Prunus avium</i>) panels shows frost tolerance bottoms out at the open-cluster stage (cultivar means -0.4 to -2.0 &deg;C), rises sharply at first white, and falls again at full bloom, rather than declining steadily after bud burst. Within flowers the stamen was most tolerant and the sepal least, contradicting the classic pistil-first hierarchy; the single-author viewpoint calls for stage-specific critical temperature tables and field validation. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-16",
+        "source": "Annals of Botany",
+        "url": "https://doi.org/10.1093/aob/mcag392",
+        "title": "Comparing within genera reveals wetter climates favour wider xylem vessels across 480 Australian taxa",
+        "summary": "Using hydraulically weighted vessel diameter from 480 native Australian taxa in 129 genera, genus-centred mixed models found positive within- and across-genus links between vessel diameter and mean annual precipitation. Rainfall alone explained 11.0% of variance (78.6% with genus), versus 2.8% in a conventional model, while vessel lumen fraction showed no climate signal. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-16",
+        "source": "Plant Science",
+        "url": "https://doi.org/10.1016/j.plantsci.2026.113651",
+        "title": "Nitrogen-efficient rice holds on to key light-harvesting proteins when nitrogen is halved",
+        "summary": "Proteomics across four growth stages compared N-efficient Vikramarya with N-inefficient Aditya rice at 100% and 50% nitrogen. PSAN, plastocyanin (PETE), OEE3 and the chlorophyll a/b binding protein RCABP89 stayed higher and more stable in the efficient variety under low N, with transcript-protein correlations significant for <i>PETE</i> and <i>RCABP89</i> only; the authors call for field validation. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-16",
+        "source": "Plant Science",
+        "url": "https://doi.org/10.1016/j.plantsci.2026.113658",
+        "title": "Ve1-like immune receptor helps smoke tree resist Verticillium wilt",
+        "summary": "A root-wounding VIGS system for <i>Cotinus coggygria</i> (validated by <i>CcPDS</i> photobleaching) showed that silencing the <i>Ve1</i> homologue <i>CcVe1</i> worsened wilt, raised disease index and fungal biomass after <i>Verticillium dahliae</i> strain JR2 inoculation. Co-expressing CcVe1 with the fungal effector Ave1 in <i>Nicotiana benthamiana</i> triggered hypersensitive-like cell death, though responses to Ave1-negative strains varied. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-16",
+        "source": "Planta",
+        "url": "https://doi.org/10.1007/s00425-026-05263-w",
+        "title": "An OVATE family gene is linked to leaf size and shape in Chinese fir",
+        "summary": "Eight intronless OFP genes were identified in Chinese fir (<i>Cunninghamia lanceolata</i>); of 92 SNPs, variants in <i>ClOFP6</i> were significantly associated with leaf area, length-to-width ratio and colour, with missense SNP206 strongest for leaf area. Overexpressing <i>ClOFP6</i> in <i>Arabidopsis</i> gave small, flat, thick, dark-green leaves and shorter plants. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-16",
+        "source": "Plant Physiology and Biochemistry",
+        "url": "https://doi.org/10.1016/j.plaphy.2026.112091",
+        "title": "Foliar amino acids cut arsenic movement to rice shoots by up to 85%",
+        "summary": "Foliar ornithine, arginine, proline, glutamate or GABA reduced root-to-shoot arsenic translocation by 59.5% to 85.0% in hydroponic aromatic rice (Meixiangzhan2), with proline, glutamate and GABA lowering tissue arsenic and repressing <i>Lsi1</i>, <i>Lsi2</i>, <i>ABCC1</i> and <i>ACR2.1</i>. 5 mmol/L GABA scored best overall; transcriptomics of glutamate-treated seedlings found 627 DEGs with <i>OsLBD37</i> the top activated regulator of nitrogen metabolism and the ascorbate-glutathione cycle. Seedling hydroponic result. (abstract-only read)"
+      },
+      {
+        "date": "2026-12-15",
+        "source": "Plant Physiology and Biochemistry",
+        "url": "https://doi.org/10.1016/j.plaphy.2026.112088",
+        "title": "Apple MYB factor curbs shoot branching by repressing cytokinin synthesis genes",
+        "summary": "Overexpressing apple <i>MdMYB2a</i> in <i>Arabidopsis</i> reduced shoot branching and zeatin riboside content; MdMYB2a binds and represses the <i>MdIPT5</i> and <i>MdIPT10</i> promoters, and its partner MdSPL9 strengthens that repression in transient assays. Branch angles also widened with higher brassinosteroid levels and altered <i>AtLAZY1</i> expression. Function shown only by heterologous expression in Arabidopsis. (abstract-only read)"
+      }
+    ],
+    "biotech": [
+      {
+        "date": "2026-12-17",
+        "source": "Mycotoxin Research",
+        "url": "https://doi.org/10.1007/s12550-026-00696-4",
+        "title": "Embrapa survey of 989 Brazilian maize samples finds <i>Bt</i> traits do not consistently cut fumonisin levels",
+        "summary": "Embrapa scientists tested 989 maize samples from 176 municipalities (2015 and 2016 seasons) and found fumonisins in 70.4%, with 10.5% above Brazil's 4,000 µg/kg limit, while 4.0% of 652 samples exceeded 400 µg/kg zearalenone. Contamination varied by region, year and season, but no <i>Bt</i> protein consistently lowered fumonisins and <i>Bt</i> technology had no significant effect on zearalenone. Abstract-only read; the samples are nearly a decade old."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Current Opinion in Plant Biology",
+        "url": "https://doi.org/10.1016/j.pbi.2026.103024",
+        "title": "Review: nanocarriers could deliver DNA, RNA and CRISPR cargo into crops without tissue culture, but field proof is missing",
+        "summary": "IIT Gandhinagar authors survey carbon, lipid, polymer, silica and DNA nanomaterials used to deliver DNA, RNA, proteins, peptides and CRISPR-Cas components into plant cells, arguing they reduce species dependence and tissue culture requirements compared with conventional transformation. They list the open problems as tissue and organelle targeting, controlled cargo release, biodegradability, environmental safety and agronomic validation. Review; abstract-only read."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Environmental Science &amp; Technology",
+        "url": "https://doi.org/10.1021/acs.est.6c14879",
+        "title": "Perspective proposes that <i>Trichoderma</i> biocontrol, pollutant breakdown and soil humus building run on one laccase-driven loop",
+        "summary": "Anhui Agricultural University authors argue that <i>Trichoderma</i>'s value as a biological input comes from a linked competition, detoxification and humification network in which laccases help the fungus claim root niches, oxidise organic pollutants and condense humic-like products that in turn favour the fungus. The framework is a hypothesis with a proposed research agenda rather than new field data. Abstract-only read."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Pest Management Science",
+        "url": "https://doi.org/10.1002/ps.71586",
+        "title": "Census of 162 aminopeptidase N genes across 12 moths and butterflies refines the map of potential <i>Bt</i> toxin receptors",
+        "summary": "Nanjing Agricultural University researchers identified 162 aminopeptidase N (APN) genes in 12 lepidopteran species, sorted into 13 subfamilies: 66.7% predicted GPI-anchored, 14.8% transmembrane and 18.5% atypical. A Lepidoptera-specific, tandem-duplicated APN1 to 9 clade is mostly midgut-enriched in <i>Plutella xylostella</i> and <i>Helicoverpa armigera</i>, while APN7 and APN9 show positive selection, giving a framework for studying APN roles in <i>Bt</i> toxicity and resistance. Abstract-only read."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Crop Health",
+        "url": "https://doi.org/10.1007/s44297-026-00089-0",
+        "title": "Review sets out how to make better use of predatory phytoseiid mites for biological control in citrus",
+        "summary": "Guangdong Academy of Sciences authors review surveys of phytoseiid mite species in the main citrus regions, their biology against citrus pests, laboratory and semi-field ecology, field biological control results and the commercially used predatory mites. They conclude that pesticide overuse and pest diversity often leave natural control by these predators unsatisfactory, and call for optimised release strategies. Review; abstract-only read."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Journal of Agricultural and Food Chemistry",
+        "url": "https://doi.org/10.1021/acs.jafc.6c13285",
+        "title": "Review traces how nano-selenium fertilisers act inside staple crop cells, from organelles to hormone signalling",
+        "summary": "Anhui Agricultural University authors build a framework linking subcellular targets of nano-selenium, ROS, calcium, MAPK and hormone signalling, and multi-omics responses across rice, wheat, maize, potato, soybean and sorghum, motivated by selenium deficiency affecting about one billion people. They stress a concentration-dependent switch from beneficial priming to toxicity and list mechanistic gaps before nano-Se biofortification can be targeted. Review; abstract-only read."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "AgriBusiness Global",
+        "url": "https://www.agribusinessglobal.com/markets/americas/u-s-crop-protection-market-holds-steady-in-2026-as-fungicides-biologicals-show-growth/",
+        "title": "CropLife 100: US retail crop protection sales stay flat at about $15.3 billion while biologicals keep growing",
+        "summary": "CropLife 100 survey data show the largest US ag retailers sold about $15.3 billion of crop protection in 2026, virtually unchanged from 2025 and 2024. 56% of retailers reported higher biological product sales (the same rate as last year), with biostimulants making up half of the biologicals they sold, while 56% saw fungicide growth, 55% herbicide growth and 24% a slight insecticide decline. Retailer-reported survey figures; details taken from search summaries of the article."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "Trends in Plant Science",
+        "url": "https://doi.org/10.1016/j.tplants.2026.12.008",
+        "title": "Raising cAMP in explants could help crack regeneration-recalcitrant crops, commentary says",
+        "summary": "A University of Silesia commentary highlights work by P&eacute;rez-P&eacute;rez and colleagues (2026) showing that elevating 3',5'-cAMP levels in explants substantially boosts somatic embryo production in several economically important species. Because poor in vitro regeneration limits transformation and gene editing in many crops, the authors frame cAMP as a possible new lever for recalcitrant genotypes. Short commentary; abstract-only read."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "Experimental and Applied Acarology",
+        "url": "https://doi.org/10.1007/s10493-026-01222-y",
+        "title": "Bordeaux and lime-sulfur sprays can be combined with predatory mites to control lychee erinose mite",
+        "summary": "In a commercial Brazilian lychee orchard over one season, Bordeaux mixture plus lime-sulfur cut <i>Aceria litchii</i> density by about 57% versus peak densities under lime-sulfur alone or <i>Neoseiulus californicus</i> releases plus lime-sulfur. The native predator <i>Phytoseius woodburyi</i> made up 82.8% of phytoseiids and increased after pest-reducing treatments, indicating the sprays did not disrupt biological control. Single-site study; abstract-only read."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "Experimental and Applied Acarology",
+        "url": "https://doi.org/10.1007/s10493-026-01206-y",
+        "title": "Chilean tree essential oil kills <i>Varroa</i> mites within an hour, but bee safety is not yet established",
+        "summary": "<i>Laureliopsis philippiana</i> essential oil, dominated by safrole (41.5 to 45.8%) and linalool (32.5 to 36.4%), yielded 1.51% in summer and 4.83% in autumn. On contact all <i>Varroa destructor</i> mites died within about 1 hour at every concentration, but honey bees also showed time-dependent toxicity, and fumigation selectivity estimates were uncertain. Laboratory only; abstract-only read."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "Journal of Invertebrate Pathology",
+        "url": "https://doi.org/10.1016/j.jip.2026.108820",
+        "title": "Symbiotic bacteria of a eucalyptus gall wasp parasitoid shorten pest lifespan and make chitinase",
+        "summary": "Ten cultivable bacteria from <i>Quadrastichus mendeli</i>, a parasitoid of the invasive eucalyptus pest <i>Leptocybe invasa</i>, all significantly shortened adult pest longevity, with <i>Serratia marcescens</i> NN1 and <i>Acinetobacter johnsonii</i> NN4 the most lethal. NN1 and <i>Paenibacillus shunpengii</i> DD1 produced chitinase at up to 0.61 and 0.53 U/mL under optimised conditions; the authors note <i>S. marcescens</i> is an opportunistic pathogen needing biosafety review. Abstract-only read."
+      },
+      {
+        "date": "2026-12-15",
+        "source": "Discover Nano",
+        "url": "https://doi.org/10.1186/s11671-026-05223-z",
+        "title": "Neem-made silver-selenium nanoparticle sprays lift seed cotton per boll by up to 55% in a Pakistan field trial",
+        "summary": "Foliar Ag-Se nanocomposites (20 to 60 mg/L) applied to <i>Bt</i> and non-<i>Bt</i> cotton under natural bacterial disease pressure at Chakwal raised fibre length by 23.9% and 22.9% and seed-cotton weight per boll by 43.8% and 54.7% at the best doses. Boll number and flavonoid content did not change, and the authors say multi-season, multi-location trials are needed before recommendations. Single-site trial; abstract-only read."
+      },
+      {
+        "date": "2026-12-14",
+        "source": "BMC Microbiology",
+        "url": "https://doi.org/10.1186/s12866-026-05804-z",
+        "title": "<i>Trichoderma harzianum</i> halves tomato leaf spot incidence in greenhouse tests",
+        "summary": "<i>T. harzianum</i> Zag-1 restricted <i>Alternaria alternata</i> growth by 48.28% in dual culture, and its culture filtrate gave a 42.33 mm inhibition zone. In greenhouse tomatoes it cut disease incidence by 50.00% and severity by 15.00% versus infected plants, raised defence enzyme activities and phenolics, and improved growth. Greenhouse only; abstract-only read."
+      },
+      {
+        "date": "2026-12-14",
+        "source": "Plant Disease",
+        "url": "https://doi.org/10.1094/PDIS-05-26-1011-RE",
+        "title": "Potato glycoalkaloids control wolfberry root rot by breaking <i>Fusarium solani</i> membranes",
+        "summary": "Potato glycoside alkaloids cut <i>F. solani</i> ergosterol by 35.85% and total lipid by 23.27% by day 7 and raised nucleic acid and protein leakage 3.20- and 1.91-fold within 24 hours, triggering apoptosis. In pots, treated wolfberry plants at 30 days had 58.25% more total root length and 88.08% more root tips than inoculated controls, pointing to a plant-derived fungicide candidate. Abstract-only read."
+      },
+      {
+        "date": "2026-12-14",
+        "source": "ACS Applied Materials &amp; Interfaces",
+        "url": "https://doi.org/10.1021/acsami.6c18956",
+        "title": "Selenium-loaded lignin carbon dots raise soybean field yield 17% and enrich grain selenium",
+        "summary": "Northeast Forestry University researchers made selenium-functionalised carbon dots from enzymatically hydrolysed lignin (103 mg Se per g) and used them as a foliar nanofertiliser. Seedling root length and biomass rose 56% and 49%, Rubisco activity 94.4%, and in an open-field trial grain yield rose 17.2% (3.68 vs 3.14 kg per 10 m2) with grain selenium at 1.65 mg/kg. Small field plots; abstract-only read."
+      },
+      {
+        "date": "2026-12-11",
+        "source": "Journal of Invertebrate Pathology",
+        "url": "https://doi.org/10.1016/j.jip.2026.108799",
+        "title": "Coffee berry borer uses two salivary glue genes to fight off the biocontrol fungus <i>Beauveria bassiana</i>",
+        "summary": "Two <i>sgs3</i> genes in <i>Hypothenemus hampei</i> were significantly upregulated 3 days after <i>B. bassiana</i> infection, and silencing either by RNAi increased susceptibility to the fungus and lowered expression of immune genes such as Cecropin-C and Attacin-A. The proteins interacted with pattern-recognition proteins GNBP3 and PGRP-LF in vitro, identifying insect defences that could limit mycoinsecticide efficacy. Abstract-only read."
+      }
+    ],
+    "ag": [
+      {
+        "date": "2026-12-18",
+        "source": "Grain Central",
+        "url": "https://www.graincentral.com/markets/daily-market-wire-18-december-2026/",
+        "title": "Ukrainian strikes have nearly halted Russian grain shipments from Black Sea and Azov ports",
+        "summary": "Grain Central's 18 December wire reports that Ukrainian attacks have all but stopped Russian grain loadings from Black Sea and Azov ports, while the Kremlin has said a holiday ceasefire will not cover the Black Sea. In Chicago on Thursday, March soybeans rose 1.8% to 1257.50 US cents and March corn 0.7% to 441, helped by a weaker dollar and record daily ethanol output. Parts of southern Brazil (Mato Grosso do Sul, São Paulo, Paraná) have had more than 150 mm of rain since 1 December while the northeast stays dry, and the wire puts a 79% chance on El Niño staying very strong through February."
+      },
+      {
+        "date": "2026-12-18",
+        "source": "CMB News (Commodity Board)",
+        "url": "https://commodity-board.com/rapeseed-prices-edge-higher-as-oils-and-crude-rally-on-gulf-tensions",
+        "title": "Gulf shipping attacks lift crude and vegetable oils, keeping Black Sea rapeseed firm",
+        "summary": "Ukrainian rapeseed held near EUR 0.43/kg FCA Kyiv on 18 December. MATIF rapeseed futures were unchanged on 17 December, but palm and soy oil strengthened as crude rallied on escalating attacks on merchant shipping around the Strait of Hormuz. CMB calls the near-term bias mildly bullish, as the energy rally improves biodiesel margins for rapeseed, soybean and canola oil."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "MarketScreener (ICE Review)",
+        "url": "https://www.marketscreener.com/news/ice-review-canola-continues-higher-supported-by-soy-ce7850dddd81f726",
+        "title": "ICE canola rebounds for a second day, with March up C$19.60 to C$778.90/t on 17 December",
+        "summary": "ICE March canola settled up C$19.60 at C$778.90/t on Thursday 17 December, just above its 20-day moving average, after Wednesday's rally took it to C$759.30 from a C$739.30 low on 15 December. Traders pointed to Canada's smaller crop (StatCan's 20.3 million tonnes) and the need to ration demand. Canadian Grain Commission data show canola exports of 3.46 million tonnes through 13 December."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "SaskToday",
+        "url": "https://www.sasktoday.ca/agriculture/closing-grain-prices-thursday-december-17-13144890",
+        "title": "Moose Jaw cash canola climbs back above C$700/t as futures rally",
+        "summary": "Bunge's Moose Jaw terminal closed canola at C$701.93/t on 17 December, up C$5.20, after opening C$13.90 higher at C$696.73 and closing at C$682.83 the day before. Red spring wheat slipped C$1.79 to C$291.53/t and red lentils lost C$4.00 to C$515.50/t, while amber durum (C$301.33) and feed barley (C$217.54) were unchanged from 16 December."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "The Western Producer",
+        "url": "https://www.producer.com/news/canola-acres-expected-to-rise/",
+        "title": "Analysts expect Prairie farmers to plant more canola in 2027 as cereals and pulses lose their appeal",
+        "summary": "Analysts quoted by the Western Producer expect canola area to grow again in 2027 and possibly top 23 million acres, because canola is the one crop still showing a profit while cereals and pulses look weak. Evan Shout of Hebert Grain Ventures made the case at a Manitoba agronomists' conference. StatCan puts the 2026 crop at 20.3 million tonnes, and the 2027 forecast assumes no big winter swings in canola or wheat prices."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "AGCanada (Glacier FarmMedia)",
+        "url": "https://www.agcanada.com/daily/feed-grains-weekly-market-bleak-as-feedlots-well-supplied",
+        "title": "Prairie feed grain market called \"bleak\" as feedlots are well covered",
+        "summary": "Darcy Haley of Ag Value Brokers in Lethbridge called the Prairie feed market \"kind of bleak\", especially in southern Alberta, with feedlots well covered and little export interest. Canadian barley exports fell to 21,900 tonnes in the week to 13 December from 37,700 tonnes the week before. Prairie Ag Hotwire had Alberta feed barley down 4 cents at C$4.75 to C$6.49/bu and Manitoba down 8 cents at C$4.77 to C$5.24/bu."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "USDA",
+        "url": "https://www.usda.gov/about-usda/news/press-releases/2026/12/17/usda-releases-investigative-report-european-unions-unjustified-trade-barrier-american-agriculture",
+        "title": "USDA calls the EU deforestation rule an unjustified barrier to about $7.5 billion of US farm exports",
+        "summary": "USDA released an investigative report on 17 December arguing that the EU Deforestation Regulation, due to apply on 30 December 2026, penalises US farmers, ranchers and foresters for a problem the EU itself rates as negligible risk in the United States. USDA puts about $7.5 billion a year of US agricultural exports to the EU at risk, and says smaller producers face the heaviest compliance burden. These are USDA's own estimates; the full PDF was not reviewed."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "SaskToday",
+        "url": "https://www.sasktoday.ca/agriculture/cca-reinforce-concerns-over-potential-trade-deal-with-brazil-13145409",
+        "title": "Canadian Cattle Association warns a Canada-Brazil trade deal is a bigger threat to beef than Mercosur",
+        "summary": "After Prime Minister Carney raised a possible bilateral deal with Brazil, CCA president Tyler Fulton said it would threaten Canadian beef more than a Mercosur deal. Canadian imports of Brazilian beef are up 136% by volume from January to October, and in 2025 beef imports hit their highest level since 1993, about 30% of domestic consumption. The CCA wants expanded beef access kept out of any Brazil, Mercosur or CPTPP deal and a cost-benefit analysis first."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Grain Central",
+        "url": "https://www.graincentral.com/markets/daily-market-wire-17-december-2026/",
+        "title": "ICE and MATIF canola bounce about 2% as palm oil gains 7.5% in a week",
+        "summary": "Grain Central's 17 December wire said ICE and MATIF canola both rose about 2% after recent weakness, as vegetable oils rallied with crude and palm oil gained 7.5% week on week. Australian canola bids rose A$9 to A$835/t at Albany and A$12 to A$754/t at Geelong, helped by an Australian dollar below 64 US cents. The wire still sees ample global supply and weak hopes of Chinese buying as headwinds."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Pro Farmer",
+        "url": "https://www.profarmer.com/news/agriculture-news/survey-confirms-rural-mainstreet-economy-remains-weak",
+        "title": "Rural bankers say Midwest farmland prices hit a three-year high even as the farm economy stays weak",
+        "summary": "Creighton University's December Rural Mainstreet survey of rural bank CEOs pushed its farmland and ranchland price index to 62.5, from 50.4 in November and the highest since January 2024. The overall index rose to 47.5 from 41.7 but stays below the 50 growth-neutral line. Bankers' confidence was very weak at 28.9, and the farm equipment sales index (23.7) was below neutral for the 40th month running."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Plant-Environment Interactions",
+        "url": "https://doi.org/10.1002/pei3.70270",
+        "title": "Quality protein maize hybrids hold up better than inbreds on low-nitrogen soils in sub-Saharan Africa",
+        "summary": "A line by tester trial of 36 quality protein maize hybrids from 13 parents found low soil nitrogen cut grain yield by 47.3% in inbred lines but only 31.4% in hybrids. Non-additive gene action dominated yield under low N (GCA/SCA ratio 0.02 against 0.72 under optimum N), which the authors say favours hybrid breeding for nitrogen-stressed smallholder fields. SARI QPM 54 x SARI QPM 35 gave the highest yield under low N."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "New Phytologist",
+        "url": "https://doi.org/10.1111/nph.71852",
+        "title": "Mature compost does more than raw residues to reclaim saline-alkali fields in a soybean-barley rotation",
+        "summary": "In a field trial in a soybean (<i>Glycine max</i>) and barley (<i>Hordeum vulgare</i>) rotation, composted organic fertilizer raised soil organic carbon and eased saline-alkali stress more than raw organic material or chemical fertilizer. Compost also built a better-connected soil microbial network and enriched the bacterium <i>Chryseolinea</i>. Inoculating crops with <i>Chryseolinea</i> raised salt-alkali tolerance by boosting leaf ATPase activity and the leaf K+:Na+ ratio. Abstract-only read; no yield figures are given in the abstract."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+        "title": "US farmers took in about $53 billion in federal aid in 2026 and many still lost money",
+        "summary": "NPR reports that federal payments made up roughly a third of US farm income in 2026, about four times the normal level, yet many grain farmers still lost money as tariffs, weak exports and higher diesel costs tied to the Iran war squeezed margins. Cornell economist Wendong Zhang expects subsidies to fall by about $20 billion next year."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "DTN/Progressive Farmer",
+        "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/16/fertilizer-prices-slightly-higher",
+        "title": "US retail fertilizer prices edge higher in the first week of December",
+        "summary": "DTN's retail survey for the first week of December found five of the eight major fertilizers slightly higher than a month earlier and three slightly lower, with none moving 5% or more. MAP averaged $1,005 per ton, up $10 from a month earlier."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "AGCanada (Glacier FarmMedia)",
+        "url": "https://www.agcanada.com/daily/cbot-weekly-usda-report-stronger-dollar-pressure-prices",
+        "title": "A bearish WASDE and a dollar index above 106 knock down US grain futures for the week",
+        "summary": "In the week to 16 December, March corn fell 17.75 cents to US$4.3775/bu, March soybeans lost 30.75 cents to US$12.3475 and March Minneapolis spring wheat dropped 14.25 cents to US$6.1675. USDA lifted US corn ending stocks by 100 million bushels to 1.858 billion, which Tom Lilja of Progressive Ag called a surprise. The US Dollar Index passed 106, its highest since early 2025, which made it harder for futures to recover."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "AGCanada (Glacier FarmMedia)",
+        "url": "https://www.agcanada.com/daily/prairie-forecast-quiet-weather-a-little-snow-for-the-holidays",
+        "title": "Prairie forecast: near-normal cold and little snow through 23 December",
+        "summary": "Daniel Bezte's forecast for 16 to 23 December expects near-seasonal temperatures in the eastern Prairies, milder conditions further west and little significant Arctic air over Alberta. A second low could bring up to 10 cm of snow to the southern Prairies early next week, so the dry soils farmers are already worried about will get little help before the holidays."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "Newsquawk (citing Interfax)",
+        "url": "https://www.newsquawk.com/headlines/russia-may-extend-zero-grain-export-duties-into-q1-2027-ifx-reports",
+        "title": "Russia plans to keep grain export duties at zero into early 2027",
+        "summary": "Interfax, citing sources, reported on 16 December that Russia plans to extend its zero grain export duty into the first quarter of 2027, after suspending duties through 31 December 2026. Together with Putin's 10 December statement that there will be no export quotas this season, this would keep Russian wheat cheap on world markets, though a signed decree has not been confirmed."
+      },
+      {
+        "date": "2026-12-14",
+        "source": "Nature Food",
+        "url": "https://doi.org/10.1038/s43016-026-01474-2",
+        "title": "About 24 million farms in sub-Saharan Africa farm less than half a hectare, new 10 km map shows",
+        "summary": "Machine learning models trained on nearly 180,000 georeferenced household survey records from 16 countries mapped farm sizes across sub-Saharan Africa at 10 km resolution. They estimate about 75 million farms with a median size of 0.9 ha, and nearly 24 million farm under 0.5 ha. The models explained 50% of out-of-bag variation in farm size, which the authors say is enough for planning how technologies are targeted. Abstract-only read."
+      },
+      {
+        "date": "2026-12-14",
+        "source": "BMC Plant Biology",
+        "url": "https://doi.org/10.1186/s12870-026-10361-8",
+        "title": "Foliar cytokinin spray lets sugar beet growers cut nitrogen on alkaline calcareous soils",
+        "summary": "A two-season field trial in Fayoum, Egypt (soil pH 8.13) tested four nitrogen rates (144 to 288 kg/ha) with foliar 6-benzylaminopurine at 0 to 60 mg/L. The highest-input combination gave the most root yield (89.2 t/ha), while 192 kg N with 60 mg/L 6BAP gave the best juice purity (93.1%). 240 kg N plus 60 mg/L was the best overall compromise, letting growers trade some nitrogen for a targeted hormone spray. Abstract-only read."
+      }
+    ],
+    "methods": [
+      {
+        "date": "2026-12-17",
+        "source": "G3: Genes, Genomes, Genetics",
+        "url": "https://doi.org/10.1093/g3journal/jkag351",
+        "title": "Four-haplotype genome of the lab workhorse alfalfa line Regen-SY27x gives transformation researchers a reference",
+        "summary": "The authors used PacBio HiFi reads, Omni-C scaffolding and linkage-map-guided phasing to build a haplotype-resolved, chromosome-scale 3.2 Gb assembly of autotetraploid <i>Medicago sativa</i> Regen-SY27x, the genotype most used for alfalfa genetic modification because it regenerates well in tissue culture. Annotation gave 221,449 protein-coding genes (over 99% on pseudochromosomes), 62.7% repeats and 3,696 NLR resistance genes, many in tandem clusters. Comparison with Chinese alfalfa genomes showed strong macrosynteny but tens of thousands of duplications, inversions and translocations."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Journal of Genetics and Genomics",
+        "url": "https://doi.org/10.1016/j.jgg.2026.12.005",
+        "title": "Review maps soybean and legume databases and argues they must become FAIR and AI-ready",
+        "summary": "This review surveys soybean-centred and legume-wide databases built since the first soybean (<i>Glycine max</i>) reference genome in 2010. It covers pangenome integration, multi-omics and phenotype resources, nitrogen-fixation datasets, emerging single-cell and spatial omics resources, and AI-driven database strategies. The authors list the main gaps as inconsistent gene identifiers and coordinates, incomplete metadata, mixed pipelines, limited programmatic access and weak provenance tracking. Review article; abstract-only read."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Talanta",
+        "url": "https://doi.org/10.1016/j.talanta.2026.131136",
+        "title": "Coated microextraction probe plus nano-ESI mass spectrometry measures triazole fungicide residues inside strawberries in situ",
+        "summary": "The authors coated a solid-phase microextraction probe with a brominated covalent organic framework (surface area 1,124 m2/g) and coupled it to nanoelectrospray mass spectrometry to sample strawberry peel and pulp directly. For six triazole fungicides, detection limits were 0.03 to 0.17 ug/L with enrichment factors of 65.9 to 210.5. Results agreed with a QuEChERS-UPLC-MS/MS reference within -7.57% to 8.00%. Abstract-only read."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Analytical Chemistry",
+        "url": "https://doi.org/10.1021/acs.analchem.6c07017",
+        "title": "Self-powered photoelectrochemical sensor detects femtomolar acetamiprid in corn samples",
+        "summary": "A two-electrode photoelectrochemical platform pairs a NiCo2O4/ZnIn2S4 photoanode with a Pd-loaded, Fe-doped BiOBr photocathode and uses a MOF layer as a steric signal label to detect the neonicotinoid acetamiprid. The sensor was linear from 10 fM to 500 nM with a 2.8 fM detection limit, kept 92.2% of its signal after 11 cycles and 97.0% after 4 weeks, and recovered 98.2% to 102.0% of acetamiprid spiked into corn. Abstract-only read."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Analytical Chemistry",
+        "url": "https://doi.org/10.1021/acs.analchem.6c00409",
+        "title": "Turn-on fluorescent probes image carbon monoxide in plant roots as well as mammalian cells",
+        "summary": "Palladium-bound BODIPY dyes stay dark until carbon monoxide strips the metal off, restoring fluorescence up to 100-fold. The best probe, ERN-4, reached nanomolar detection limits with high selectivity over hydrogen sulfide, a long-standing problem for CO probes. Beyond mammalian cells, the authors used it to visualise CO in plant roots, giving plant biologists a tool for this gaseous signal. Abstract-only read; the plant work is a demonstration and not the main focus."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "PLOS ONE",
+        "url": "https://doi.org/10.1371/journal.pone.0356890",
+        "title": "Drone RGB imagery plus a stacked ensemble model estimates pasture biomass on the Yellow River source rangeland",
+        "summary": "The authors flew UAV RGB surveys at 50, 70 and 90 m and paired them with 100 harvested 1 x 1 m quadrats in 10 grazing subplots. They then compared PLSR, Lasso, SVR, gradient boosting, random forest and a new stacking ensemble that combines vegetation indices, texture and canopy height. Vegetation indices alone gave moderate accuracy at 50 m that fell with altitude, and under leakage-controlled validation the stacked model consistently outperformed the single algorithms. The data come from one site in one year, so growth-stage and year-to-year effects are untested. Abstract-only read."
+      },
+      {
+        "date": "2026-12-15",
+        "source": "PLOS ONE",
+        "url": "https://doi.org/10.1371/journal.pone.0350718",
+        "title": "Predictive controller steadies liquid fertilizer flow in field fertigation systems",
+        "summary": "GAC-SFC combines a grey prediction model tuned by ant-colony optimisation with a Smith predictor and variable-universe fuzzy PID control. The aim is to offset the lag and nonlinearity caused by pipeline delays in integrated water and fertilizer systems. On a test rig built around an STM32 microcontroller, it settled in 31.6 s at 1.4 m3/h and 34.4 s at 1.8 m3/h, with overshoot of 9.7% and 10.8%, beating conventional PID, PSO-PID and fuzzy-PID controllers. These results come from a lab test rig, not field trials. Abstract-only read."
+      },
+      {
+        "date": "2026-12-15",
+        "source": "Magnetic Resonance in Chemistry",
+        "url": "https://doi.org/10.1002/mrc.70166",
+        "title": "HR-MAS NMR profiles intact guaco leaves, stems and flowers with almost no sample preparation",
+        "summary": "The authors optimised high-resolution magic-angle spinning NMR for the Brazilian medicinal plant <i>Mikania glomerata</i>. Methanol-d4, the zgpr water-suppression sequence, 256 scans and 5 kHz spinning gave the best balance of quality and run time, and swelling times of 0 to 20 min made no difference. The quality marker coumarin was detected directly in leaves, stems and flowers, along with glucose, maltose and other sugars confirmed by HSQC. Commercial samples had similar profiles but differed in relative signal intensities. Abstract-only read."
+      },
+      {
+        "date": "2026-12-15",
+        "source": "Planta",
+        "url": "https://doi.org/10.1007/s00425-026-05249-8",
+        "title": "Floral callus culture turns <i>Agave amica</i> into a lab model for fructan metabolism and somatic embryogenesis",
+        "summary": "Field profiling with FT-MIR, TLC and HPTLC showed that flowering stage, bulb stress and offset size shift <i>Agave amica</i> carbohydrates from simple sugars toward highly polymerised fructans. The authors then established floral callus cultures in which confocal microscopy revealed intracellular spherocrystals and fructans were detectable in callus juice. Indirect somatic embryogenesis could be induced from this callus, with sucrose concentration significantly affecting the response. The authors note the work does not show that fructans cause embryogenesis. Abstract-only read."
+      },
+      {
+        "date": "2026-12-11",
+        "source": "Planta Medica",
+        "url": "https://doi.org/10.1055/a-3011-5430",
+        "title": "SNP-based DNA mini-barcodes confirm CITES-listed Mu Xiang in processed herbal powders and tablets",
+        "summary": "The authors designed species-specific mini-barcodes from diagnostic SNPs in nuclear ITS2 and the chloroplast genome of <i>Dolomiaea costus</i>, plus a DNA extraction protocol adapted for degraded material. Three of seven primer pairs (one nuclear, two plastid) gave clean Sanger reads and detected <i>D. costus</i> in 10 of 11 commercial products that listed Mu Xiang or Chuan Mu Xiang, and in none of the 3 that listed neither. The universal trnL P6 loop gave mixed, nonspecific chromatograms. Abstract-only read."
+      },
+      {
+        "date": "2026-12-11",
+        "source": "Talanta",
+        "url": "https://doi.org/10.1016/j.talanta.2026.131102",
+        "title": "Cellulose-nanoribbon humidity sensor tracks plant transpiration without contact",
+        "summary": "Sub-nanometre cellulose nanoribbons placed between graphene oxide layers in a PVA film raised the response of a quartz crystal microbalance humidity sensor to -8.27 kHz at 97% relative humidity, 2.24 times that of plain graphene oxide. It reached sensitivities of 77 to 198 Hz per %RH, R2 = 0.996 and response/recovery times of 19.7/9.83 s. The authors showed preliminary non-destructive monitoring of plant transpiration across light and dark periods. The plant use is a preliminary demonstration. Abstract-only read."
+      },
+      {
+        "date": "2026-12-11",
+        "source": "Journal of Pharmaceutical and Biomedical Analysis",
+        "url": "https://doi.org/10.1016/j.jpba.2026.117833",
+        "title": "Orbitrap fingerprinting gives a quality-control method that separates authentic <i>Abrus cantoniensis</i> from adulterants",
+        "summary": "UPLC-Q-Exactive Orbitrap mass spectrometry combined with clustering, PCA and PLS-DA profiled the medicinal and edible herb <i>Abrus cantoniensis</i>. These analyses separated authentic material from common adulterants (<i>Abrus mollis</i> and hybrids). Five pentacyclic triterpenoid saponins were isolated, and a chromatographic fingerprint and quantitative assay were built around soyasaponin Bb and kaikasaponin III as marker compounds. Abstract-only read."
+      }
+    ],
+    "seed": [
+      {
+        "date": "2026-12-17",
+        "source": "The New Lede",
+        "url": "https://www.thenewlede.org/2026/12/illinois-attorney-general-accuses-bayer-of-fraud-over-sales-of-pesticide-coated-seeds/",
+        "title": "Illinois sues Bayer and Monsanto, alleging farmers were pushed into neonicotinoid-treated corn and soybean seed",
+        "summary": "Illinois Attorney General Kwame Raoul filed a consumer fraud complaint (on a Wednesday this week, per reports) in St. Clair County Circuit Court against Bayer CropScience LLC and Monsanto under the state's Consumer Fraud and Deceptive Business Practices Act. The state alleges Monsanto pretreated virtually all corn seed with imidacloprid or clothianidin, restricted popular hybrids in untreated form and withheld seed guarantees on untreated seed, while marketing the treatments as effective and lower risk. Bayer said it had not been served and maintains its neonicotinoid products are extensively tested; allegations are unproven, and details come from search-indexed reports (The New Lede, The Intelligent and others), with the exact publication day not confirmed."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Journal of Integrative Plant Biology",
+        "url": "https://doi.org/10.1111/jipb.70488",
+        "title": "Rice gene <i>SAG9</i> shortens seed storage life by blocking lignin and ABA build-up",
+        "summary": "A genome-wide association study of 200 rice accessions found a seed storability locus, <i>qSC9-1</i>, on chromosome 9, and pinned it to <i>SAA1/SAG9</i>, a seed-expressed transcriptional repressor. SAG9 binds OsbZIP23 and stops SAPK2 from phosphorylating it, which dampens activation of lignin genes (<i>PAL2</i>, <i>PAL3</i>) and the ABA biosynthesis gene <i>NCED4</i>, so seeds accumulate less lignin and ABA and age faster; knockouts upregulated phenylalanine metabolism genes. OsbZIP46 both binds SAG9 and switches on its promoter, giving breeders a target for storage-tolerant rice (abstract-only read; no storability percentages given in the abstract)."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Seed World Canada",
+        "url": "https://www.seedworld.com/canada/2026/12/17/secan-at-50-building-the-future-of-canadian-plant-breeding/",
+        "title": "SeCan's Jeff Reid steps down as the seed cooperative heads for its biggest sales year",
+        "summary": "Outgoing SeCan general manager Jeff Reid expects 2026, the organization's 50th year, to be its biggest year ever for certified seed sales volume across Canada, which he reads as farmers valuing certified seed and switching varieties faster. SeCan now sources genetics from about 70 breeding programs and has roughly 575 members; Claire Cowan takes over in mid-February 2027. Sales record is the organization's own expectation, not yet confirmed by an annual report."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Seed World Canada",
+        "url": "https://www.seedworld.com/canada/2026/12/17/can-canada-modernize-variety-registration-without-sacrificing-what-works/",
+        "title": "Seeds Canada panel weighs moving pulses and other minor crops out of merit-based variety registration",
+        "summary": "A panel at November's Seeds Canada meeting, with Saskatchewan Pulse Growers, DL Seeds and the Alberta-British Columbia Seed Growers, debated reforming Canada's variety registration system. Options discussed included moving certain pulse crops to Part III (registration without merit testing), expanding independent testing capacity, better regional performance data and endpoint royalties to fund breeding. Earlier Seeds Canada workshops backed moving peas, lentils, flax, rye and triticale to Part III, while grower groups warn reform must not shift risk onto farmers."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Seed World Europe",
+        "url": "https://www.seedworld.com/europe/2026/12/17/illegal-seed-practices-farmer-trust/",
+        "title": "ISF series makes the case that counterfeit seed erodes trust in certified seed and breeding investment",
+        "summary": "Marcel Bruins recaps the first webinar in the International Seed Federation's five-part series on illegal seed practices, arguing that counterfeit and illegally multiplied seed threatens farmer livelihoods, undermines confidence in certified seed and puts plant breeding investment at risk. The piece stresses that seed integrity depends on several actors (breeders, regulators, testing labs, enforcement), and the next instalment covers prevention through authentication, supply chain controls and reporting. The webinars themselves ran from September 2026, so this is a write-up rather than new event news."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Preprints.org",
+        "url": "https://www.preprints.org/manuscript/202612.1862",
+        "title": "Seaweed biostimulant priming at 50 mL/L gave sorghum seed its best germination and vigour",
+        "summary": "A laboratory study primed sorghum seed with five commercial biostimulants (Acadian, Algaren Twin, Appetizer, Manvert Ocean and Muhit) at 0 (hydropriming), 25, 50 and 75 mL/L. Product, dose and their interaction significantly affected all traits (p 0.05 or less), with quadratic dose responses peaking at 50 mL/L; Acadian at 50 mL/L gave the highest first and final germination counts, seedling dry weight, vigour index and cold test values, while 75 mL/L was generally worst. Preprint, not peer reviewed; abstract-only read."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "African Farming",
+        "url": "https://www.africanfarming.com/2026/12/16/cotton-farmers-can-plant-retained-seed-after-agriculture-minister-willie-aucamp-brokers-deal/",
+        "title": "South Africa allows a one-off planting of farm-saved Bt cotton seed after a shortage of new seed",
+        "summary": "Agriculture Minister Willie Aucamp brokered a deal letting cotton growers, chiefly dryland farmers around Springbokvlakte who could not secure enough new seed, plant retained DP 1240 B2RF seed for the 2026/2027 season only. The agreement involves Bayer, Mahyco Grow South Africa, Cotton SA, SACPO, TLU SA and SANSOR, and requires growers to register planting plans, keep records and pay an agreed contribution to the seed suppliers. Aucamp stressed continued compliance with the Plant Breeders' Rights Act; the contribution amount was not reported."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "China IP Law Update",
+        "url": "https://chinaiplawupdate.com/2026/12/chinas-draft-rules-on-plant-variety-infringement-cases-limit-administrative-enforcement-to-public-interest-and-repeat-cases/",
+        "title": "China drafts rules limiting administrative action on plant variety infringement to public-interest and repeat cases",
+        "summary": "On 16 December 2026 the Seed Industry Management Department of China's Ministry of Agriculture and Rural Affairs released draft Provisions on the Handling of Infringement Cases Involving Agricultural Plant Variety Rights, open for comment until 15 January 2027. County-level or higher agriculture authorities would handle cases, but administrative enforcement is limited to cases harming the public interest, such as large losses to agricultural production or repeat infringement within two years. Penalties defer to the Seed Law, which already allows punitive damages of 1 to 3 times for serious infringement (secondary blog source; official text not checked)."
+      },
+      {
+        "date": "2026-12-15",
+        "source": "Newsgram (101Reporters)",
+        "url": "https://www.newsgram.com/bihar/2026/12/15/hybrid-seeds-climate-farmer-debts",
+        "title": "Bihar farmers say hybrid paddy seed sold as climate-smart failed and left them in debt",
+        "summary": "A ground report from Bhojpur district says hybrid paddy seed marketed as climate resilient lodged badly in unseasonal rain, leaving farmers with losses and debt. Dealers are accused of selling expired seed at inflated prices with misleading claims, and scientists at the Ara Krishi Vigyan Kendra dispute that the early-maturing hybrids are climate resilient. Read via search-indexed summary only; no figures on area or losses were available."
+      },
+      {
+        "date": "2026-12-14",
+        "source": "bioRxiv",
+        "url": "https://doi.org/10.64898/2026.12.11.773218",
+        "title": "Seed-to-seed differences in ABA during maturation explain uneven germination within one seed lot",
+        "summary": "John Innes Centre researchers used the ABACUS2 ABA biosensor to show that ABA levels vary between individual seeds during maturation and predict how each seed germinates. Seeds sharing nearby placental connections on the mother plant had correlated germination outcomes, pointing to maternal supply as a source of within-lot variation. The authors suggest that controlling what drives these ABA differences could make seed lots more uniform. <i>Arabidopsis</i>-only result; preprint, not peer reviewed; abstract-only read."
+      },
+      {
+        "date": "2026-12-14",
+        "source": "East-West Seed",
+        "url": "https://www.eastwestseed.com/east-west-seed-india-becomes-one-of-first-accredited-phytosanitary-inspections/",
+        "title": "East-West Seed India accredited to run its own phytosanitary inspections for seed exports",
+        "summary": "India's Directorate of Plant Protection, Quarantine &amp; Storage has accredited East-West Seed India as a Phytosanitary Service Agency under NSPM-23, letting it carry out its own export field inspections and pre-certification sampling under government supervision. Accreditation requires dedicated laboratory facilities, calibrated equipment, documented procedures and in-house inspectors who passed government assessments. The company describes itself as one of the first seed firms accredited (company claim, not independently verified)."
+      }
+    ],
+    "diagnostics": [
+      {
+        "date": "2026-12-18",
+        "source": "Journal of Agricultural and Food Chemistry",
+        "url": "https://doi.org/10.1021/acs.jafc.6c12018",
+        "title": "Rotten ginseng roots lose their malonyl-ginsenosides and pick up 10 mycotoxins, giving a two-part spoilage test",
+        "summary": "Untargeted UHPLC-Q-TOF-MS metabolomics found 194 ginsenosides in fresh <i>Panax ginseng</i> roots but only 138 in rotten ones, with 44 differential markers (VIP above 5). Malonyl-ginsenosides almost disappeared on rotting, and rotten roots carried 10 mycotoxins including aflatoxins and deoxynivalenol. The authors propose malonyl-ginsenoside loss plus mycotoxin detection as a dual marker for early spoilage screening (abstract-only read)."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "PLOS ONE",
+        "url": "https://doi.org/10.1371/journal.pone.0364334",
+        "title": "First report: <i>Colletotrichum fructicola</i> causes anthracnose on Fuding's Binglang taro",
+        "summary": "Isolate CZ2101 from anthracnose-infected leaves of <i>Colocasia esculenta</i> cv. Binglang in Fuding, China, fulfilled Koch's postulates and was identified as <i>C. fructicola</i> by morphology and multilocus sequencing. The fungus grew from pH 5.0 to 11.0 (optimum 7.0) and from 4 to 50 °C (optimum 28 °C). The authors call it the first Chinese report of <i>C. fructicola</i> anthracnose on this taro cultivar."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Pest Management Science",
+        "url": "https://doi.org/10.1002/ps.71591",
+        "title": "CRISPR typing of 111 Portuguese fire blight isolates finds two lineages, and copper failing on over 30% of them",
+        "summary": "CRISPR-PCR at the CR1 locus split 111 <i>Erwinia amylovora</i> isolates from Portugal's Oeste region (80 to 90% of national pome fruit output, 2023 to 2024) into a dominant D-derived genotype (80.2%) and an A-derived genotype (19.8%) concentrated in the central pear belt. Virulence varied independently of genotype; all isolates were inhibited by oxytetracycline, 3% resisted streptomycin, and more than 30% showed reduced sensitivity to copper in vitro. <i>Bacillus amyloliquefaciens</i> QST 713 and a new lytic phage inhibited over 96% across both genotypes (in vitro results)."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Analytical Chemistry",
+        "url": "https://doi.org/10.1021/acs.analchem.6c06736",
+        "title": "Smartphone-read photoelectrochemical aptasensor measures aflatoxin B1 in food in 30 minutes",
+        "summary": "A CuBi<sub>2</sub>O<sub>4</sub>/gold electrode flips from a Schottky to a Z-scheme heterojunction when aflatoxin B1 binds, reversing the photocurrent, and a toehold-exchange nucleic acid circuit adds a second amplification stage. The sensor reads 2 to 220 pg/mL with a detection limit of 0.61 pg/mL. Built into a 12 V miniature workstation with smartphone readout, it analysed complex food samples within 30 minutes."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "Biosensors and Bioelectronics",
+        "url": "https://doi.org/10.1016/j.bios.2026.119519",
+        "title": "Electrochemiluminescence sensor flags ochratoxin risk in grain by detecting the fungal toxin gene, before toxin builds up",
+        "summary": "Instead of measuring the toxin, the sensor detects a fragment of the ochratoxin A halogenase (<i>OTAhal</i>) biosynthesis gene, combining a gold-on-Bi-TBAPy electrode (about fourfold brighter ECL) with exonuclease III dual-cycle target recycling. It covers 0.05 fM to 10 nM with a detection limit of 0.046 fM. Recoveries in spiked grain were 94.52 to 98.61%."
+      }
+    ]
+  }
+}
