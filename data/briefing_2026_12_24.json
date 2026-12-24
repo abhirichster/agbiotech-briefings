@@ -1,0 +1,645 @@
+{
+  "date": "2026-12-24",
+  "lead": {
+    "title": "Trump signs the first five-year US farm bill since 2018 and orders faster EPA reviews of four major pesticides",
+    "url": "https://www.nbcnews.com/politics/trump-administration/5-year-farm-bill-expand-ethanol-gasoline-delay-snap-changes-becomes-la-rcna616221",
+    "summary": "President Trump signed the Farm, Food, and National Security Act of 2026 at Mar-a-Lago on 23 December, reauthorizing farm and nutrition programs through fiscal 2031 after 376 to 43 House and 88 to 9 Senate votes. The roughly $1.4 trillion law makes nationwide year-round E15 permanent, delays some SNAP cost-share changes by two years and revives mandatory country-of-origin labelling for beef, a concern for Canadian cattle exporters. Alongside it, a presidential memorandum directs EPA to speed up registration reviews of glyphosate, atrazine, paraquat and chlorpyrifos, and the same day Washington and Beijing extended their trade truce to 10 July 2027 with China's commitment to buy at least 25 million tonnes of US soybeans a year unchanged.",
+    "pills": [
+      {
+        "text": "About $1.4 trillion through FY2031",
+        "kind": "accent"
+      },
+      {
+        "text": "US-China truce to 10 July 2027",
+        "kind": "plain"
+      },
+      {
+        "text": "Beef COOL returns: Canadian cattle concern",
+        "kind": "warn"
+      }
+    ],
+    "notes": [
+      {
+        "label": "Plant science",
+        "text": "A Plant Cell study shows the maize chromatin remodeller <i>ZmASI3</i> keeps tassel and silk timing in step under drought, and knocking out either of two genes it represses, <i>ZmHSP18C</i> or <i>ZmERF112</i>, raised grain yield in field drought trials."
+      },
+      {
+        "label": "Biotech",
+        "text": "A PNAS paper moves provitamin A synthesis into the cytosol of rice endosperm using a fungal carotenoid pathway, giving grain that keeps more carotenoid through storage and cooking than a Golden Rice 2-like line, while a sprayed dsRNA shifted field wheat starch toward amylopectin without transgenes."
+      },
+      {
+        "label": "Prairies",
+        "text": "ICE canola rose on 23 December, with March settling at C$789.10/t (up C$7.20) inside its C$750 to C$800 range; Moose Jaw cash canola gained C$4.40 to C$710.73/t and 1 CWRS wheat sat at C$296.95/t. ICE trades a short session on 24 December and is closed 25 to 28 December."
+      }
+    ]
+  },
+  "sections": {
+    "plant": [
+      {
+        "date": "2026-12-24",
+        "source": "Journal of Experimental Botany",
+        "url": "https://doi.org/10.1093/jxb/erag650",
+        "title": "Extra potassium makes grapevines bigger, not more drought tolerant",
+        "summary": "In a three-year lysimeter trial, high potassium supply raised vine K, gas exchange, stem growth, water uptake and yield, but the gains were no larger under episodic drought than under full irrigation. High K did not improve stomatal or whole-plant responses to drought or high vapour pressure deficit, or recovery afterwards. Under terminal drought the larger high-K vines drained the soil faster and dropped their leaves sooner, which challenges the common advice that potassium buys drought resilience."
+      },
+      {
+        "date": "2026-12-24",
+        "source": "Plant, Cell & Environment",
+        "url": "https://doi.org/10.1111/pce.71139",
+        "title": "A hemicellulose-type glycosyltransferase, <i>GT1H1</i>, guards stomata against <i>Pseudomonas syringae</i>, and PLATZ turns it down",
+        "summary": "<i>GT1H1</i>, a family 34 glycosyltransferase strongly expressed in guard cells, boosted resistance to <i>Pseudomonas syringae</i> pv. <i>tomato</i> DC3000 by promoting flg22-induced stomatal closure, blocking coronatine-driven reopening and supporting early apoplastic defence. The transcription factor PLATZ represses <i>GT1H1</i> and dampens stomatal immunity without affecting apoplastic defence. It is the first immune role reported for a GT34 enzyme, shown in <i>Arabidopsis</i> only."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "The Plant Cell",
+        "url": "https://doi.org/10.1093/plcell/koag398",
+        "title": "Chromatin remodeller <i>ZmASI3</i> keeps maize tassels and silks in sync under drought, protecting yield",
+        "summary": "The SHPRH-family chromatin remodeller <i>ZmASI3</i> shortens the anthesis-silking interval under drought by closing chromatin at ethylene response factor and heat shock protein loci and repressing them, so ear development is not stalled. Two downstream targets, <i>ZmHSP18C</i> and <i>ZmERF112</i>, were newly characterised, and knocking out either one shortened the interval and raised grain yield in field drought trials. The work gives breeders concrete edit targets for flowering-stage drought resilience in maize."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Proceedings of the National Academy of Sciences",
+        "url": "https://doi.org/10.1073/pnas.2617280123",
+        "title": "One tomato transcription factor, <i>SlERF.F4</i>, keeps fruit firm while boosting flavour volatiles",
+        "summary": "<i>SlERF.F4</i> works as a repressor and an activator at once: it recruits a TPL4 to HDT1 complex to remove H3K9 and H3K27 acetylation at cell wall degradation genes, delaying softening, while an SDSS motif lets it switch on phenylalanine-derived volatile biosynthesis genes. Its activator function is tuned by SlMPK8 phosphorylation, and the dual behaviour is conserved in ERF.F4 homologs of other fleshy fruits. The finding suggests firmness and flavour need not be traded off in fruit breeding."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant Physiology",
+        "url": "https://doi.org/10.1093/plphys/kiag956",
+        "title": "Rice female fertility needs <i>OsMADS89</i> to pull <i>OsMADS78</i> and <i>OsMADS79</i> into the nucleus",
+        "summary": "Loss of the type I MADS-box gene <i>OsMADS89</i>, or of both <i>OsMADS78</i> and <i>OsMADS79</i>, caused complete female sterility in rice because the central cell failed to differentiate and its polar nuclei were mispositioned. Overexpressing <i>OsMADS78</i> or <i>OsMADS79</i> instead produced uncellularised multinucleate embryo sacs, suggesting arrest at the 8-nucleate stage. Mechanistically, OsMADS89 recruits the two Mα proteins to the nucleus to activate central cell development genes, a rare functional insight into this redundant, low-expressed gene class."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Nature Communications",
+        "url": "https://doi.org/10.1038/s41467-026-80653-y",
+        "title": "A folded RNA element called DEAD lets plant helicase genes sense and cap their own activity",
+        "summary": "A conserved RNA structure inside land-plant DEAD-box RNA helicase genes acts as a sensor: when the helicase opens it, splicing shifts toward non-coding variants, forming a negative feedback loop that limits DRH1 levels. The system responds only to DRH1 and its closest paralog, partly through DRH1's disordered RGG/RG-rich C-terminus. Overexpressing DRH1 caused widespread intron retention and exon skipping and a severe stress phenotype, shown in <i>Arabidopsis</i> only."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Journal of Integrative Plant Biology",
+        "url": "https://doi.org/10.1111/jipb.70499",
+        "title": "A peach <i>SWEET</i> transporter sets the fructose to glucose ratio that shapes sweetness",
+        "summary": "The peach sugar transporter gene <i>Rhexc</i>, activated by the B-box transcription factor PpBBX19, preferentially moves fructose and is a key determinant of the fruit's fructose to glucose ratio. Because fructose tastes sweeter than glucose, the module offers a target for breeding sweeter peaches without raising total sugar. Details are limited to the journal's short summary."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Journal of Experimental Botany",
+        "url": "https://doi.org/10.1093/jxb/erag655",
+        "title": "Northern <i>Melica</i> grasses need longer winters to flower, a sign of local adaptation",
+        "summary": "Higher-latitude <i>Melica</i> accessions from cooler, wetter climates needed longer vernalization to saturate their flowering response than southern ones, although overall vernalization sensitivity did not track latitude or climate. Transcriptomes of two contrasting <i>Melica nutans</i> accessions showed the Pooideae vernalization pathway is partly conserved, and loss of responsiveness was linked to altered regulation of a <i>RAV1</i>/<i>TEM2</i> to <i>MADS56</i> to <i>VRN1</i> to <i>FT</i> regulon. The responsive accession kept phenylpropanoid metabolism active in the cold, while the non-responsive one cut photosynthesis and defence modules."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Journal of Experimental Botany",
+        "url": "https://doi.org/10.1093/jxb/erag638",
+        "title": "A mild summer drought starved larch of stored carbon and cut next year's growth more than in pine",
+        "summary": "Saplings of deciduous larch (<i>Larix decidua</i>) and evergreen Scots pine (<i>Pinus sylvestris</i>) were given an extended mild drought that limited photosynthesis without damaging hydraulics. New tissue the following season still functioned but had markedly less biomass, and these legacy effects tracked drops in branch nonstructural carbohydrates and their remobilisation. Larch, which relies on stored carbon for spring flush, showed bigger carbon shortfalls, disrupted budburst and larger growth losses, pointing to leaf habit as a predictor of drought legacy risk."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant and Cell Physiology",
+        "url": "https://doi.org/10.1093/pcp/pcag175",
+        "title": "Carbon-13 tracing shows <i>BBX31</i> roughly doubles carbon fixation while plants shield themselves from UV-B",
+        "summary": "Time-resolved metabolomics and isotopically nonstationary 13CO2 labelling showed plants run catabolic and anabolic pathways at the same time under UV-B: branched-chain amino acid pools rose threefold, mostly from remobilised existing carbon. Overexpressing the B-box gene <i>BBX31</i> increased carbon fixation and biomass accumulation about twofold, with more label entering central and protein amino acids. Shown in <i>Arabidopsis</i> only."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant Science",
+        "url": "https://doi.org/10.1016/j.plantsci.2026.113665",
+        "title": "<i>Miscanthus floridulus</i> locks cadmium in its root cell walls, making it a candidate buffer plant for mine edges",
+        "summary": "In a 150-day pot trial at up to 40 mg/kg cadmium, shoot and root biomass fell by 18 to 71% and 47 to 83%, but plants stayed green and held 40 to 108 times more Cd in roots than shoots. Cell walls held 56 to 67% of root Cd and 68 to 80% of shoot Cd, alongside activation of phenylpropanoid genes, and roots reprogrammed far more genes than shoots (32,424 versus 6,991). The authors propose the grass for phytostabilisation buffer zones between mines and farmland."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Journal of Experimental Botany",
+        "url": "https://doi.org/10.1093/jxb/erag648",
+        "title": "Doubling up genomes reshapes passionflower leaves and makes hexaploids photosynthesise better",
+        "summary": "Induced triploid and hexaploid <i>Passiflora cincinnata</i> had larger epidermal and stomatal cells, lower cell and vein densities and altered stomatal kinetics compared with diploids. Hexaploids showed higher electron transport, net CO2 assimilation and water-use efficiency, triploids were intermediate, and diploids transpired more while photosynthesising less efficiently. Polyploids accumulated sucrose, proteins, fumarate and malate, while diploids stored fructose and starch, a shift from storage toward growth."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Journal of Experimental Botany",
+        "url": "https://doi.org/10.1093/jxb/erag658",
+        "title": "Phytoplasma infection rewires sugar tags on tomato proteins, and blocking glycan trimming helps the pathogen",
+        "summary": "Tomato plants infected with potato purple top phytoplasma showed infection-linked shifts in mannose, galactose, fucose and GlcNAc glycan signals, with mannose-rich signatures concentrated in colonised phloem. Inhibiting ER alpha-mannosidase I with kifunensine increased phytoplasma accumulation. Lectin enrichment proteomics found 352 differentially represented glycoproteins, with vesicle trafficking proteins up and several proteases and carbohydrate-active enzymes down."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Annals of Botany",
+        "url": "https://doi.org/10.1093/aob/mcag401",
+        "title": "Wild <i>Pseudoroegneria</i> grasses, a wheat relative, took contrasting genomic paths after polyploidy",
+        "summary": "Low-coverage sequencing and four new tandem-repeat cytogenetic probes were used to compare diploid and autotetraploid species in the Triticeae genus <i>Pseudoroegneria</i>, donor of the St genome to many wheatgrasses. Major repeat classes were conserved, but individual retrotransposon lineages differed substantially in abundance, and diploid and tetraploid cytotypes of <i>P. stipifolia</i> and <i>P. strigosa</i> had StSt and StStStSt constitutions. The comparison shows wild polyploids can follow divergent chromosome evolution trajectories."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Plant Physiology and Biochemistry",
+        "url": "https://doi.org/10.1016/j.plaphy.2026.112104",
+        "title": "Soft nose in 'Keitt' mango tracks cell wall breakdown and a drop in calmodulin-like <i>MiCML36</i>",
+        "summary": "Mangoes (<i>Mangifera indica</i>) with the internal disorder soft nose had less protopectin and cellulose, more soluble pectin and cellulase activity, higher expression of <i>MiEXPA1/4/6/8</i>, and more dissolved but less bound calcium than healthy fruit. The clearest difference in <i>MiCML36</i> expression appeared at mid-ripening, suggesting its down-regulation is tied to the onset of the disorder rather than later ripening. The results point to calcium signalling and wall loosening as joint drivers of postharvest internal breakdown."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Journal of Plant Physiology",
+        "url": "https://doi.org/10.1016/j.jplph.2026.154946",
+        "title": "Apple leaves acquire stomata and cuticle patterns late, and a single tree spans the stomatal range of the whole rose family",
+        "summary": "In <i>Malus</i> x <i>domestica</i>, primary stomata and cuticular ornamentation appeared only once young leaves reached two-thirds to three-quarters of final size, and the jigsaw lobing of pavement cells only in fully grown leaves. Upper leaves on mature shoots kept juvenile traits such as smaller stomata, suggesting positional variation reflects leaves fixed at different developmental stages. Stomatal variation within one tree matched that across Rosaceae species, hinting at a shared developmental constraint."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Trends in Plant Science",
+        "url": "https://doi.org/10.1016/j.tplants.2026.12.002",
+        "title": "Opinion: crop domestication probably reshaped the rhizosphere virome too, and breeders are ignoring it",
+        "summary": "The authors argue that domestication-driven changes in root traits, rhizosphere chemistry and bacterial communities are likely to cascade to the phages that infect those bacteria. Shifts in phage to host networks could affect microbiome resilience, nutrient cycling and disease suppression. They propose adding bacterial and viral traits to microbiome genome-wide association studies to support microbiome-assisted breeding; this is a perspective, not new data."
+      },
+      {
+        "date": "2026-12-21",
+        "source": "Plant Physiology and Biochemistry",
+        "url": "https://doi.org/10.1016/j.plaphy.2026.112097",
+        "title": "Sweeter grape cultivar wins on berry sugar metabolism, not on photosynthesis",
+        "summary": "High-sugar 'Miguang' and low-sugar 'Victoria' grapevines were compared at 10, 30, 50, 70 and 90 days after anthesis. 'Miguang' had less glucose and fructose in leaves and petioles but more in berries from 50 days on, and higher berry sucrose at all five stages, with higher sucrose synthase and sucrose phosphate synthase activities at several stages. Leaf photosynthesis did not differ between cultivars, pointing to sink-side sugar handling as the source of the sweetness gap."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Plant Physiology and Biochemistry",
+        "url": "https://doi.org/10.1016/j.plaphy.2026.112068",
+        "title": "A moss glutamate receptor-like channel lets in sodium under salt stress yet helps cells cope",
+        "summary": "Patch-clamp recordings in <i>Physcomitrium patens</i> protoplasts showed glutamate receptor-like channel currents rose under salt stress despite the potentially toxic Na+ influx they carry, alongside higher <i>PpGLR2</i> transcripts. <i>Ppglr1</i> single and <i>Ppglr1</i>/<i>Ppglr2</i> double knockouts grew more under optimal conditions but responded differently to salt, including changes in chlorophyll accumulation. The work separates GLR roles in signalling from ion homeostasis in an early land plant."
+      }
+    ],
+    "biotech": [
+      {
+        "date": "2026-12-23",
+        "source": "PNAS",
+        "url": "https://doi.org/10.1073/pnas.2628426123",
+        "title": "Moving provitamin A synthesis out of the plastid gives rice that keeps its carotenoids through storage and cooking",
+        "summary": "Researchers installed a minimal fungal carotenoid pathway in the cytosol of rice endosperm, boosted the mevalonate pathway, and found the provitamin A carotenoids were stored in cytosolic lipid droplets. Compared with a plastid-engineered Golden Rice 2-like control in the same background, the cytosolic lines kept more carotenoid through postharvest storage and cooking and had higher in vitro digestive bioaccessibility, with no detectable growth or grain penalties under the conditions tested. The authors argue subcellular compartment is a key design variable for biofortified crops."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant Biotechnology Journal",
+        "url": "https://doi.org/10.1111/pbi.70819",
+        "title": "Editing the <i>OsACCase</i> promoter gives herbicide-tolerant rice without growth trade-offs",
+        "summary": "This paper reports herbicide-tolerant rice made by editing the promoter of the acetyl-CoA carboxylase gene <i>OsACCase</i>, the target of ACCase-inhibitor grass herbicides, rather than its coding sequence. The authors report the tolerance came without the growth penalties often seen with ACCase target-site changes. The abstract was not yet available in PubMed, so tolerance levels and field data could not be checked."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "International Journal of Biological Macromolecules",
+        "url": "https://doi.org/10.1016/j.ijbiomac.2026.155738",
+        "title": "Spraying dsRNA on field wheat silences <i>TaISA3a</i> and shifts grain starch toward amylopectin without genetic modification",
+        "summary": "Two dsRNAs against the isoamylase gene <i>TaISA3a</i>, made in <i>E. coli</i> HT115(DE3), were sprayed on field-grown <i>Triticum aestivum</i>: transcripts fell for 5 days, leaf amylose dropped 24% and total starch rose 21% by day 7. Two sprays during grain filling raised grain starch 17% and apparent amylopectin from about 28% to 76% with one fragment, though the dsRNAs also hit related <i>ISA</i> genes and induced <i>PR1</i> and <i>PR5</i>. Optimized fermentation lifted dsRNA output to 91.07 μg/mL in a 5-L bioreactor."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant Biotechnology Journal",
+        "url": "https://doi.org/10.1111/pbi.70816",
+        "title": "Modular pathway engineering makes <i>Nicotiana benthamiana</i> a chassis for berberine and other benzylisoquinoline alkaloids",
+        "summary": "The team split the berberine pathway into two modules, engineered a truncated norcoclaurine synthase and picked the best enzymes, including a new NMCH from <i>Phellodendron amurense</i> and <i>Papaver somniferum</i> BBE. Multigene vectors reached 36.35 μg/g dry weight of (S)-norcoclaurine and 7.17 μg/g of berberine in <i>N. benthamiana</i> leaves. The same modules also produced magnoflorine, sinoacutine and guattegaumerine from scratch."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant Biotechnology Journal",
+        "url": "https://doi.org/10.1111/pbi.70814",
+        "title": "Tobacco BY-2 cells make a human enzyme replacement therapy that works in MPS I mice",
+        "summary": "Transgenic tobacco BY-2 suspension cells secreted human alpha-L-iduronidase at 0.86 mg/L, purified at 53% recovery and more than 95% purity. In <i>IDUA</i> knockout mice the plant-made enzyme raised IDUA activity in liver, spleen and brain and improved morphology and locomotion, with no inflammatory, allergic or liver-damage signals detected. The authors call it the first in vivo proof of efficacy for plant-produced IDUA, pitching BY-2 as a cheaper alternative to CHO-made laronidase."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Bioresource Technology",
+        "url": "https://doi.org/10.1016/j.biortech.2026.136531",
+        "title": "Cell-free \"nano-ABC\" capsules deliver <i>Burkholderia</i> antimicrobials without releasing the risky live bacterium",
+        "summary": "From <i>Burkholderia cepacia</i> complex strain R7-5 the team isolated the siderophore cepabactin, active against <i>Dickeya zeae</i>, and pyrrolnitrin, with an EC50 of 0.01 μg/mL against <i>Fusarium oxysporum</i> f. sp. <i>cubense</i>. Loaded into mesoporous silica nanoparticles, the compounds released 78% to 81% over 168 h and suppressed banana soft rot and Fusarium wilt in plantlets over 7 days. Safety testing so far is preliminary and acute only."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Pest Management Science",
+        "url": "https://doi.org/10.1002/ps.71603",
+        "title": "CTP synthase flagged as a dsRNA biopesticide target in brown planthopper",
+        "summary": "Knocking down CTP synthase (<i>NlCTPS</i>) by RNAi in 4th and 5th instar <i>Nilaparvata lugens</i> nymphs increased moulting failure, cut adult emergence, shrank wings and genitalia, and stopped females laying eggs. Males had damaged testes, lower sperm motility and reduced fertility, alongside lower vitellogenin levels. The work used injected dsRNA, so delivery by feeding or spray remains to be shown."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Journal of Applied Microbiology",
+        "url": "https://doi.org/10.1093/jambio/lxag313",
+        "title": "Native <i>Bacillus velezensis</i> strain PN2-45 protects black pepper from Fusarium wilt in greenhouse trials",
+        "summary": "Genome mining of the Brazilian rhizobacterium (97.15% similar to FZB42) found clusters for bacillaene, plipastatin, surfactin and bacillibactin, and LC-MS/MS annotated seven major compounds, mostly surfactins. The crude extract at 10 mg/mL inhibited <i>Fusarium oxysporum</i> by 39.93% and <i>F. solani</i> f. sp. <i>piperis</i> by 56.32%. Pre-inoculation suppressed yellow wilt in <i>Piper nigrum</i> seedlings and raised root phenolics to 14.79 mg GAE/g at 21 days, pointing to induced host immunity."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Journal of Agricultural and Food Chemistry",
+        "url": "https://doi.org/10.1021/acs.jafc.6c11935",
+        "title": "Biomimetic nanosilica carrier makes a protein acaricide stick, survive rain and outlast free protein against spider mites",
+        "summary": "Researchers at China's National Biopesticide Engineering Technology Research Center built near-monodisperse silica nanoparticles around a multicomponent fusion protein and coated them with modified carboxymethyl chitosan for pH and ROS triggered release. Under combined acid and ROS conditions protein release rose 60.2%, foliar residue after simulated rain was about 9.5 times that of free protein, and acaricidal potency after 28 days was 11.03 times higher against <i>Tetranychus urticae</i>. Field efficacy was not reported."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Molecular Plant",
+        "url": "https://doi.org/10.1016/j.molp.2026.12.013",
+        "title": "Fusing a Cas9-style HNH domain to Type V Cas12 nucleases boosts their editing efficiency",
+        "summary": "This Molecular Plant letter reports that fusing an HNH nuclease domain to the N-terminus of Type V Cas12 enzymes, which normally cut with a RuvC domain alone, raises genome editing efficiency in plants. Compact Cas12 nucleases are attractive for delivery, but low activity has limited their use in crops. No abstract was available in PubMed, so efficiency figures and test species could not be verified."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Plant Physiology",
+        "url": "https://doi.org/10.1093/plphys/kiag944",
+        "title": "A synthetic REF-like peptide lifts regeneration for multiplex CRISPR editing in perennial ryegrass",
+        "summary": "The authors report that a synthetic peptide modeled on the wound-signal peptide REF1 improves regeneration of <i>Lolium perenne</i>, a forage grass that is notoriously hard to regenerate, enabling CRISPR/Cas9 multiplex gene editing. Regeneration has been a main bottleneck for editing many grasses. The abstract was not yet available in PubMed, so efficiency gains could not be checked."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Insect Biochemistry and Molecular Biology",
+        "url": "https://doi.org/10.1016/j.ibmb.2026.104715",
+        "title": "DIPA-Co-CRISPR uses an eye-colour co-edit to find insect mutants without embryo injection",
+        "summary": "Combining adult-injection DIPA-CRISPR with simultaneous editing of the eye-colour gene <i>cardinal</i> in the red flour beetle <i>Tribolium castaneum</i>, about 80% to 100% of G0 beetles with mutant eyes also carried edits in the target genes <i>CYP15A1</i> or <i>myoglianin</i>, against about 5% to 10% of wild-type-eyed beetles. Both edits passed through the germline. The approach could cut genotyping work in pest species where embryo injection is impractical."
+      },
+      {
+        "date": "2026-12-21",
+        "source": "Genome Biology",
+        "url": "https://doi.org/10.1186/s13059-026-04392-5",
+        "title": "Review: cell cultures and organoids are the bottleneck breaker for linking genes to traits in farmed animals",
+        "summary": "The review argues that genome annotation, multi-omics and AI can now nominate livestock variants at scale, but causal validation lags. It surveys reporter assays and CRISPR perturbations in cultured cells and organoids for host-pathogen interactions, genotype-by-environment responses, nutrition and microbiota, and adaptation. The authors set out priorities for joining in vivo, in vitro and in silico data in genotype-to-phenotype workflows."
+      },
+      {
+        "date": "2026-12-21",
+        "source": "Trends in Biotechnology",
+        "url": "https://doi.org/10.1016/j.tibtech.2026.12.005",
+        "title": "Commentary: pairing CO2 electrocatalysis with fungal fermentation for protein made without farmland",
+        "summary": "This commentary highlights work by Wei and colleagues that couples tandem electrocatalysis with fermentation of the edible fungus <i>Neurospora intermedia</i> to turn CO2 into protein-rich biomass. Its central point is that electrochemical efficiency alone does not guarantee biological productivity, so catalyst design should be guided by microbial physiology. The approach targets food production independent of agricultural carbon feedstocks."
+      },
+      {
+        "date": "2026-12-19",
+        "source": "PeerJ",
+        "url": "https://doi.org/10.7717/peerj.22082",
+        "title": "Aloesin hydrogel film shows promise as a natural rice blast treatment in leaf assays",
+        "summary": "A 2% aloesin film built on carboxymethyl cellulose and sodium alginate with glycerol completely suppressed <i>Magnaporthe oryzae</i> lesions at 200x dilution and gave 66.67% control at 400x dilution in detached leaf tests. Diluted films did not reduce SPAD chlorophyll or net photosynthesis in rice seedlings. The authors note that greenhouse and field validation are still needed."
+      },
+      {
+        "date": "2026-12-18",
+        "source": "Fertilizer Daily",
+        "url": "https://www.fertilizerdaily.com/20261218-uk-precision-breeding-gene-edited-crops-england/",
+        "title": "Six gene-edited crops have cleared England's precision breeding marketing rules, USDA report says",
+        "summary": "A USDA Foreign Agricultural Service report dated 14 December counts six gene-edited crops that have met marketing requirements under England's Precision Breeding regulations, plus 10 research-release notices. The regime faces legal uncertainty after a June High Court ruling that the regulations were introduced unlawfully, and the UK Food Standards Agency says an exception in the UK-EU sanitary and phytosanitary agreement keeps the framework in place until July 2028. The notices record traits and regulatory status, not commercial sales."
+      },
+      {
+        "date": "2026-12-18",
+        "source": "Plant Physiology and Biochemistry",
+        "url": "https://doi.org/10.1016/j.plaphy.2026.112079",
+        "title": "Seaweed biostimulant plus boron lifts rapeseed oil yield up to 14.6%, but results depend on variety and site",
+        "summary": "Foliar <i>Ascophyllum nodosum</i> extract and boron were tested on two rapeseed varieties at two Iranian sites. At one site the 4 g/L extract plus 4 mL/L boron gave Niloofar 2,392 kg/ha of oil, 14.6% above control, and raised seed oil from 39.19% to 43.20%, while Neptune did best with boron alone (12.6% gain). At the second site the combination added only 2.3% to 3.7%, so the authors advise tailoring treatments by variety and location."
+      }
+    ],
+    "ag": [
+      {
+        "date": "2026-12-24",
+        "source": "DTN/Progressive Farmer",
+        "url": "https://dtnpf.com/agriculture/web/ag/crops/article/2026/12/24/trump-orders-faster-epa-reviews-four",
+        "title": "Trump orders EPA to speed up registration reviews of glyphosate, atrazine, paraquat and chlorpyrifos",
+        "summary": "A presidential memorandum issued alongside the farm bill signing directs EPA to accelerate FIFRA registration reviews of four widely used pesticides, with reports citing a 20 January 2029 completion goal, ahead of the 2031 backstop in the farm bill. EPA must consult HHS Secretary Robert F. Kennedy Jr. on human health evidence; the memo sets no new limits on the chemicals and also covers USDA equipment financing and soil health."
+      },
+      {
+        "date": "2026-12-24",
+        "source": "UkrAgroConsult",
+        "url": "https://ukragroconsult.com/en/news/romania-accounts-for-more-than-a-third-of-eu-wheat-exports-in-my-2026-27/",
+        "title": "Romania ships more than a third of EU wheat exports as Black Sea flows shift",
+        "summary": "From the start of the 2026/27 marketing year to 20 December, Romania exported 4.94 million tonnes of wheat, 37.2% of the EU's recorded total. EU soft wheat exports are running well ahead of last year as Russian and Ukrainian shipments are disrupted by attacks on Black Sea ports and vessels."
+      },
+      {
+        "date": "2026-12-24",
+        "source": "ChiniMandi",
+        "url": "https://www.chinimandi.com/eia-weekly-data-us-fuel-ethanol-production-slips-1-2-exports-drop-22-4-in-week-ended-december-18/",
+        "title": "US ethanol output eases 1.2% from its record but stays 8.7% above last year",
+        "summary": "EIA data for the week ended 18 December put US fuel ethanol production at 1.19 million barrels per day, down 15,000 b/d from the previous week's record 1.205 million but 95,000 b/d (8.7%) above a year earlier. Stocks rose 500,000 barrels to 24.6 million while exports fell 22.4%, as the industry absorbs news that year-round E15 is now law."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+        "title": "US and China extend their trade truce six months to 10 July 2027, keeping soybean commitments in place",
+        "summary": "Treasury Secretary Bessent and USTR Greer said the Busan truce, due to expire 10 January, now runs through 10 July 2027, and China's Commerce Ministry later confirmed it. Existing Chinese commitments, including at least 25 million tonnes of US soybeans a year, stay unchanged and no new farm purchases were announced. The pending congressional bill tightening AI chip exports to China, which sank soybeans 27.75 cents on 22 December, remains a risk to the deal."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "SquawkNews (MarketsFarm)",
+        "url": "https://squawknews.com/news/1149341-ice-closing-review-canola-turns-positive",
+        "title": "ICE canola turns higher, with March up C$7.20 to C$789.10/t despite tumbling crude",
+        "summary": "ICE canola futures rose on 23 December, with January settling at C$777.50/t (up C$6.40) and March at C$789.10/t (up C$7.20), even as crude oil fell about 3% on easing Middle East fears. It was the last full trading day until 28 December, with an abbreviated session on 24 December and the market closed 25 to 28 December."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "SaskToday",
+        "url": "https://www.sasktoday.ca/agriculture/closing-grain-prices-wednesday-december-23-13166833",
+        "title": "Moose Jaw cash canola climbs C$4.40 to C$710.73/t",
+        "summary": "Bunge's Moose Jaw terminal closed canola at C$710.73/t on 23 December, up C$4.40, recovering part of the prior day's C$7.10 drop. Other Moose Jaw bids: 1 CWRS wheat C$296.95 (down 33 cents), amber durum C$297.66, feed wheat C$227.21, feed barley C$217.54, red lentils C$506.50, large yellow peas C$383.14, kabuli chickpeas C$617.29, flax C$610.54 and oats C$241.81."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Glacier FarmMedia (AgCanada)",
+        "url": "https://www.agcanada.com/daily/ice-canola-weekly-canola-pulled-in-both-directions",
+        "title": "ICE canola swings within its C$750 to C$800 range through Christmas week",
+        "summary": "March canola rose from C$759.30/t on 16 December to C$794.80 on 21 December before settling at C$789.10 on 23 December, keeping prices inside the C$750 to C$800 band that has held since early November. An RBC analyst said choppy energy prices and the Canadian dollar may keep futures rangebound."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Brownfield Ag News",
+        "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-23-2026/",
+        "title": "Soybeans claw back 17 cents on Brazil crop stress after Tuesday's China-driven selloff",
+        "summary": "January soybeans closed near $12.84, up about 17 cents, recovering more than half of the 22 December loss on demand and dry weather stress in Brazil, while corn rose 4.25 cents to $4.47 and Chicago wheat 5.75 cents to $5.53. Lean hogs gained $2.17 ahead of the quarterly Hogs and Pigs report."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Total Farm Marketing",
+        "url": "https://www.totalfarmmarketing.com/tfm-daily-market-summary-12-23-2026/",
+        "title": "US soybean export sales sink to a marketing-year low while corn sales top 2 million tonnes",
+        "summary": "USDA export sales for the week ended 17 December showed soybean bookings at a marketing-year low of 421,600 tonnes, down 59% from the prior week and 69% from the four-week average. Corn sales reached 2.083 million tonnes, led by Mexico, but corn commitments of 1.483 billion bushels trail last year by 27%; wheat sales of 17 million bushels leave commitments 23% behind a year ago."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "National Hog Farmer",
+        "url": "https://www.nationalhogfarmer.com/market-news/bearish-usda-hogs-report-shows-bigger-herd-record-litter-rate",
+        "title": "Bearish USDA report counts 75.8 million US hogs and a record 12.01 pigs per litter",
+        "summary": "USDA's 1 December Hogs and Pigs report put the US inventory at 75.797 million head, up 0.6% from a year earlier and 0.4% from September, with breeding stock up 0.3% to 5.923 million. Pigs per litter hit a record 12.01 for September to November, and analysts said every category came in above trade estimates."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Arizona Department of Agriculture",
+        "url": "https://agriculture.az.gov/news/usda-selects-douglas-new-world-screwworm-sterile-fly-dispersal-facility",
+        "title": "USDA picks Douglas, Arizona, for a sterile fly dispersal hub as screwworm cases pass 320",
+        "summary": "USDA will build a modular sterile insect dispersal facility at Bisbee-Douglas International Airport, targeting spring 2027 and an initial capacity of more than 50 million sterile flies a week to cover Arizona, West Texas, New Mexico, California and northern Mexico. APHIS counted 324 New World screwworm animal cases and 11 fly-trap detections as of 22 December, with all 91 active cattle cases in Texas."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "DTN/Progressive Farmer",
+        "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/23/fertilizer-prices-continue-mostly",
+        "title": "US retail fertilizer prices stay mixed, with urea 12% and anhydrous 17% above last year",
+        "summary": "DTN's survey for the second week of December found no nutrient moving 5% or more from a month earlier. Urea averaged $636/ton (up 12% year on year), anhydrous $1,010/ton (up 17%), DAP $942, 10-34-0 $705 and potash an unchanged $508/ton."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "DTN/Progressive Farmer",
+        "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/23/doj-urges-court-reject-bayers-case",
+        "title": "Justice Department tells court Bayer's patents do not shield its corn seed licensing from antitrust scrutiny",
+        "summary": "In a statement of interest in Latham Hi-Tech Seeds' Missouri antitrust case, DOJ argued patent rights do not protect licensing conditions and loyalty programs such as Bayer's Premier Performance Program, while saying it is not itself accusing Bayer of violations. DOJ cited a 2023 USDA estimate that Bayer and Corteva hold 72% of the US corn seed market; Latham alleges Bayer kept collecting NK603 royalties after the patent expired."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "UkrAgroConsult",
+        "url": "https://ukragroconsult.com/en/news/wheat-quality-issues-contribute-to-argentinas-export-shift-toward-asian-markets/",
+        "title": "Argentina's wheat exports jump 25% and swing toward Asia",
+        "summary": "Argentina exported 14.33 million tonnes of wheat in January to November 2026, up 25.2% year on year, according to BRS Dry Bulk. Shipments to Brazil fell, partly on quality problems with the 2025/26 crop, while combined sales to Vietnam, Indonesia, Bangladesh, Thailand, Malaysia and China rose 2.6-fold."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "UkrAgroConsult",
+        "url": "https://ukragroconsult.com/en/news/argentina-and-australia-could-benefit-most-from-black-sea-grain-export-disruptions/",
+        "title": "Black Sea disruption could cut Russian and Ukrainian wheat exports by 15.6 million tonnes",
+        "summary": "S&P Global Energy CERA Analytics forecasts combined 2026/27 wheat exports from Russia and Ukraine will fall by 15.6 million tonnes as attacks on ports and shipping persist. Argentina and Australia are seen as the main beneficiaries, a backdrop that also supports demand for Canadian wheat."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "RealAgriculture",
+        "url": "https://www.realagriculture.com/2026/12/longer-days-scarecrows-sulphur-in-manure-and-search-scout-wheat-petes-word-dec-23-2026",
+        "title": "RealAgriculture launches Scout, an AI agronomy search tool built on a decade of Wheat Pete archives",
+        "summary": "In the final Wheat Pete's Word of 2026, agronomist Peter Johnson introduced Scout, an AI tool that searches episodes back to 2015 plus The Agronomists archive. The episode also tackles sulphur availability in manure, soil-test magnesium, corn rootworm rotations and corn smut."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Glacier FarmMedia (AgCanada)",
+        "url": "https://www.agcanada.com/daily/prairie-wheat-weekly-spring-wheat-bids-firm-ahead-of-holidays",
+        "title": "Prairie spring wheat bids firm ahead of the holidays while durum eases",
+        "summary": "Canada Prairie Spring Red wheat bids rose C$2.10 to C$3.30/t in the week ended 21 December, ranging C$244.40 to C$266.60/t on solid export demand, while durum averages fell C$1.80 to C$3.30/t. Canadian wheat exports through 19 weeks of the crop year are about 1 million tonnes ahead of last year."
+      }
+    ],
+    "methods": [
+      {
+        "date": "2026-12-23",
+        "source": "Plant Physiology",
+        "url": "https://doi.org/10.1093/plphys/kiag954",
+        "title": "Adding the RNA-binding protein La and blocking <i>RDR6</i> makes prime editing work in <i>Arabidopsis</i>",
+        "summary": "Researchers built a series of PE-At prime editors that carry the small RNA-binding protein La while suppressing <i>RDR6</i>, raising stable-line editing 2 to 58 fold across seven targets and giving a protoplast assay for quick efficiency checks. A SpCas9-NG version edited NGC and NGT PAM sites, and GRAND and template-jumping strategies delivered a 34 bp insertion and a 51 bp replacement. Shown in <i>Arabidopsis</i> only; one co-author is from a gene-editing company."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant & Cell Physiology",
+        "url": "https://doi.org/10.1093/pcp/pcag165",
+        "title": "Tobacco BY-2 lysate becomes the first plant cell-free system for watching proteasomal protein degradation",
+        "summary": "The team showed that tobacco BY-2 lysate (BYL), already used for cell-free translation, keeps working proteasome and ubiquitination activity, so proteins can be made and degraded in the same tube. They reconstituted effector-triggered degradation of a plant transcription factor and added a luciferase reporter that quantifies target turnover, letting effector mutants be compared quickly. The authors say no equivalent in vitro system existed for plants."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Journal of Experimental Botany",
+        "url": "https://doi.org/10.1093/jxb/erag652",
+        "title": "The 'rhizochron' gives cereal root emergence a thermal-time clock to match the shoot's phyllochron",
+        "summary": "Tracking nodal roots in wheat, barley and rye in greenhouse and field, IPK researchers define the rhizochron as the thermal time between root emergence on successive stem nodes. It averaged 146.1 degree-days, close to the phyllochron of 126.6, with roots appearing about 135.6 degree-days after the leaf on the same node and individual root axes every 45.3 degree-days. The metric offers a node-based way to predict below-ground development in phenotyping and crop models."
+      },
+      {
+        "date": "2026-12-21",
+        "source": "Spectrochimica Acta Part A",
+        "url": "https://doi.org/10.1016/j.saa.2026.129368",
+        "title": "Turn-on fluorescent probe images cysteine in <i>Arabidopsis</i> roots and works in food and urine samples",
+        "summary": "NIDA, an indanedione-naphthalene probe gated by an acrylate trigger, switches on yellow-green fluorescence when cysteine cleaves it, with low background, fast response and high selectivity. It visualised exogenous cysteine in living cells and <i>Arabidopsis thaliana</i> roots and tolerated complex matrices such as soybean, cheese and flour products. A smartphone RGB readout turned it into a portable point-of-care test; plant use was shown for added, not endogenous, cysteine."
+      },
+      {
+        "date": "2026-12-21",
+        "source": "PLOS ONE",
+        "url": "https://doi.org/10.1371/journal.pone.0363746",
+        "title": "Decellularised broccoli stalks give an easy 3D scaffold for cell culture and high-resolution imaging",
+        "summary": "A protocol turns broccoli stalks into decellularised scaffolds with an isotropic porous structure (median pore 69 micrometres) and stiffness similar to mid-range human soft tissue. Fibroblasts colonised the scaffold over several days and laid down fibronectin matrix, and the scaffolds fit well-plate assays, standard immunostaining and high-resolution microscopy. The method needs no specialised equipment and is aimed at short-term (days) in vitro studies."
+      },
+      {
+        "date": "2026-12-21",
+        "source": "Plant Physiology and Biochemistry",
+        "url": "https://doi.org/10.1016/j.plaphy.2026.112096",
+        "title": "Review: AI for plant microbiome engineering under stress is promising but rarely validated, and a staged framework is proposed",
+        "summary": "The review sorts studies into four tiers, from conventional SynCom work without AI to experimentally validated AI-guided community design and still-untested approaches, and flags pitfalls such as compositional data, batch effects, data leakage and poor transfer between environments. It proposes AIMEF, a design-build-test-learn cycle linking computational prioritisation to SynCom reconstruction and staged field validation. The authors stress AIMEF is a conceptual framework, not a validated predictive algorithm."
+      },
+      {
+        "date": "2026-12-21",
+        "source": "Methods in Molecular Biology",
+        "url": "https://doi.org/10.1007/978-1-0716-5739-3_12",
+        "title": "Phos-tag gels combined with nuclear and cytoplasmic fractionation track where phosphorylated proteins sit in <i>Arabidopsis</i>",
+        "summary": "The protocol pairs nucleocytoplasmic fractionation with Phos-tag SDS-PAGE so the phosphorylation state of a protein can be read separately in each compartment of <i>Arabidopsis thaliana</i>. It is illustrated with the flowering regulator FBH4, whose phosphorylation controls its nuclear localisation in response to nitrogen availability. The approach needs only standard immunoblotting equipment."
+      },
+      {
+        "date": "2026-12-21",
+        "source": "Methods in Molecular Biology",
+        "url": "https://doi.org/10.1007/978-1-0716-5739-3_10",
+        "title": "Targeted SRM mass spectrometry quantifies three low-abundance PEP carboxylase proteoforms in grapevine cells",
+        "summary": "This protocol couples SDS-PAGE fractionation with selected reaction monitoring to measure PEPC1, PEPC2 and unphosphorylated PEPC in <i>Vitis vinifera</i> cv. Gamay cell cultures. It is demonstrated on elicited cells making the phytoalexin trans-resveratrol, where PEPC phosphorylation may steer carbon between primary and secondary metabolism. The workflow gives step-by-step assay development for other low-abundance proteoforms."
+      },
+      {
+        "date": "2026-12-21",
+        "source": "Methods in Molecular Biology",
+        "url": "https://doi.org/10.1007/978-1-0716-5739-3_1",
+        "title": "One protocol prepares soluble and secreted sorghum proteins from cell cultures, leaves and roots for iTRAQ proteomics",
+        "summary": "The chapter covers extraction, solubilisation, in-solution trypsin digestion, iTRAQ labelling, peptide clean-up and LC-MS/MS for total soluble and secreted proteins from <i>Sorghum bicolor</i> cell suspension cultures. It also handles total soluble protein from leaves and roots, letting simple in vitro and whole-plant systems be compared with the same quantitative pipeline."
+      },
+      {
+        "date": "2026-12-18",
+        "source": "Methods in Molecular Biology",
+        "url": "https://doi.org/10.1007/978-1-0716-5803-1_10",
+        "title": "Two-step screen measures ACC deaminase activity to pick growth-promoting bacteria for bioinoculants",
+        "summary": "Candidate strains are first pre-screened by PCR for ACC deaminase genes, then grown with ACC as the sole nitrogen source and assayed colorimetrically for alpha-ketobutyrate. Activity is reported as micromoles of alpha-ketobutyrate per hour per milligram of protein, giving a standard way to rank bacteria that can relieve ethylene stress in plants."
+      },
+      {
+        "date": "2026-12-18",
+        "source": "Methods in Molecular Biology",
+        "url": "https://doi.org/10.1007/978-1-0716-5803-1_13",
+        "title": "Four hydroponic set-ups, from tubes to full pots, for studying <i>Frankia</i> symbiosis in actinorhizal plants",
+        "summary": "The chapter details assay tubes and flat bags for short experiments and Falcon tubes and full-sized pots for long ones, all designed for actinorhizal plants nodulated by nitrogen-fixing <i>Frankia</i>. Hydroponics allow non-destructive observation of root architecture and precise control of the root-zone chemistry."
+      },
+      {
+        "date": "2026-12-18",
+        "source": "Methods in Molecular Biology",
+        "url": "https://doi.org/10.1007/978-1-0716-5803-1_2",
+        "title": "Assay toolkit tests what the rhizobial type VI secretion system does during legume nodulation",
+        "summary": "The methods include nodulation phenotyping, competition assays for nodule occupancy, immunodetection of the T6SS component Hcp in bacteroids, and a dual-fluorescence plasmid that shows T6SS promoter activity inside nodules. They are described for <i>Sinorhizobium fredii</i> USDA257 but can be adapted to other rhizobium-legume pairs, where T6SS effects range from negative to positive."
+      },
+      {
+        "date": "2026-12-18",
+        "source": "Methods in Molecular Biology",
+        "url": "https://doi.org/10.1007/978-1-0716-5803-1_18",
+        "title": "Hybrid RNA polymerase lets researchers validate rhizobial transcription factor targets in vitro",
+        "summary": "Purifying the native RNA polymerase of <i>Bradyrhizobium diazoefficiens</i> is slow, and <i>E. coli</i> polymerase does not work with its regulators. Recombinant SigA recruits the <i>E. coli</i> core enzyme to form a hybrid that activates the <i>fixNOQP</i> promoter together with the FixK2 regulator, and adding commercial core RNAP improves efficiency. The tool should extend to other rhizobial regulators that depend on SigA."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Methods in Molecular Biology",
+        "url": "https://doi.org/10.1007/978-1-0716-5763-8_4",
+        "title": "ALE-seq protocol and companion analysis guide flag which LTR retrotransposons are actively mobile",
+        "summary": "ALE-seq amplifies extrachromosomal linear DNA, the final pre-integration intermediate of LTR retrotransposons, using adapter ligation, in vitro transcription and reverse transcription primed at the conserved primer binding site, then reads the 5' LTR sequences. A companion chapter (https://doi.org/10.1007/978-1-0716-5763-8_5) gives the bioinformatics steps to annotate novel and active elements, enabling high-throughput discovery of mobile transposons in plant tissues."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Methods in Molecular Biology",
+        "url": "https://doi.org/10.1007/978-1-0716-5763-8_11",
+        "title": "Step-by-step heat treatment switches on the <i>ONSEN</i> retrotransposon for transgene-free breeding work",
+        "summary": "The Ty1/copia-type retrotransposon <i>ONSEN</i> is specifically induced by heat stress in Brassicaceae. This chapter gives a reproducible heat-treatment protocol to activate it in <i>Arabidopsis thaliana</i>, which the author presents as a route to new genetic variation for breeding without genetic modification."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Methods in Molecular Biology",
+        "url": "https://doi.org/10.1007/978-1-0716-5763-8_10",
+        "title": "Droplet digital PCR counts transposon copy number changes quickly, shown on the <i>EVADE</i> retrotransposon",
+        "summary": "Genomic DNA is digested, split into tens of thousands of nanolitre droplets and read by TaqMan end-point fluorescence to give absolute copy numbers of a transposon. The protocol uses the <i>Arabidopsis</i> <i>EVADE</i> retrotransposon as the worked example and targets studies of somatic mosaicism and population-level transposon proliferation."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Methods in Molecular Biology",
+        "url": "https://doi.org/10.1007/978-1-0716-5763-8_6",
+        "title": "Transposon Display maps where a mobilised transposon has newly inserted, using <i>Onsen</i> as the example",
+        "summary": "Genomic DNA is digested, adapters are ligated to the fragment ends and the regions flanking the transposon of interest are PCR-amplified, revealing new insertion positions as extra bands. The chapter walks through the procedure with the heat-activated <i>Onsen</i> retrotransposon of <i>Arabidopsis</i>, offering a fast alternative to sequencing-based insertion mapping."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Methods in Molecular Biology",
+        "url": "https://doi.org/10.1007/978-1-0716-5763-8_17",
+        "title": "Protocol enriches cytoplasmic RNA granules from <i>Arabidopsis</i> seedlings for RNA-seq and proteomics",
+        "summary": "RNA granules such as stress granules sequester repressed mRNAs and, in plants, associate with siRNA bodies where <i>RDR6</i> makes transposon-derived small RNAs. The enrichment method was optimised in the <i>ddm1</i> mutant but works in wild type and other genotypes with robust granule formation, and the fractions feed RNA-seq, RT-qPCR or proteomics."
+      }
+    ],
+    "seed": [
+      {
+        "date": "2026-12-23",
+        "source": "Journal of Integrative Plant Biology",
+        "url": "https://doi.org/10.1111/jipb.70493",
+        "title": "Clock protein GIGANTEA times seed germination by boosting ABI5 with two auxin response factors",
+        "summary": "The circadian clock component <i>GI</i> cycles in germinating seeds and gates several ABA-responsive genes, and <i>gi</i> mutant seeds lose the normal day-night timing of germination. GI binds the ABA master regulator ABI5 and, together with ARF10 and ARF16, stabilises ABI5 and raises its activity, so the ABA hypersensitivity of GI-overexpressing lines depends mostly on <i>ABI5</i>. Shown in <i>Arabidopsis</i> only."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Journal of Agricultural and Food Chemistry",
+        "url": "https://doi.org/10.1021/acs.jafc.6c11841",
+        "title": "Light-activated rice seed coating disinfects before sowing and releases clothianidin for weeks after",
+        "summary": "A sodium alginate coating carrying clothianidin inside an iron-tannic acid gated MIL-101(Fe) framework stretched insecticide release from 6 h to 144 h and kept 74.4% of the active after 64 h of UV-C. Under 808 nm near-infrared light the coating reached 82 °C, killing at least 99% of test bacteria and inhibiting <i>Fusarium moniliforme</i> by 98.2% without harming germination. In pots it gave 74.8% planthopper mortality at 28 days; field performance is untested."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant Disease",
+        "url": "https://doi.org/10.1094/PDIS-07-26-1305-RE",
+        "title": "Wheat carrying the <i>Bdv2</i> resistance gene matched insecticide seed treatment against barley yellow dwarf",
+        "summary": "Across six North Carolina environments from 2021 to 2025, insecticide seed treatment or foliar sprays cut barley yellow dwarf and raised yield in the susceptible variety SS 8641, but did little in two soft red winter wheat lines carrying <i>Bdv2</i> from intermediate wheatgrass. Without insecticide the <i>Bdv2</i> lines out-yielded SS 8641 by about 12 bushels per acre. Aphids were scarce in every trial, so the comparison was made under low vector pressure."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Environmental Science & Technology",
+        "url": "https://doi.org/10.1021/acs.est.6c15446",
+        "title": "Particle size in imidacloprid seed treatment trades aphid control against earthworm harm",
+        "summary": "Wheat seed treated with imidacloprid flowable concentrate milled to five particle sizes showed that a 200 nm formulation gave 1.3 times the aphid control of a 7 µm one over 14 days but was 2.78 times more toxic to earthworms. Nanoscale particles raised pesticide levels in soil pore water, boosting root uptake and phytotoxicity risk and prolonging bioavailable residues in topsoil. The authors propose 400 nm to 3 µm as the best size window for seed-coating formulations."
+      },
+      {
+        "date": "2026-12-19",
+        "source": "Telangana Today",
+        "url": "https://telanganatoday.com/icrisat-opens-two-centres-in-patancheru",
+        "title": "ICRISAT opens a centre to speed dryland hybrids from reproductive biology to seed production",
+        "summary": "ICRISAT's Director General Himanshu Pathak inaugurated the Centre of Excellence for Accelerated Genetic Gains at Patancheru, near Hyderabad, alongside a second centre for AI and digital innovation. The genetic gains centre, led by Raman Babu, will combine genomics, gene editing, reproductive biology, AI and seed production technologies to develop varieties and hybrids for dryland farmers and get seed to them on time. ICRISAT gave no specific crop targets or budgets."
+      },
+      {
+        "date": "2026-12-17",
+        "source": "Spectrochimica Acta Part A",
+        "url": "https://doi.org/10.1016/j.saa.2026.129321",
+        "title": "Two wavelengths of laser-induced fluorescence sort marker-labelled maize kernels for hybrid seed purity",
+        "summary": "Hybrid maize seed systems based on genic male sterility need fluorescence-labelled kernels separated from unlabelled ones, which fails when marker expression is weak. A line-laser fluorescence hyperspectral system tested on 173 labelled and 205 unlabelled kernels reached 100% accuracy at 532 nm excitation, and 98.5% using just two wavelengths (576 and 615 nm). The authors say this could support cheaper multispectral sorters, though the sample set was small and from one study."
+      }
+    ],
+    "diagnostics": [
+      {
+        "date": "2026-12-23",
+        "source": "Insect Science",
+        "url": "https://doi.org/10.1111/1744-7917.70387",
+        "title": "Climate change could turn the Canadian Prairies into an overwintering source of diamondback moth, migration models suggest",
+        "summary": "A deep learning habitat model coupled with wind-driven circuit theory projects that under SSP5-8.5, parts of the Canadian Prairies and Northern Europe could shift from seasonal migration sinks to overwintering sources for <i>Plutella xylostella</i>. Twenty years (2006 to 2025) of pheromone-trap data from Manitoba show catches starting in early May and peaking in June, matching the modelled spring migration window, with corridors converging on bottlenecks such as the Peace River Valley. Reanalysis of 532 published genomes found a latitudinal gradient in a diamide-resistance-associated <i>RyR</i> allele, and the authors call for cross-border migration surveillance to protect canola."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant Disease",
+        "url": "https://doi.org/10.1094/PDIS-08-26-1664-RE",
+        "title": "Field-ready RPA dipstick test tells apart the subgroup of <i>Rhizoctonia solani</i> AG-3 behind most tobacco target spot",
+        "summary": "Using multi-copy sequences mined from the AG-3 TB genome, researchers built real-time RPA and lateral flow dipstick RPA (RPA-LFD) assays that separate the TB subgroup from the PT and TM subgroups, other anastomosis groups and other tobacco pathogens. The RPA-LFD detected 0.002 ng/µL of DNA against 400 ng/µL for conventional PCR, up to 200,000 times more sensitive, and picked up infection 12 h after inoculation. In field samples it found the pathogen in lesions and nearby symptomless tissue with no false positives, and it needs no thermal cycler."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant Disease",
+        "url": "https://doi.org/10.1094/PDIS-05-26-0976-RE",
+        "title": "<i>Colletotrichum qilinense</i> is a new cause of postharvest chili pepper anthracnose in China, and a 20-minute LAMP test finds it",
+        "summary": "Of 19 <i>Colletotrichum</i> isolates from rotting postharvest peppers in Hebei, 9 were <i>C. qilinense</i>, 7 <i>C. truncatum</i> and 3 <i>C. scovillei</i>; six-locus phylogeny and inoculation confirmed <i>C. qilinense</i> as a new pepper pathogen. The isolate also infected peach, tomato and mango, tolerated 37 °C and pH 10, and only 4 of 18 Cayenne breeding lines resisted it. An <i>ACT</i>-based LAMP assay detected 10 fg/µL of genomic DNA in as little as 20 minutes, for diagnosis during latent infection."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant Disease",
+        "url": "https://doi.org/10.1094/PDIS-07-26-1511-RE",
+        "title": "Survey finds cereal cyst nematode in 36% of wheat soils across Shaanxi, with six newly infested localities",
+        "summary": "Surveys in 2024 and 2025 across 39 districts and counties tested 435 soil samples and found cereal cyst nematode in 158 (36.3%), at up to 116 cysts per 100 cm3 of soil; Fuping and Qianxian had 100% positive samples. <i>Heterodera avenae</i> dominated, with some <i>H. filipjevi</i> and mixed infections, and mitochondrial <i>COI</i> sequencing found 12 <i>H. avenae</i> haplotypes. Some local populations grouped with Australian <i>H. australis</i> references, forming a lineage distinct from those in neighbouring provinces."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant Disease",
+        "url": "https://doi.org/10.1094/PDIS-09-26-1891-RE",
+        "title": "First kasugamycin-resistant fire blight bacteria turn up in Washington pear orchards",
+        "summary": "Screening of <i>Erwinia amylovora</i> from Washington apple and pear orchards over 2022 to 2024 found no streptomycin or oxytetracycline resistance. Five isolates from two pear orchards grew on more than 150 µg/mL kasugamycin, with IC95 values of 426 to 702 µg/mL. All five carried point mutations or premature stop codons in the target gene <i>ksgA</i>, and complementation tests showed the mutant alleles cause the resistance: this matters because growers in the Pacific Northwest switched to kasugamycin after streptomycin resistance spread."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant Disease",
+        "url": "https://doi.org/10.1094/PDIS-08-26-1581-RE",
+        "title": "Sample the cambium, and all around the tree, to catch X-disease phytoplasma in cherry",
+        "summary": "Two seasons of sampling in Washington and Oregon sweet cherry orchards showed that '<i>Candidatus</i> Phytoplasma pruni' levels in the cambium tracked fruit symptom severity more consistently than leaf levels, which shifted through the year and were often much lower. Limb compass direction did not predict titre. Infection appears to spread out from the inoculation point until the tree is systemically infected, so the authors advise sampling around the whole tree, including young non-bearing trees and nursery mother trees."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Plant Disease",
+        "url": "https://doi.org/10.1094/PDIS-09-26-1763-RE",
+        "title": "Dollar spot fungus on New England golf courses is losing sensitivity to fluazinam, and the known mutation does not explain it",
+        "summary": "Researchers confirmed 133 <i>Clarireedia jacksonii</i> isolates (collected 2023 to 2025) by species-specific PCR and ITS sequencing, then tested them against fluazinam and iprodione. Relative mycelial growth at 0.01 µg/mL fluazinam ranged from 7.7% to 63.4%, sorting isolates into four sensitivity groups, and fluazinam and iprodione sensitivity were correlated (r = 0.43). Allele-specific PCR found the <i>OS-1</i> I366N substitution in only three isolates, while less sensitive isolates were generally more stress tolerant, a baseline the authors say supports sensitivity monitoring."
+      },
+      {
+        "date": "2026-12-23",
+        "source": "Phytopathology",
+        "url": "https://doi.org/10.1094/PHYTO-09-26-0301-R",
+        "title": "Seed-gall nematodes already in the US can carry the livestock-poisoning bacterium <i>Rathayibacter toxicus</i>, lab assay shows",
+        "summary": "USDA and university researchers optimised an agglutination assay to test which seed-gall nematodes bind which of 15 bacterial species, including four <i>R. toxicus</i> strains. Binding was strain specific: <i>Anguina funesta</i> bound <i>R. toxicus</i> FH232 and CS39, <i>A. tritici</i> bound <i>R. tritici</i> and <i>R. toxicus</i> FH79 and FH145, and <i>Afrina sporoboliae</i> bound <i>R. toxicus</i> FH232 and FH79. These are in vitro results only, but they suggest nematodes present in the US could help the toxin-producing quarantine bacterium establish or spread."
+      }
+    ]
+  }
+}
