@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-29",
+ "lead": {
+  "title": "Crystal structure of the guard-cell CO<sub>2</sub> sensor shows five bicarbonate ions locking the HT1 kinase off",
+  "url": "https://doi.org/10.1073/pnas.2633582124",
+  "summary": "A 2.2 Angstrom X-ray structure of the HT1-MPK4 complex, published in PNAS, resolves five bound bicarbonate ions: four form a hydrated network filling the ATP-binding pocket of the kinase HT1, and a fifth bridges the HT1-MPK4 interface through a tyrosine 'aromatic latch' (HT1-Y166 and MPK4-Y203). Added bicarbonate stabilized the complex mainly by slowing its dissociation, and bicarbonate depletion rapidly broke it apart, so MPK4 acts as a noncatalytic scaffold that holds HT1 inactive when CO<sub>2</sub> is high. The model also explains the classic dominant <i>HT1</i> R102K and A109V mutants and recessive <i>MPK4/12</i> mutants, giving the first atomic picture of how stomata sense CO<sub>2</sub>, a trait that matters for crop water use as atmospheric CO<sub>2</sub> rises.",
+  "pills": [
+   {
+    "text": "2.2 Å structure",
+    "kind": "accent"
+   },
+   {
+    "text": "5 bicarbonate ions bound",
+    "kind": "plain"
+   },
+   {
+    "text": "In vitro structural model",
+    "kind": "warn"
+   }
+  ],
+  "notes": [
+   {
+    "label": "Plant science",
+    "text": "The blue-light receptor PHOT1 stays heat-activated after stress, with phosphatidic acid sustaining it, and phosphorylates <i>HSFA2</i> to drive transcriptional heat stress memory (PNAS)."
+   },
+   {
+    "label": "Biotech",
+    "text": "Engineered <i>Auxenochlorella</i> algae produce human milk fat mimics with up to 70% of palmitate at the sn-2 position, a possible single-source fat for infant formula (PNAS)."
+   },
+   {
+    "label": "Prairies",
+    "text": "In the first session after Christmas, Chicago wheat fell 12 1/4 cents to US$5.38 and KC HRW 12 cents to US$5.79, both contract lows, while January soybeans lost about 22 cents; Reuters then reported Chinese state buyers booking up to 11 US soybean cargoes on 29 December."
+   }
+  ]
+ },
+ "sections": {
+  "plant": [
+   {
+    "date": "2026-12-28",
+    "source": "PNAS",
+    "url": "https://doi.org/10.1073/pnas.2616679124",
+    "title": "Blue-light receptor PHOT1 stays heat-activated after stress and phosphorylates HSFA2 to sustain plant heat stress memory",
+    "summary": "Under blue light, plants kept heat-enhanced PHOT1 activity even after returning to normal temperature, and the membrane lipid phosphatidic acid was required to sustain that activation. PHOT1/2 directly phosphorylated <i>HSFA2</i>, boosting its nuclear accumulation during recovery and driving transcriptional memory of heat stress memory genes. The work defines a PA-PHOT-HSFA2 module linking lipid and light signalling to tolerance of recurring heat waves."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "PNAS",
+    "url": "https://doi.org/10.1073/pnas.2632447124",
+    "title": "BIL7 moves from membrane to nucleus to act as a coactivator that lets BZR1 switch on, but not repress, brassinosteroid growth genes",
+    "summary": "Higher-order mutants lacking the <i>BIL7</i> gene family had short hypocotyls and severe dwarfism that the gain-of-function <i>bil1/bzr1-1D</i> allele only partly rescued. Transcriptome and ChIP analyses showed BIL7 co-binds with BIL1/BZR1 at promoters of BR-activated genes but not at repressed targets, and two 40-amino-acid BIL7 domains fused to the BZR1 DNA-binding domain enhanced transcription. The authors suggest BIL7-enhanced biomass as a breeding target."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "PNAS",
+    "url": "https://doi.org/10.1073/pnas.2620724123",
+    "title": "Cotton Fusarium wilt isolates within one forma specialis carry wildly divergent accessory chromosomes, with effector copy gains tracking aggressiveness",
+    "summary": "Chromosome-level genomes of two historical California and two recent Texas <i>Fusarium oxysporum</i> f. sp. <i>vasinfectum</i> isolates each had 11 core chromosomes but accessory chromosomes resembling different formae speciales, and phylogenomics indicates Fov races evolved independently. Sequencing 27 more field isolates, mostly the Fov4 lineage, revealed rapid structural and sequence evolution of accessory chromosomes, with higher pathogenicity in newly evolved isolates correlating with expanded effector gene copies."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "Plant, Cell & Environment",
+    "url": "https://doi.org/10.1111/pce.71145",
+    "title": "DELLA protein GAI teams up with PHR1 to repress MYBL2 and drive anthocyanin build-up under phosphate starvation",
+    "summary": "GA signalling negatively regulated low-phosphate-induced anthocyanin, and among the PHR1 family only <i>PHR1</i> had a major role. The DELLA repressor GAI bound PHR1 in the nucleus and enhanced PHR1 repression of the anthocyanin repressor <i>MYBL2</i> via a P1BS-like promoter motif; the GA-insensitive <i>GAId17</i> boosted anthocyanin while <i>gai-cr</i> knockouts reduced it, dependent on PHR1. Shown only in <i>Arabidopsis</i>."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "Plant, Cell & Environment",
+    "url": "https://doi.org/10.1111/pce.71144",
+    "title": "ATPase TTM3 binds clathrin light chain to keep PIN auxin carriers cycling at the plasma membrane",
+    "summary": "Knocking out <i>TTM3</i> reduced PIN auxin efflux carriers at the plasma membrane, cut the number of PIN-, FM4-64- and CLC1-associated TGN/early endosomes, and increased density and lifetime of endocytic foci, causing abnormal auxin distribution and developmental defects. TTM3 co-localized and interacted with CLC1, and only ATPase-active TTM3, not active-site mutants, rescued <i>ttm3</i> seedlings. Shown only in <i>Arabidopsis</i>."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "Plant, Cell & Environment",
+    "url": "https://doi.org/10.1111/pce.71123",
+    "title": "Rice R2R3-MYB OsMYB58/63 directly activates late flavone genes to control tricin and tricin-oligolignol levels in seedlings",
+    "summary": "<i>OsMYB58/63</i> bound AC-II, AC-III or SMRE2 motifs in the <i>OsCYP75B4</i> and <i>OsROMT9</i> promoters and indirectly raised <i>OsCHS1</i>, <i>OsCHI</i> and <i>OsCYP93G1</i> expression. Knockout lines had less tricin and tricin-oligolignols, while overexpressors accumulated more soluble flavones and also activated phenylpropanoid and monolignol pathways."
+   },
+   {
+    "date": "2026-12-27",
+    "source": "New Phytologist",
+    "url": "https://doi.org/10.1111/nph.71886",
+    "title": "Review maps how fungal pathogens decode host redox stress through S-nitrosylation, S-sulfhydration and lysine acylation marks",
+    "summary": "The review synthesizes work in rice blast, anthracnose and tomato wilt fungi showing that S-nitrosylation governs infection-structure development, hydrogen sulfide-driven S-sulfhydration of ATG18 and septins tunes autophagy, and lysine desuccinylation and decrotonylation reprogram metabolism and effector activity. It highlights writer and eraser enzymes such as GSNOR, CSE1, Sirt5, Hos2 and the effector crotonyltransferase Rtt109 as candidate broad-spectrum antifungal targets."
+   },
+   {
+    "date": "2026-12-29",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.775992v1",
+    "title": "CPK2 phosphorylates MIZ1 at Ser25 to inhibit the ER calcium pump ECA1 and shape the ABA asymmetry that steers roots toward water",
+    "summary": "Using a genetically encoded ABA sensor, hydrostimulation caused preferential ABA accumulation in cortical cells on the dry side of the root meristem and elongation zone; raising cytosolic Ca2+ (cyclopiazonic acid or <i>eca1</i> loss) amplified ABA asymmetry and bending, as did loss of <i>CPK2</i>. CPK2 phosphorylation of MIZ1 Ser25 strengthened MIZ1 binding to and inhibition of ECA1, and triple <i>miz1 cpk2 eca1</i> mutants behaved like <i>miz1</i>. Shown only in <i>Arabidopsis</i>. Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.774767v1",
+    "title": "Ribosome recycling factors EAD1 and EAD2 enable uORF translation reinitiation on EIN2 and set ethylene sensitivity",
+    "summary": "The <i>Arabidopsis</i> orthologues of metazoan MCTS1 and DENR, EAD1 and EAD2, form a ribosome-associated complex needed to translate specific uORF-containing mRNAs, including ethylene and auxin signalling genes; double loss causes severe defects including infertility. Ribo-seq showed ribosomes piling up before stop codons in <i>ead1</i>, and bypassing the <i>EIN2</i> uORF restored ethylene response in mutants and increased ethylene sensitivity in wild type. Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776178v1",
+    "title": "Most transposable element sequence in bread wheat mRNA comes from retained introns, not exonic insertions",
+    "summary": "Across 311 public RNA-seq libraries plus 18 new ones (1,075.3 million read pairs), 73% and 88% of TE-derived gene reads were intronic, falling in introns 21 and 53 times more often than ordinary reads. Chromatin-building genes were strongly depleted of TE sequence in transcripts (odds ratio 0.51, p = 1.6e-08, consistent across 14 cultivars) but not in their DNA (odds ratio 0.82, p = 0.08). Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776994v1",
+    "title": "Losing catalase CAT3 rescues GSNOR-deficient Arabidopsis, apparently because hydroxyl radicals mop up excess GSNO",
+    "summary": "A forward screen found two <i>CAT3</i> loss-of-function alleles that partly restored development and <i>Pseudomonas syringae</i> resistance in <i>atgsnor1-3</i> and lowered protein S-nitrosylation, with vascular catalase activity, not total dosage, determining suppression. GSNO broke down with ferrous iron plus H2O2 in vitro, and reducing catalase similarly improved survival of GSNOR-deficient <i>Drosophila</i> after <i>Beauveria bassiana</i> infection. Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777072v1",
+    "title": "Histone marks set by ATX1 and SDG8 run distinct antiviral programs, with SDG8 loss producing tolerance to turnip mosaic virus",
+    "summary": "In <i>Arabidopsis</i> infected with turnip mosaic virus, ATX1-linked H3K4me1 tracked stress, hormone and glucosinolate pathways, whereas SDG8-linked H3K36me3 tracked canonical immunity and RNA silencing. <i>sdg8</i> plants kept defense metabolites high despite transcriptional repression, giving reduced symptoms without lower viral load, and PAL inhibition showed phenylpropanoid metabolism buffers symptoms. Shown only in <i>Arabidopsis</i>. Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775006v1",
+    "title": "Tobacco SARD1 paralogs are essential for N'-mediated tomato mosaic virus resistance, while CBP60g instead governs growth penalties",
+    "summary": "In <i>Nicotiana tabacum</i> carrying <i>N'</i>, knocking down <i>NtSARD1</i> paralogs compromised ToMV resistance despite sustained salicylic acid accumulation, and overexpression enhanced resistance. Knockdown of <i>NtCBP60g</i> eased infection-associated growth suppression without affecting resistance, while both factors acted partly redundantly against bacteria, as in <i>Arabidopsis</i>. Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776333v1",
+    "title": "Profiling 46 grapevine LBD genes flags five downy mildew susceptibility candidates; silencing two cut Plasmopara sporulation",
+    "summary": "Comparing resistant 'Mgaloblishvili' with susceptible 'Pinot noir', five <i>VviLBD</i> genes showed contrasting responses to <i>Plasmopara viticola</i>; haplotype-resolved genomics with 'Merlot' found largely conserved family members with locus-specific cis-regulatory divergence, most pronounced for <i>VviLBDId4</i>. Transient dsRNA knockdown of <i>VviLBDId4</i> and <i>VviLBDIIa4</i> in 'Merlot' significantly reduced sporulation. Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776294v1",
+    "title": "Survey of 217 green plant species shows the RdDM silencing machinery was assembled stepwise, with RDM1, DMS3 and KTF1 found only in angiosperms",
+    "summary": "Phylogenetic analysis of ten RdDM protein groups found DRM methyltransferase and chromatin-factor homologs already in streptophyte algae, distinct NRPD1 and NRPE1 lineages in bryophytes and vascular plants, and CLSY, SHH and SUVH diversification associated with seed plants. Poaceae carry two <i>NRPE1</i> lineages differing in GW/WG motif abundance and sequence constraint. Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776335v1",
+    "title": "Red snow alga Sanguina nivaloides cysts express 5,003 core proteins for photoprotection and phosphorus economy, but no known ice-binding protein",
+    "summary": "A metagenome-assembled genome and consensus cyst metatranscriptome from four alpine blooms placed <i>Sanguina</i> in one of four snow-algal lineages whose earliest divergences fall in the Cryogenian under the chosen clock model. Cysts expressed photosystem II repair, four energy-dissipation routes, phosphorus-free membrane lipid synthesis, astaxanthin synthesis and fatty acid desaturases. Preprint, not peer reviewed."
+   }
+  ],
+  "biotech": [
+   {
+    "date": "2026-12-28",
+    "source": "PNAS",
+    "url": "https://doi.org/10.1073/pnas.2627047123",
+    "title": "Self-cleaving ribozymes split synthetic chloroplast operons into single-gene mRNAs and beat monocistronic cassettes on protein output",
+    "summary": "Endogenous chloroplast intergenic spacers used in synthetic operons impaired plant growth, likely by depleting transcript-specific RNA-binding proteins, so the authors tested self-cleaving ribozymes as RNA-only processing signals in transplastomic plants. The hepatitis delta virus ribozyme (HDVRz) processed polycistronic precursors into monocistronic units efficiently, and a reporter from the downstream cistron accumulated to levels above those from a standalone monocistronic cassette. The work gives a design rule for multigene metabolic pathway engineering in plastids."
+   },
+   {
+    "date": "2026-12-24",
+    "source": "PNAS",
+    "url": "https://doi.org/10.1073/pnas.2635030123",
+    "title": "Engineered <i>Auxenochlorella</i> makes human milk fat mimics with up to 70% of palmitate at the sn-2 position",
+    "summary": "Researchers engineered the oleaginous green alga <i>Auxenochlorella</i> for heterotrophic production of triacylglycerols matching both the fatty acid profile and regioisomeric structure of human milk fat. Plastid-targeted heterologous acyl-ACP thioesterases raised medium-chain and palmitic acid, ER-localized <i>Chlamydomonas</i> and human palmitate-specific LPAATs put up to 70% of palmitate at sn-2, and a coexpressed LPCAT raised linoleic acid. Lipidomics confirmed higher levels of key structured lipids such as OPO and OPL, pointing to a single-source alternative to plant-oil blends in infant formula."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "Journal of Agricultural and Food Chemistry",
+    "url": "https://doi.org/10.1021/acs.jafc.6c14647",
+    "title": "Two-strain bacterial consortium from a zinc hyperaccumulator lifts rice grain zinc 59% under zinc deficiency",
+    "summary": "A synthetic community of <i>Bacillus</i> sp. and <i>Agrobacterium</i> sp. isolated from the rhizosphere of the Zn hyperaccumulator <i>Sedum alfredii</i> outperformed single-strain inoculation on Zn-deficient rice. The SynCom raised grain Zn by 59% and grain nitrogen, soluble protein and total hydrolyzed amino acids by 24.8%, 16.8% and 16.6%, along with higher thousand-grain weight. Transcriptomics showed activation of Zn transport, N uptake, amino acid biosynthesis and auxin signalling genes; results are from controlled experiments rather than multi-site field trials."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "Journal of Agricultural and Food Chemistry",
+    "url": "https://doi.org/10.1021/acs.jafc.6c11511",
+    "title": "Mesoporous silica carrier pushes the microbial fungicide derivative L-Val-PCA down to rice stems and roots, reaching 80.8% curative control of sheath blight",
+    "summary": "Phenazine-1-carboxylic acid (PCA), a microbial fungicide for rice sheath blight, moves poorly downward after foliar spraying, and its phloem-mobile L-valine conjugate hydrolyzes too early. Loading L-Val-PCA into mesoporous silica nanoparticles delayed hydrolysis, gave 53.1 micromol/L in castor bean phloem exudate and peak rice accumulation of 0.508 micromol/kg in stems and 0.578 micromol/kg in roots, above both comparators. At 400 micromol/L the formulation gave the highest curative efficacy, 80.8%."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "Journal of Agricultural and Food Chemistry",
+    "url": "https://doi.org/10.1021/acs.jafc.6c13997",
+    "title": "Botanical insecticide matrine is taken up by wheat roots and moves upward 23-fold more than it moves down, guiding formulation design",
+    "summary": "LC-MS and fluorescence tracing showed that wheat roots and leaves both absorb the botanical pesticide matrine, but root uptake with acropetal transport dominated, with a leaf-to-root translocation factor of 23.49 by day 5. Over 70% of matrine stayed in soluble fractions; it entered mainly by passive diffusion and loaded into the vasculature via the symplast. The leaf cuticle held up to 40% of foliar-applied matrine and limited downward movement, which favours soil or root application formats."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "Plant, Cell and Environment",
+    "url": "https://doi.org/10.1111/pce.71162",
+    "title": "13-compound host-plant volatile blend paired with entomopathogenic nematodes cuts black cutworm seedling losses in field trials",
+    "summary": "GC-EAD screening of four host plants identified 14 electrophysiologically active compounds for <i>Agrotis ipsilon</i> larvae, and a synthetic 13-compound blend attracted more larvae than most single components in two-choice assays. In two field trials the blend combined with an entomopathogenic nematode reduced seedling mortality versus untreated controls, while the attractant alone had no effect; attraction itself was not measured in the field. Across 50 larval head transcriptomes, <i>AipsOBP2</i> was the only odorant-binding protein gene responding to tobacco leaf extract."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776949v1",
+    "title": "(-)-beta-Caryophyllene from potato and tomato foliage cuts eggplant shoot and fruit borer egg-laying by about 90%",
+    "summary": "Co-cultivating eggplant with congeneric <i>Solanum</i> species cut shoot infestation by <i>Leucinodes orbonalis</i> from 51.3% to 10.3% and ash weevil leaf damage from 50.3% to 26.8%, although whitefly infestation rose. Chemical profiling linked the effect to (-)-beta-caryophyllene, present in potato and tomato but not preferred hosts, and foliar complementation with the compound reduced oviposition by about 90% on eggplant, turkey berry and potato. The authors propose it as a semiochemical for integrated pest management. Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-27",
+    "source": "Pest Management Science",
+    "url": "https://doi.org/10.1002/ps.71620",
+    "title": "Plant sesquiterpene lactone parthenolide matches carbendazim against poplar canker fungus by shutting down acetyl-CoA carboxylase",
+    "summary": "Parthenolide inhibited nine plant pathogenic fungi, most strongly <i>Cytospora chrysosperma</i> (EC50 10.99 microg/mL), and at 12.5 microg/mL cut pycnidium formation by 52.2%. At 200 microg/mL its protective and curative efficacies (82.8% and 67.9%) did not differ from carbendazim at the same rate. Mechanistically it induced ROS, damaged membranes and lowered acetyl-CoA carboxylase activity from 66.4 to as little as 8.6 U/g, supporting its development as a biofungicide lead."
+   },
+   {
+    "date": "2026-12-24",
+    "source": "PeerJ",
+    "url": "https://doi.org/10.7717/peerj.22097",
+    "title": "Overexpressing <i>StDFR</i> raises tuber anthocyanins up to 28% in purple potato, while RNAi lowers them",
+    "summary": "Transgenic overexpression of the dihydroflavonol 4-reductase gene <i>StDFR</i> in conventional Kexin No. 13 and purple Heijingang potatoes increased leaf anthocyanins by 10.7% and 19.3% and tuber anthocyanins by 4.8% and 28.4%, with visibly darker tissues. RNAi suppression had the reverse effect, cutting leaf anthocyanins by 13.5% and 17.3% and tuber anthocyanins by 7.0% and 17.4%. The gene is a positive regulator and a target for pigment-enhanced potato."
+   }
+  ],
+  "ag": [
+   {
+    "date": "2026-12-29",
+    "source": "Reuters via U.S. News & World Report",
+    "url": "https://money.usnews.com/investing/news/articles/2026-12-29/exclusive-chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill",
+    "title": "Chinese state buyers book up to 11 US soybean cargoes, over 700,000 t, despite the chip export bill row",
+    "summary": "Traders told Reuters that Chinese state buyers bought up to 11 cargoes, more than 700,000 metric tons, of US soybeans overnight for January to April shipment, taking advantage of lower prices. Before these deals, traders estimated 2.5 to 3 million tons were left to buy toward China's 25-million-ton commitment for 2026/27. The purchases had not been officially confirmed, and Chicago soybeans had fallen about 1.8% on Monday on fears that the AI chip bill would dent Chinese demand."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "Brownfield Ag News",
+    "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-28-2026/",
+    "title": "Grains sold off after the holiday: Chicago wheat lost 12 1/4 cents to $5.38 and soybeans dropped more than 22 cents",
+    "summary": "In Monday's closes, Chicago wheat fell 12 1/4 cents to $5.38 per bushel, January soybeans lost about 22 1/4 cents to $12.56 3/4 and March corn fell 8 1/4 cents to $4.37 1/2. Soybean meal fell $9.10 to $334.10, while crude oil dropped $1.04 to $79.89. Market commentary blamed a risk-off mood over possible Chinese retaliation against the US chip export bill, a stronger dollar and better South American weather. Pro Farmer said March SRW and HRW wheat (HRW fell 12 cents to $5.79) both hit contract lows."
+   },
+   {
+    "date": "2026-12-29",
+    "source": "Associated Press via Greenwich Time",
+    "url": "https://www.greenwichtime.com/business/article/grains-higher-livestock-mixed-22601079.php",
+    "title": "Grain futures recover slightly early Tuesday after Monday's rout, with March wheat at $5.39",
+    "summary": "Grain futures opened higher on the Chicago Board of Trade on Tuesday, December 29. Corn rose half a cent to $4.38 a bushel, March wheat gained 1.5 cents to $5.39 and January soybeans added a cent to $12.58. These are early-session quotes, not settlements."
+   },
+   {
+    "date": "2026-12-27",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+    "title": "Trump will let the chip export control bill become law unsigned and says it killed a plan for China to double US farm purchases",
+    "summary": "Reversing his earlier pledge to sign it, President Trump said the Export Controls Modernization Act will become law without his signature. He argued it would hurt farmers, claiming that China had been about to double its purchases of US soybeans, wheat, corn and pork and that this was now 'DEAD', but he gave no evidence. The House passed the bill 331 to 0 after a unanimous Senate vote, and Beijing has warned it could take countermeasures."
+   },
+   {
+    "date": "2026-12-25",
+    "source": "Fortune",
+    "url": "https://fortune.com/2026/12/25/trump-farm-bill-loan-limits-farm-debt-beef-labels/",
+    "title": "New farm bill raises USDA farm loan caps, and microloans double to $100,000",
+    "summary": "Fortune looks at the farm-credit provisions of the five-year farm bill signed December 23. Trump said the law raises loan caps 'by up to 100%', but that applies only to microloans, which double from $50,000 to $100,000. Other limits rise less: direct farm ownership loans go to $850,000 from $600,000, and AgWeb reports most categories rise 40% to 80%, which matters as farm debt climbs."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "GX94 Radio",
+    "url": "https://www.gx94radio.com/2026/12/28/what-2026-was-like-through-the-eyes-of-saskatchewan-farmers/",
+    "title": "Saskatchewan's 2026 in review: APAS president rates a flood-delayed season three out of ten",
+    "summary": "A year-end feature recounts a hard 2026 for Saskatchewan growers. Spring flooding, washed-out roads, cold temperatures and frozen soils delayed seeding, which did not finish until about June 7. Disease pressure then forced fungicide applications. APAS president Bill Prybylski, who farms near Yorkton, rated his season a three on a scale of one to 10."
+   },
+   {
+    "date": "2026-12-24",
+    "source": "PeerJ",
+    "url": "https://doi.org/10.7717/peerj.22017",
+    "title": "Combined foliar boron and zinc raises potato yield by up to 29.5% in semi-arid calcareous soils, but the response depends on cultivar",
+    "summary": "Eight <i>Solanum tuberosum</i> cultivars got four weekly foliar sprays of boric acid plus zinc sulfate starting 90 days after planting. At the high dose (1.0 g/L boric acid plus 2.0 g/L ZnSO4), total yield rose 29.5% in Petek (3,100 to 4,014 kg/da), 28.2% in Kafkas and 21.4% in Yaprak, and marketable yield rose up to 30.5%. There were significant cultivar by dose interactions. The result comes from one site-year, and the separate effects of B and Zn could not be estimated."
+   },
+   {
+    "date": "2026-12-25",
+    "source": "Occupational and Environmental Medicine",
+    "url": "https://doi.org/10.1136/oemed-2026-111075",
+    "title": "Four in ten migrant farmworkers in Spain and Italy report heat-related illness, and drinking water and supervisor heat instructions cut the odds",
+    "summary": "In a participatory survey of 710 migrant agricultural workers at four sites in Spain and Italy, 40.1% reported heat-related illness (at least three symptoms); headache was the most common symptom (65.2%). Higher odds were linked to female sex (aOR 2.12), chronic disease or medication (3.40) and each additional hour of heat exposure (1.21). Consistent drinking-water provision (0.59) and supervisor heat instructions (0.61) were protective. Illness was highest in Almeria."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "PNAS",
+    "url": "https://doi.org/10.1073/pnas.2616687124",
+    "title": "Low-cost iron oxide-coated films predict both grain arsenic and methane emissions in rice paddies under different water regimes",
+    "summary": "Measuring how much iron and manganese oxide coating dissolves from films buried in flooded paddy soil gave a single index of soil reduction. Across water management regimes, this index tracked redox potential and porewater Fe(II). It also quantitatively predicted dissolved and grain arsenic and cumulative CH4 emissions, matching or beating conventional measurements. The authors present it as a field-deployable way to manage the trade-off between food safety and greenhouse gases in <i>Oryza sativa</i> systems. No numbers are given in the abstract."
+   }
+  ],
+  "methods": [
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777099v1",
+    "title": "Oregon Wolfe Barley parental genomes plus an Evo2-powered ranking tool move true causal genes from about 30th to 6th place in QTL intervals",
+    "summary": "Chromosome-scale assemblies of the OWB parents DOM and REC show 29.5 million SNPs, 98,881 transposon indels, 43 inversions and 1,819 parent-specific genes, and maps of 175 doubled-haploid lines tie mostly structural variants to 12 classical loci in <i>Hordeum vulgare</i>. The new LEAD method combines LOD scores with Evo2 ancestral/derived allele predictions (AUC 0.88 to 0.89), improving the median causal-gene rank at the 12 known loci from 30 to 6 and expected recovery across 64 trait intervals from 24% to 50%; a Kazusa OWB genome portal links phenotypes to candidate variants. Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "Genomics, Proteomics & Bioinformatics",
+    "url": "https://doi.org/10.1093/gpbjnl/qzag128",
+    "title": "fGPB graph pangenome browser overlays population frequency, gene models and phenotypes, linking tandem-repeat copy number to rice grain weight",
+    "summary": "fGPB is a flow-based web viewer for graph pangenomes that keeps base-level coordinates consistent with reference annotations and lets users attach phenotype tracks to sequence nodes, avoiding the visual overload of current tools at large sample sizes. Demonstrated on a 113-genome <i>Oryza sativa</i> graph pangenome and 2,504 human genomes, it revealed stepwise distributions of variable number tandem repeats whose copy number tracked culm number and thousand-grain weight. The software is free on GitHub (SJTU-CGM/fGPB)."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.772838v1",
+    "title": "TEAnnotate Nextflow workflow merges transposon finders and recovers more complete TE families, including in maize",
+    "summary": "TEAnnotate combines lineage-specific transposable element discovery tools, applies class-aware deduplication, filters consensus sequences for TE evidence, classifies unassigned sequences and masks the genome with full provenance. Class-aware deduplication raised complete reference families recovered from 962 to 1,017 across six tuning genomes, the pipeline beat standalone tools on four of nine held-out genomes, and on <i>Zea mays</i> the TEtrimmer configuration recovered the most complete reference families (HiTE gave the best masking F1); ensemble voting lifted TE-order F1 by 0.019 to 0.039. Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776959v1",
+    "title": "Haplotype-resolved HiFi reference for Pyrenean oak gives a 98% BUSCO-complete resource for the hybridizing white oak complex",
+    "summary": "A chromosome-scale, two-haplotype assembly of <i>Quercus pyrenaica</i> from 39x PacBio HiFi reads spans 816.0 Mb and 804.8 Mb across 12 pseudomolecules per haplotype, with BUSCO completeness of 98.3% and 98.2%. Annotation predicted 51,882 and 46,482 proteins, transposable elements cover 54.35% of haplotype 1, and a 161,177 bp circular chloroplast genome was also assembled. Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "bioRxiv",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776465v1",
+    "title": "Shovelomics-based soil-service index lets white lupin breeders select root traits with no detectable yield penalty",
+    "summary": "Root crowns of 230 <i>Lupinus albus</i> accessions were phenotyped over two seasons and 205 lines genotyped; root tips, root number and shallow angle frequency showed heritable variation (H 0.17 to 0.25), and shallow angle frequency correlated with grain yield (r = 0.20). A nine-trait Smith Hazel Acid soil Ecosystem Service Potential Index (AESPI, H = 0.28) responded to selection, with top-20% selection in one season raising the index by 0.36 to 0.39 SD in the other, while GWAS found no stable loci and genomic prediction was weak. Preprint, not peer reviewed."
+   },
+   {
+    "date": "2026-12-24",
+    "source": "eLife",
+    "url": "https://doi.org/10.7554/eLife.113476",
+    "title": "Digital Botanical Gardens Initiative launches open metabolomics framework with about 7,500 samples from five gardens",
+    "summary": "The initiative sets out an open-science framework for digitizing plant chemodiversity and associated metadata from living botanical collections using high-throughput mass spectrometry-based metabolomics. Datasets from nearly 7,500 samples across five botanical gardens form the seed resource intended to scale to collections worldwide."
+   },
+   {
+    "date": "2026-12-23",
+    "source": "Journal of Hazardous Materials",
+    "url": "https://doi.org/10.1016/j.jhazmat.2026.144602",
+    "title": "MDCF-Net deep learning maps farmland soil cadmium at 30 m and outperforms random forest and XGBoost",
+    "summary": "Trained on 1,973 topsoil samples and 45 covariates in northwestern Zhejiang, the network couples a convolutional raster branch with an FT-Transformer and leakage-controlled neighbor information, reaching R2 0.386 (10-fold CV) and mean R2 0.497 on 80/20 holdouts, ahead of RF, XGBoost, SVM and LightGBM. Applied to 336.84 km2 it assigned 56.16% of farmland to priority protection, 42.04% to safe utilization and 1.80% to strict control, and flagged 45 of 84 measured strict-control sites, which can guide targeted sampling."
+   },
+   {
+    "date": "2026-12-22",
+    "source": "Journal of Environmental Management",
+    "url": "https://doi.org/10.1016/j.jenvman.2026.131654",
+    "title": "Satellite TVDI-VAR framework separates vegetation carryover from lagged climate effects in drought-stressed forests",
+    "summary": "Combining 2002 to 2022 dry-season satellite data with vector autoregression stratified by the temperature vegetation dryness index, the authors quantified vegetation memory in Youjiang dry-hot valley forests in southwestern China. Vegetation growth carryover explained over 74% of forecast error variance in vegetation response, lagged climate effects tied to soil moisture and VPD peaked under light drought, and carryover weakened under severe drought (TVDI 0.76 to 0.86) but strengthened under extreme drought."
+   }
+  ],
+  "seed": [
+   {
+    "date": "2026-12-29",
+    "source": "GuruFocus (Origin Agritech press release)",
+    "url": "https://www.gurufocus.com/news/9274275/seed-plans-294m-private-placement-at-140-a-share",
+    "title": "Chinese seed firm Origin Agritech raises US$2.94 million at a roughly 245% premium to its share price",
+    "summary": "Nasdaq-listed Origin Agritech (SEED) signed a securities purchase agreement on 28 December to sell 2.1 million ordinary shares at US$1.40 each to an unaffiliated Hong Kong institutional investor, for gross proceeds of about US$2.94 million and no warrants. The price is more than three times the US$0.4058 close on 28 December. Combined with an earlier US$2.8 million placement at the same price, fully received in October, the two raises would total US$5.74 million; the company recently sold its Xinjiang Originbo seed production subsidiary and leased the facility back. These are company figures."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "PNAS",
+    "url": "https://doi.org/10.1073/pnas.2634192124",
+    "title": "Nitrate-derived arginine turnover powers the switch from seed nitrogen reserves to soil nitrogen during seedling establishment",
+    "summary": "Using time-resolved metabolite profiling, transcriptomics and <sup>15</sup>N tracing, the authors followed how <i>Arabidopsis thaliana</i> seedlings move from stored seed nitrogen to external nitrate. Nitrate-derived nitrogen was rapidly built into arginine, which sat at the centre of a nitrate-responsive metabolic hub, and cotyledons showed higher tricarboxylic acid cycle intermediates and activated nitrogen assimilation. Disrupting arginine turnover impaired nitrate-dependent seedling growth, so arginine metabolism is a candidate lever for early vigour. Shown only in <i>Arabidopsis</i>."
+   },
+   {
+    "date": "2026-12-23",
+    "source": "AgriNews",
+    "url": "https://www.agrinews-pubs.com/news/science/2026/12/23/seed-professionals-gather-to-exchange-ideas-prepare-for-changes/",
+    "title": "ASTA chief says tariffs on research seed were recently waived and lists lobbying priorities for the new Congress",
+    "summary": "At the American Seed Trade Association's 2026 Field Crop Seed Convention in Chicago, CEO Andy LaVigne said tariffs are especially hard on seed companies because the industry constantly ships seed across borders for research and development, and that the Trump administration recently waived them. He said ASTA plans to brief new lawmakers on seed technology and to work with farmers on policy covering innovation, seed treatments and access to international markets. The tariff waiver rests on his remarks; no government notice confirming its scope or effective date was found."
+   }
+  ],
+  "diagnostics": [
+   {
+    "date": "2026-12-23",
+    "source": "FreshFruitPortal",
+    "url": "https://www.freshfruitportal.com/news/2026/12/23/hlb-cali-22/",
+    "title": "California's second commercial huanglongbing find came from 1 of 9 survey samples in San Diego County; CDFA says it does not mean HLB is established in commercial citrus",
+    "summary": "Weeks after an infected tree turned up at a commercial property in Mission Viejo (1 of 173 samples positive), the commercial commodity citrus survey found one more HLB-positive tree in San Diego County, where 1 of 9 samples tested positive. CDFA's position is that two positive trees do not show <i>Candidatus</i> Liberibacter asiaticus is established across California's commercial groves. The detection slightly expands the existing quarantine, and growers can keep harvesting and shipping fruit if they meet the mitigation requirements. Details come from search excerpts of the article; the full page could not be opened from this session."
+   },
+   {
+    "date": "2026-12-28",
+    "source": "PLoS One",
+    "url": "https://doi.org/10.1371/journal.pone.0348962",
+    "title": "Improved YOLOv10s spots seven rice diseases and pests at 93.1% mAP in a 7.1 MB model and holds 91.9% on an external test set",
+    "summary": "The authors added SAConv and SEAM attention modules and an MPDIoU loss to YOLOv10s, then trained and tested it with five-fold cross-validation on 3,100 images covering seven common <i>Oryza sativa</i> diseases and pests. The model reached 93.1% mAP at 20.3 GFLOPs and ran at 176.4 FPS on an RTX 3090 GPU. On an independent external test set drawn from sources not used in training it scored 91.9% mAP, which points to some cross-source robustness. Throughput was measured only under laboratory conditions."
+   },
+   {
+    "date": "2026-12-23",
+    "source": "Ecology and Evolution",
+    "url": "https://doi.org/10.1002/ece3.74975",
+    "title": "Mitochondrial genomes of Arctic leafhoppers give northern surveillance a reference for potential plant-disease vectors",
+    "summary": "Illumina sequencing of pooled, morphologically identified leafhoppers from the Nunavik Sentinels community science program recovered complete mitochondrial genomes for seven lineages, 15,475 to 18,051 bp long at mean depths of 1003x to 3366x. Untargeted sequencing uncovered a <i>Sorhoanus</i>-like lineage in a pool sorted as <i>Psammotettix alienus</i>, and a parasitoid fly mitogenome was recovered from <i>Diplocolenus abdominalis</i> reads. The authors note species-level identification was often limited by incomplete reference coverage, which these voucher-linked genomes begin to fill."
+   }
+  ]
+ }
+}
